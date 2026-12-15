@@ -1,138 +1,531 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f3ed">
-  <meta name="description" content="Abreez Store 2027 — thoughtful gifts, elevated essentials and corporate gifting in Saudi Arabia.">
-  <title>ABREEZ — Start 2027 Organised</title>
+  <meta name="theme-color" content="#071a32">
+  <meta name="description" content="Abreez Store 2027 — Start the Year with a Gift.">
+  <title>ABREEZ — Start the Year with a Gift | 2027</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="announcement" data-i18n="announcement">A fresh start, thoughtfully organised. Discover the 2027 edit.</div>
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement" data-i18n="announcement">
+    A fresh start, thoughtfully organised. Discover the 2027 edit.
+  </div>
+
+  <!-- HEADER -->
   <header class="site-header">
-    <a class="wordmark" href="#" aria-label="Abreez home">ABREEZ<span>.</span><small>GIFT STORE</small></a>
+
+    <a class="wordmark logo-link" href="#" aria-label="Abreez home">
+  <img src="images/abreez-logo.png" alt="Abreez Gift Store">
+</a>
+
     <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+
     <nav class="main-nav" id="mainNav">
       <a href="#shop" data-i18n="navShop">Shop</a>
       <a href="#categories" data-i18n="navCategories">Categories</a>
       <a href="#corporate" data-i18n="navCorporate">Corporate Gifts</a>
       <a href="#about" data-i18n="navAbout">Our Story</a>
     </nav>
+
     <div class="header-actions">
-      <button class="text-button" id="languageToggle" aria-label="Switch language">العربية</button>
+      <button class="text-button" id="languageToggle">العربية</button>
       <button class="icon-button" id="searchToggle" aria-label="Search">⌕</button>
-      <button class="cart-button" id="cartButton" aria-label="Shopping bag">Bag <span id="cartCount">0</span></button>
+      <button class="cart-button" id="cartButton">
+        Bag <span id="cartCount">0</span>
+      </button>
     </div>
+
   </header>
 
   <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow" data-i18n="heroEyebrow">THE 2027 COLLECTION</p>
-        <h1 data-i18n="heroTitle">A new year.<br><em>A clearer way.</em></h1>
-        <p class="hero-description" data-i18n="heroText">Make room for better routines, thoughtful details and gifts that mean more. Meet your 2027 essentials.</p>
-        <div class="hero-actions">
-          <a class="button button-dark" href="#shop" data-i18n="shopCollection">Shop the collection <span>↗</span></a>
-          <a class="underlined-link" href="#corporate" data-i18n="corporateEnquiries">Corporate enquiries</a>
-        </div>
-        <div class="hero-note"><span class="note-line"></span><span data-i18n="heroNote">Considered gifts. Everyday inspiration.</span></div>
-      </div>
-      <div class="hero-visual">
-        <div class="hero-image"></div>
-        <div class="hero-stamp"><span>START</span><strong>2027</strong><span>ORGANISED</span></div>
-        <div class="vertical-caption">A LITTLE MORE INTENTION, EVERY DAY — ABREEZ</div>
-      </div>
-    </section>
 
+    <!-- =================================
+         ABREEZ 2027 CINEMATIC HERO
+    ================================== -->
+
+
+<section class="hero hero-2027" id="hero2027">
+
+  <div class="calendar-background" aria-hidden="true">
+    <div class="calendar-grid">
+      <div class="calendar-cell"><span>2026</span><strong>28</strong><small>MONDAY</small></div>
+      <div class="calendar-cell"><span>2026</span><strong>29</strong><small>TUESDAY</small></div>
+      <div class="calendar-cell"><span>2026</span><strong>30</strong><small>WEDNESDAY</small></div>
+      <div class="calendar-cell"><span>2026</span><strong>31</strong><small>THURSDAY</small></div>
+      <div class="calendar-cell new-year-cell"><span>2027</span><strong>01</strong><small>FRIDAY</small></div>
+      <div class="calendar-cell"><span>2027</span><strong>02</strong><small>SATURDAY</small></div>
+      <div class="calendar-cell"><span>2027</span><strong>03</strong><small>SUNDAY</small></div>
+      <div class="calendar-cell"><span>2027</span><strong>04</strong><small>MONDAY</small></div>
+      <div class="calendar-cell"><span>2027</span><strong>05</strong><small>TUESDAY</small></div>
+    </div>
+  </div>
+
+  <div class="hero-shade" aria-hidden="true"></div>
+
+ <div class="hero-inner"> 
+
+    <div class="hero-copy">
+      <p class="eyebrow">ABREEZ PRESENTS · 2027</p>
+
+      <h1>
+        Start the Year
+        <em>with a Gift.</em>
+      </h1>
+
+      <p class="hero-description">
+        New beginnings deserve thoughtful gifts.
+        Discover distinctive pieces made to make 2027 special.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#hero-products" class="button hero-shop-button">
+          EXPLORE THE COLLECTION <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-note">
+        <span class="note-line"></span>
+        <span>A NEW CHAPTER BEGINS</span>
+      </div>
+    </div>
+
+    <div class="hero-products-area" id="hero-products">
+
+      <div class="hero-products-heading">
+        <div>
+          <span>THE ABREEZ SELECTION</span>
+          <h2>Thoughtful gifts. Timeless details.</h2>
+        </div>
+        <span class="hero-product-count">01 — 04</span>
+      </div>
+
+      <div class="hero-product-grid">
+
+        <article class="hero-product-card hero-product-featured">
+          <div class="hero-product-image">
+            <span class="hero-product-label">SAUDI HERITAGE</span>
+            <img src="images/heritage-box.jpg" alt="Saudi heritage framed artwork in presentation box">
+          </div>
+          <div class="hero-product-info">
+            <div>
+              <h3>Saudi Heritage Artwork</h3>
+              <p>Art inspired by the Kingdom</p>
+            </div>
+            <button class="hero-product-view" data-open="9" aria-label="View Saudi Heritage Artwork">↗</button>
+          </div>
+          <button class="hero-add-button" data-add="9">VIEW PRODUCT +</button>
+        </article>
+
+        <article class="hero-product-card">
+          <div class="hero-product-image">
+            <span class="hero-product-label">LUXURY DECOR</span>
+            <img src="images/gold-horse.webp" alt="Gold horse decorative sculpture">
+          </div>
+          <div class="hero-product-info">
+            <div>
+              <h3>Golden Horse Sculpture</h3>
+              <p>A statement gift</p>
+            </div>
+            <button class="hero-product-view" data-open="10" aria-label="View Golden Horse Sculpture">↗</button>
+          </div>
+          <button class="hero-add-button" data-add="10">VIEW PRODUCT +</button>
+        </article>
+
+        <article class="hero-product-card">
+          <div class="hero-product-image">
+            <span class="hero-product-label">LUXURY COLLECTION</span>
+            <img src="images/luxury-perfume.webp" alt="Luxury perfume bottle">
+          </div>
+          <div class="hero-product-info">
+            <div>
+              <h3>Luxury Perfume</h3>
+              <p>An elegant expression</p>
+            </div>
+            <button class="hero-product-view" data-open="11" aria-label="View Luxury Perfume">↗</button>
+          </div>
+          <button class="hero-add-button" data-add="11">VIEW PRODUCT +</button>
+        </article>
+
+        <article class="hero-product-card">
+          <div class="hero-product-image">
+            <span class="hero-product-label">ISLAMIC SOUVENIRS</span>
+            <img src="images/islamic-souvenir.webp" alt="Golden Islamic calligraphy souvenir">
+          </div>
+          <div class="hero-product-info">
+            <div>
+              <h3>Islamic Calligraphy Piece</h3>
+              <p>Inspired by Islamic art</p>
+            </div>
+            <button class="hero-product-view" data-open="12" aria-label="View Islamic Calligraphy Piece">↗</button>
+          </div>
+          <button class="hero-add-button" data-add="12">VIEW PRODUCT +</button>
+        </article>
+
+      </div>
+
+      <a href="#shop" class="hero-view-all">
+        DISCOVER ALL PRODUCTS <span>↗</span>
+      </a>
+
+    </div>
+
+  </div>
+
+  <div class="hero-scroll">
+    <span>SCROLL TO DISCOVER</span>
+    <span class="scroll-arrow">↓</span>
+  </div>
+
+</section>
+
+
+    <!-- STORE BENEFITS -->
     <section class="trust-strip" aria-label="Store benefits">
-      <div><span class="trust-icon">✳</span><span data-i18n="benefit1">Free delivery across Saudi Arabia</span></div>
-      <div><span class="trust-icon">✎</span><span data-i18n="benefit2">Personalisation & engraving</span></div>
-      <div><span class="trust-icon">◇</span><span data-i18n="benefit3">Thoughtful gifts, beautifully chosen</span></div>
+
+      <div>
+        <span class="trust-icon">✳</span>
+        <span data-i18n="benefit1">Free delivery across Saudi Arabia</span>
+      </div>
+
+      <div>
+        <span class="trust-icon">✎</span>
+        <span data-i18n="benefit2">Personalisation & engraving</span>
+      </div>
+
+      <div>
+        <span class="trust-icon">◇</span>
+        <span data-i18n="benefit3">Thoughtful gifts, beautifully chosen</span>
+      </div>
+
     </section>
 
+    <!-- CATEGORIES -->
     <section class="section categories-section" id="categories">
+
       <div class="section-heading">
-        <div><p class="eyebrow" data-i18n="categoryEyebrow">FIND YOUR EVERYDAY</p><h2 data-i18n="categoryTitle">Shop by category</h2></div>
-        <a class="underlined-link" href="#shop" data-i18n="viewAll">View all products ↗</a>
-      </div>
-      <div class="category-grid">
-        <button class="category-card cat-stationery" data-filter="stationery"><span class="cat-number">01</span><span data-i18n="catStationery">Office & Stationery</span><b>↗</b></button>
-        <button class="category-card cat-drinkware" data-filter="drinkware"><span class="cat-number">02</span><span data-i18n="catDrinkware">Drinkware</span><b>↗</b></button>
-        <button class="category-card cat-tech" data-filter="electronics"><span class="cat-number">03</span><span data-i18n="catElectronics">Electronics</span><b>↗</b></button>
-        <button class="category-card cat-bags" data-filter="bags"><span class="cat-number">04</span><span data-i18n="catBags">Bags & Travel</span><b>↗</b></button>
-        <button class="category-card cat-gifts" data-filter="gifts"><span class="cat-number">05</span><span data-i18n="catGifts">Gifts & Giveaways</span><b>↗</b></button>
-      </div>
-    </section>
 
-    <section class="section products-section" id="shop">
-      <div class="section-heading product-heading">
-        <div><p class="eyebrow" data-i18n="editEyebrow">THE ABREEZ EDIT</p><h2 data-i18n="productsTitle">Made for a fresh start</h2><p class="section-subtitle" data-i18n="productsSubtitle">Useful pieces. Beautiful details. A little inspiration for every day.</p></div>
-        <div class="product-tools">
-          <label class="search-box" id="searchBox"><span>⌕</span><input id="productSearch" type="search" placeholder="Search products..." data-i18n-placeholder="searchPlaceholder"></label>
-          <select id="sortSelect" aria-label="Sort products"><option value="featured" data-i18n="sortFeatured">Featured</option><option value="low" data-i18n="sortLow">Price: low to high</option><option value="high" data-i18n="sortHigh">Price: high to low</option></select>
+        <div>
+          <p class="eyebrow" data-i18n="categoryEyebrow">FIND YOUR EVERYDAY</p>
+          <h2 data-i18n="categoryTitle">Shop by category</h2>
         </div>
+
+        <a class="underlined-link" href="#shop" data-i18n="viewAll">
+          View all products ↗
+        </a>
+
       </div>
+
+      <div class="category-grid">
+
+        <button class="category-card cat-stationery" data-filter="stationery">
+          <span class="cat-number">01</span>
+          <span>Office & Stationery</span>
+          <b>↗</b>
+        </button>
+
+        <button class="category-card cat-drinkware" data-filter="drinkware">
+          <span class="cat-number">02</span>
+          <span>Drinkware</span>
+          <b>↗</b>
+        </button>
+
+        <button class="category-card cat-tech" data-filter="electronics">
+          <span class="cat-number">03</span>
+          <span>Tech & Desk</span>
+          <b>↗</b>
+        </button>
+
+        <button class="category-card cat-bags" data-filter="bags">
+          <span class="cat-number">04</span>
+          <span>Bags & Travel</span>
+          <b>↗</b>
+        </button>
+
+        <button class="category-card cat-gifts" data-filter="gifts">
+          <span class="cat-number">05</span>
+          <span>Gifts & Giveaways</span>
+          <b>↗</b>
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="section products-section" id="shop">
+
+      <div class="section-heading product-heading">
+
+        <div>
+          <p class="eyebrow" data-i18n="editEyebrow">THE ABREEZ EDIT</p>
+
+          <h2 data-i18n="productsTitle">
+            Made for a fresh start
+          </h2>
+
+          <p class="section-subtitle" data-i18n="productsSubtitle">
+            Useful pieces. Beautiful details. A little inspiration for every day.
+          </p>
+        </div>
+
+        <div class="product-tools">
+
+          <label class="search-box" id="searchBox">
+            <span>⌕</span>
+            <input id="productSearch" type="search" placeholder="Search products...">
+          </label>
+
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+
+        </div>
+
+      </div>
+
       <div class="filter-row" id="filterRow">
-        <button class="filter-chip active" data-filter="all" data-i18n="filterAll">All products</button>
-        <button class="filter-chip" data-filter="stationery" data-i18n="catStationery">Office & Stationery</button>
-        <button class="filter-chip" data-filter="drinkware" data-i18n="catDrinkware">Drinkware</button>
-        <button class="filter-chip" data-filter="electronics" data-i18n="catElectronics">Electronics</button>
-        <button class="filter-chip" data-filter="bags" data-i18n="catBags">Bags & Travel</button>
-        <button class="filter-chip" data-filter="gifts" data-i18n="catGifts">Gifts & Giveaways</button>
+
+        <button class="filter-chip active" data-filter="all">All products</button>
+        <button class="filter-chip" data-filter="stationery">Office & Stationery</button>
+        <button class="filter-chip" data-filter="drinkware">Drinkware</button>
+        <button class="filter-chip" data-filter="electronics">Tech & Desk</button>
+        <button class="filter-chip" data-filter="bags">Bags & Travel</button>
+        <button class="filter-chip" data-filter="gifts">Gifts & Giveaways</button>
+
       </div>
+
       <div class="product-grid" id="productGrid"></div>
-      <p class="demo-note" data-i18n="demoNote">Concept preview: product selection and prices are illustrative. Visit the official store for live availability and checkout.</p>
+
+      <p class="demo-note" data-i18n="demoNote">
+        Concept preview: product selection and prices are illustrative.
+        Visit the official store for live availability and checkout.
+      </p>
+
     </section>
 
+    <!-- PERSONALISATION -->
     <section class="personalisation">
+
       <div class="personal-image"></div>
+
       <div class="personal-copy">
+
         <p class="eyebrow" data-i18n="personalEyebrow">MAKE IT YOURS</p>
-        <h2 data-i18n="personalTitle">A personal touch<br>makes it memorable.</h2>
-        <p data-i18n="personalText">Add a name, a message or your brand. Abreez offers printing and engraving on a wide range of products, subject to item availability.</p>
-        <a class="button button-light" href="https://wa.me/?text=Hello%20Abreez%2C%20I%27m%20interested%20in%20personalisation." target="_blank" rel="noopener" data-i18n="askPersonal">Ask about personalisation ↗</a>
+
+        <h2 data-i18n="personalTitle">
+          A personal touch<br>makes it memorable.
+        </h2>
+
+        <p data-i18n="personalText">
+          Add a name, a message or your brand.
+          Abreez offers printing and engraving on selected products.
+        </p>
+
+        <a class="button button-light"
+           href="https://wa.me/?text=Hello%20Abreez"
+           target="_blank"
+           rel="noopener">
+          Ask about personalisation ↗
+        </a>
+
       </div>
+
     </section>
 
+    <!-- CORPORATE GIFTS -->
     <section class="corporate-section" id="corporate">
+
       <div class="corporate-mark">A<span>/</span>B</div>
-      <div class="corporate-copy"><p class="eyebrow" data-i18n="corporateEyebrow">FOR TEAMS & BUSINESSES</p><h2 data-i18n="corporateTitle">Make your next<br>business gift count.</h2><p data-i18n="corporateText">From thoughtful employee gifts to branded client sets, discover corporate gifting with a considered point of view.</p><a class="button button-dark" href="https://abreezstore.com/en/pages/corporate-orders" target="_blank" rel="noopener" data-i18n="exploreCorporate">Explore corporate orders ↗</a></div>
-      <div class="corporate-side"><span>01 — 03</span><p data-i18n="corporateSide">A thoughtful gesture can build a lasting connection.</p></div>
-    </section>
 
-    <section class="service-grid" id="about">
-      <article><span class="service-icon">01</span><h3 data-i18n="serviceOneTitle">Thoughtful selection</h3><p data-i18n="serviceOneText">A considered range of useful gifts and everyday essentials.</p></article>
-      <article><span class="service-icon">02</span><h3 data-i18n="serviceTwoTitle">Personalised details</h3><p data-i18n="serviceTwoText">Printing and engraving options on selected products.</p></article>
-      <article><span class="service-icon">03</span><h3 data-i18n="serviceThreeTitle">Across Saudi Arabia</h3><p data-i18n="serviceThreeText">Free delivery across the Kingdom; typical delivery is 5–7 business days.</p></article>
-    </section>
+      <div class="corporate-copy">
 
-    <section class="faq-section">
-      <div><p class="eyebrow" data-i18n="faqEyebrow">GOOD TO KNOW</p><h2 data-i18n="faqTitle">A few helpful<br>details.</h2></div>
-      <div class="faq-list">
-        <details><summary data-i18n="faq1Q">Can I personalise my gift?</summary><p data-i18n="faq1A">Yes. Printing and engraving are available on a wide range of products. Contact Abreez to confirm options for your selected item.</p></details>
-        <details><summary data-i18n="faq2Q">Where do you deliver?</summary><p data-i18n="faq2A">The parent store states free delivery across Saudi Arabia, typically within 5–7 business days. Large or urgent orders may need special arrangements.</p></details>
-        <details><summary data-i18n="faq3Q">What is the return policy?</summary><p data-i18n="faq3A">The parent store states a 14-day return or exchange window for unused items in original condition. Custom-branded or engraved items are excluded. Please confirm the current policy before ordering.</p></details>
+        <p class="eyebrow" data-i18n="corporateEyebrow">
+          FOR TEAMS & BUSINESSES
+        </p>
+
+        <h2 data-i18n="corporateTitle">
+          Make your next<br>business gift count.
+        </h2>
+
+        <p data-i18n="corporateText">
+          From thoughtful employee gifts to branded client sets,
+          discover corporate gifting with a considered point of view.
+        </p>
+
+        <a class="button button-dark"
+           href="https://abreezstore.com/en/pages/corporate-orders"
+           target="_blank"
+           rel="noopener">
+          Explore corporate orders ↗
+        </a>
+
       </div>
+
+      <div class="corporate-side">
+        <span>01 — 03</span>
+        <p>A thoughtful gesture can build a lasting connection.</p>
+      </div>
+
     </section>
+
+    <!-- SERVICES -->
+    <section class="service-grid" id="about">
+
+      <article>
+        <span class="service-icon">01</span>
+        <h3>Thoughtful selection</h3>
+        <p>A considered range of useful gifts and everyday essentials.</p>
+      </article>
+
+      <article>
+        <span class="service-icon">02</span>
+        <h3>Personalised details</h3>
+        <p>Printing and engraving options on selected products.</p>
+      </article>
+
+      <article>
+        <span class="service-icon">03</span>
+        <h3>Across Saudi Arabia</h3>
+        <p>Free delivery across the Kingdom.</p>
+      </article>
+
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+
+      <div>
+        <p class="eyebrow">GOOD TO KNOW</p>
+        <h2>A few helpful<br>details.</h2>
+      </div>
+
+      <div class="faq-list">
+
+        <details>
+          <summary>Can I personalise my gift?</summary>
+          <p>Yes. Contact Abreez to confirm printing and engraving options.</p>
+        </details>
+
+        <details>
+          <summary>Where do you deliver?</summary>
+          <p>Abreez offers delivery across Saudi Arabia. Check the official store for current delivery details.</p>
+        </details>
+
+        <details>
+          <summary>What is the return policy?</summary>
+          <p>Please check the official Abreez store for its current return policy.</p>
+        </details>
+
+      </div>
+
+    </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer">
-    <div class="footer-top"><a class="wordmark footer-logo" href="#">ABREEZ<span>.</span><small>GIFT STORE</small></a><p data-i18n="footerLine">Premium, thoughtful gifts for every occasion.</p><a class="footer-cta" href="https://abreezstore.com/en" target="_blank" rel="noopener" data-i18n="visitStore">Visit the official store ↗</a></div>
-    <div class="footer-bottom"><span>© 2027 ABREEZ GIFT STORE</span><span data-i18n="footerLocation">MADE FOR GIFTING IN SAUDI ARABIA</span><div><a href="https://abreezstore.com/en" target="_blank" rel="noopener">Official website</a><a href="https://abreezstore.com/en/pages/contact-us" target="_blank" rel="noopener">Contact</a></div></div>
+
+    <div class="footer-top">
+
+      <a class="wordmark footer-logo" href="#">
+        ABREEZ<span>.</span>
+        <small>GIFT STORE</small>
+      </a>
+
+      <p>Premium, thoughtful gifts for every occasion.</p>
+
+      <a class="footer-cta"
+         href="https://abreezstore.com/en"
+         target="_blank"
+         rel="noopener">
+        Visit the official store ↗
+      </a>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <span>© 2027 ABREEZ GIFT STORE</span>
+      <span>MADE FOR GIFTING IN SAUDI ARABIA</span>
+
+      <div>
+        <a href="https://abreezstore.com/en">Official website</a>
+        <a href="https://abreezstore.com/en/pages/contact-us">Contact</a>
+      </div>
+
+    </div>
+
   </footer>
 
+  <!-- CART OVERLAY -->
   <div class="overlay" id="overlay"></div>
+
+  <!-- CART DRAWER -->
   <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
-    <div class="drawer-head"><h2 data-i18n="bagTitle">Your bag</h2><button class="close-button" id="closeCart">×</button></div>
+
+    <div class="drawer-head">
+      <h2>Your bag</h2>
+      <button class="close-button" id="closeCart">×</button>
+    </div>
+
     <div id="cartItems" class="cart-items"></div>
-    <div class="drawer-bottom"><div class="subtotal"><span data-i18n="subtotal">Estimated subtotal</span><strong id="subtotal">SAR 0</strong></div><p data-i18n="cartNote">This is a campaign demo. Complete your purchase on the official Abreez store.</p><a class="button button-dark full-button" href="https://abreezstore.com/en" target="_blank" rel="noopener" data-i18n="officialCheckout">Continue to official store ↗</a></div>
+
+    <div class="drawer-bottom">
+
+      <div class="subtotal">
+        <span>Estimated subtotal</span>
+        <strong id="subtotal">SAR 0</strong>
+      </div>
+
+      <p>
+        This is a campaign demo. Complete your purchase
+        on the official Abreez store.
+      </p>
+
+      <a class="button button-dark full-button"
+         href="https://abreezstore.com/en">
+        Continue to official store ↗
+      </a>
+
+    </div>
+
   </aside>
-  <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-label="Product details"><button class="close-button modal-close" id="closeModal">×</button><div id="modalContent"></div></div>
+
+  <!-- PRODUCT MODAL -->
+  <div class="product-modal"
+       id="productModal"
+       role="dialog"
+       aria-modal="true"
+       aria-label="Product details">
+
+    <button class="close-button modal-close" id="closeModal">×</button>
+    <div id="modalContent"></div>
+
+  </div>
+
+  <!-- NOTIFICATION -->
   <div class="toast" id="toast" role="status"></div>
+
+  <!-- ANIMATION LIBRARIES -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- WEBSITE JAVASCRIPT -->
   <script src="script.js"></script>
+
 </body>
 </html>

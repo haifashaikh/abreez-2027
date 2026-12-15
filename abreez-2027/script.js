@@ -7,6 +7,13 @@ const products = [
  {id:6,name:"Tech Organiser",ar:"منظم ملحقات تقنية",category:"bags",price:79,tag:"Travel ready",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",desc:"Keep everyday tech accessories together at home or on the move.",arDesc:"اجمع ملحقاتك التقنية اليومية في مكان واحد، في المنزل أو أثناء التنقل."},
  {id:7,name:"Corporate Gift Set",ar:"مجموعة هدايا للشركات",category:"gifts",price:249,tag:"Gift thoughtfully",image:"https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80",desc:"A polished gift idea for teams, clients and meaningful occasions.",arDesc:"فكرة هدية راقية للفرق والعملاء والمناسبات المميزة."},
  {id:8,name:"Everyday Tote",ar:"حقيبة يومية",category:"bags",price:95,tag:"Easy carry",image:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",desc:"A versatile carry-all for daily essentials.",arDesc:"حقيبة عملية ومتعددة الاستخدامات لاحتياجاتك اليومية."}
+
+,
+{id:9,name:"Saudi Heritage Artwork",ar:"لوحة تراث المملكة",category:"gifts",price:249,tag:"Saudi Heritage",image:"images/heritage-box.jpg",desc:"A framed artwork inspired by Saudi heritage, presented in an elegant gift box.",arDesc:"عمل فني مستوحى من التراث السعودي داخل صندوق هدايا أنيق."},
+{id:10,name:"Golden Horse Sculpture",ar:"مجسم الحصان الذهبي",category:"gifts",price:399,tag:"Luxury Decor",image:"images/gold-horse.webp",desc:"A distinctive decorative sculpture with a luxurious gold finish.",arDesc:"مجسم ديكوري مميز بلمسة ذهبية فاخرة."},
+{id:11,name:"Luxury Perfume",ar:"عطر فاخر",category:"gifts",price:299,tag:"Luxury Collection",image:"images/luxury-perfume.webp",desc:"An elegant perfume presentation for a memorable gifting moment.",arDesc:"عطر أنيق لتجربة إهداء مميزة."},
+{id:12,name:"Islamic Calligraphy Piece",ar:"تحفة بالخط الإسلامي",category:"gifts",price:189,tag:"Islamic Souvenirs",image:"images/islamic-souvenir.webp",desc:"A decorative Islamic-inspired piece featuring intricate golden calligraphy.",arDesc:"قطعة ديكورية مستوحاة من الفن الإسلامي بتفاصيل خطية ذهبية."}
+
 ];
 // Replace any unavailable photography with a reliable editorial product image.
 products[7].image="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80";
@@ -64,3 +71,327 @@ $("#searchToggle").addEventListener("click",()=>{$("#searchBox").scrollIntoView(
 $("#mobileMenu").addEventListener("click",()=>$("#mainNav").classList.toggle("open"));
 $("#mainNav").addEventListener("click",e=>{if(e.target.closest("a"))$("#mainNav").classList.remove("open")});
 applyLanguage();
+
+
+/* ABREEZ 2027 — Cinematic Hero Animation */
+
+
+/* ABREEZ 2027 — CINEMATIC SCROLL EXPERIENCE */
+
+gsap.registerPlugin(ScrollTrigger);
+
+// Opening animation
+const intro = gsap.timeline({
+  defaults: { ease: "power4.out" }
+});
+
+intro
+  .from(".hero-visual", {
+    clipPath: "inset(0 0 100% 0)",
+    duration: 1.5
+  })
+  .from(".hero-copy .eyebrow", {
+    y: 35,
+    opacity: 0,
+    duration: 0.8
+  }, "-=0.8")
+  .from(".hero h1", {
+    y: 100,
+    opacity: 0,
+    duration: 1.2
+  }, "-=0.55")
+  .from(".hero-description", {
+    y: 30,
+    opacity: 0,
+    duration: 0.8
+  }, "-=0.7")
+  .from(".hero-actions > *", {
+    y: 25,
+    opacity: 0,
+    stagger: 0.18,
+    duration: 0.7
+  }, "-=0.4")
+  .from(".hero-stamp", {
+    scale: 0,
+    rotation: -35,
+    duration: 1
+  }, "-=0.8");
+
+// Pinned cinematic hero scroll
+const heroScroll = gsap.timeline({
+  scrollTrigger: {
+    trigger: ".hero",
+    start: "top top",
+    end: "+=110%",
+    scrub: 1,
+    pin: true,
+    anticipatePin: 1
+  }
+});
+
+heroScroll
+  .to(".hero-image", {
+    scale: 1.35,
+    ease: "none"
+  }, 0)
+  .to(".hero-visual", {
+    scale: 1.06,
+    borderRadius: "0px",
+    ease: "none"
+  }, 0)
+  .to(".hero-copy", {
+    x: -100,
+    opacity: 0,
+    ease: "none"
+  }, 0.15)
+  .to(".hero-stamp", {
+    scale: 1.4,
+    rotation: 25,
+    ease: "none"
+  }, 0.2)
+  .to(".hero::before", {
+    opacity: 0,
+    ease: "none"
+  }, 0);
+
+/* =========================================
+   ABREEZ 2027 — CINEMATIC LUXURY EXPERIENCE
+========================================= */
+
+if (window.gsap) {
+  gsap.registerPlugin(ScrollTrigger);
+
+  const hero = document.querySelector(".hero-2027");
+
+  if (hero) {
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!prefersReducedMotion) {
+
+      // Initial cinematic states
+      gsap.set(".hero-2027 .calendar-cell", {
+        opacity: 0,
+        scale: 1.35,
+        rotationX: 12
+      });
+
+      gsap.set(".hero-2027 .hero-shade", {
+        opacity: 0
+      });
+
+      gsap.set(".hero-2027 .hero-copy > *", {
+        opacity: 0,
+        y: 65,
+        filter: "blur(12px)"
+      });
+
+      gsap.set(".hero-products-heading", {
+        opacity: 0,
+        y: 40
+      });
+
+      gsap.set(".hero-product-card", {
+        opacity: 0,
+        y: 100,
+        scale: 0.82,
+        rotationY: 12,
+        transformPerspective: 1000
+      });
+
+      // Main entrance film
+      const intro = gsap.timeline({
+        defaults: { ease: "power4.out" }
+      });
+
+      intro
+        .to(".hero-2027 .calendar-cell", {
+          opacity: 1,
+          scale: 1,
+          rotationX: 0,
+          duration: 1.5,
+          stagger: {
+            each: 0.07,
+            from: "random"
+          }
+        })
+        .to(".hero-2027 .hero-shade", {
+          opacity: 1,
+          duration: 1.4
+        }, "-=1.1")
+        .to(".hero-2027 .eyebrow", {
+          opacity: 1,
+          y: 0,
+          filter: "blur(0px)",
+          duration: 0.9
+        }, "-=0.7")
+        .to(".hero-2027 h1", {
+          opacity: 1,
+          y: 0,
+          filter: "blur(0px)",
+          duration: 1.35,
+          ease: "expo.out"
+        }, "-=0.35")
+        .to(".hero-2027 .hero-description", {
+          opacity: 1,
+          y: 0,
+          filter: "blur(0px)",
+          duration: 0.9
+        }, "-=0.75")
+        .to(".hero-2027 .hero-actions", {
+          opacity: 1,
+          y: 0,
+          filter: "blur(0px)",
+          duration: 0.8
+        }, "-=0.55")
+        .to(".hero-2027 .hero-note", {
+          opacity: 1,
+          y: 0,
+          filter: "blur(0px)",
+          duration: 0.7
+        }, "-=0.5")
+        .to(".hero-products-heading", {
+          opacity: 1,
+          y: 0,
+          duration: 0.9
+        }, "-=1.1")
+        .to(".hero-product-card", {
+          opacity: 1,
+          y: 0,
+          scale: 1,
+          rotationY: 0,
+          duration: 1.15,
+          stagger: 0.16,
+          ease: "expo.out"
+        }, "-=0.65");
+
+      // Slow cinematic image movement
+      gsap.to(".hero-product-card img", {
+        scale: 1.12,
+        duration: 8,
+        ease: "none",
+        stagger: 0.3
+      });
+
+      // Layered scroll movement
+      gsap.to(".hero-copy", {
+        y: -100,
+        opacity: 0.25,
+        ease: "none",
+        scrollTrigger: {
+          trigger: hero,
+          start: "top top",
+          end: "bottom top",
+          scrub: 1
+        }
+      });
+
+      gsap.to(".hero-products-area", {
+        y: -45,
+        ease: "none",
+        scrollTrigger: {
+          trigger: hero,
+          start: "top top",
+          end: "bottom top",
+          scrub: 1.3
+        }
+      });
+
+      gsap.to(".hero-2027 .calendar-background", {
+        scale: 1.15,
+        ease: "none",
+        scrollTrigger: {
+          trigger: hero,
+          start: "top top",
+          end: "bottom top",
+          scrub: 1.5
+        }
+      });
+    }
+  }
+}
+
+/* =========================================
+   ABREEZ 2027 — SCROLL STORY: SECTION 01
+========================================= */
+
+if (window.gsap && window.ScrollTrigger) {
+  gsap.registerPlugin(ScrollTrigger);
+
+  const reduceMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if (!reduceMotion) {
+
+    // Store benefits — elegant staggered entrance
+    gsap.fromTo(
+      ".trust-strip > div",
+      {
+        y: 35,
+        opacity: 0,
+        filter: "blur(8px)"
+      },
+      {
+        y: 0,
+        opacity: 1,
+        filter: "blur(0px)",
+        duration: 0.9,
+        stagger: 0.18,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: ".trust-strip",
+          start: "top 85%",
+          once: true
+        }
+      }
+    );
+
+    // Category heading — cinematic reveal
+    gsap.fromTo(
+      ".categories-section .section-heading",
+      {
+        y: 55,
+        opacity: 0,
+        clipPath: "inset(0 0 35% 0)"
+      },
+      {
+        y: 0,
+        opacity: 1,
+        clipPath: "inset(0 0 0% 0)",
+        duration: 1.1,
+        ease: "power4.out",
+        scrollTrigger: {
+          trigger: ".categories-section",
+          start: "top 78%",
+          once: true
+        }
+      }
+    );
+
+    // Category cards — premium staggered entrance
+    gsap.fromTo(
+      ".categories-section .category-card",
+      {
+        y: 85,
+        opacity: 0,
+        scale: 0.92
+      },
+      {
+        y: 0,
+        opacity: 1,
+        scale: 1,
+        duration: 1,
+        stagger: 0.16,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: ".category-grid",
+          start: "top 82%",
+          once: true
+        }
+      }
+    );
+  }
+}
+

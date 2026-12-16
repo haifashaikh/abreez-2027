@@ -89,6 +89,51 @@
         Discover distinctive pieces made to make 2027 special.
       </p>
 
+<div class="hero-countdown" id="heroCountdown">
+
+  <div class="hourglass-wrap">
+    <div class="hourglass">
+      <div class="hourglass-cap top"></div>
+      <div class="hourglass-glass">
+        <div class="sand sand-top"></div>
+        <div class="sand-stream"></div>
+        <div class="sand sand-bottom"></div>
+      </div>
+      <div class="hourglass-cap bottom"></div>
+    </div>
+    <span class="hourglass-glow"></span>
+  </div>
+
+  <div class="countdown-content">
+    <span class="countdown-label">COUNTDOWN TO 2027</span>
+
+    <div class="countdown-units">
+      <div class="countdown-unit">
+        <strong id="countDays">00</strong>
+        <span>DAYS</span>
+      </div>
+      <div class="countdown-unit">
+        <strong id="countHours">00</strong>
+        <span>HOURS</span>
+      </div>
+      <div class="countdown-unit">
+        <strong id="countMinutes">00</strong>
+        <span>MINUTES</span>
+      </div>
+      <div class="countdown-unit">
+        <strong id="countSeconds">00</strong>
+        <span>SECONDS</span>
+      </div>
+    </div>
+
+    <p class="countdown-caption">
+      Until midnight, 1 January 2027 · Riyadh time
+    </p>
+  </div>
+
+</div>
+
+
       <div class="hero-actions">
         <a href="#hero-products" class="button hero-shop-button">
           EXPLORE THE COLLECTION <span>↗</span>
@@ -108,76 +153,59 @@
           <span>THE ABREEZ SELECTION</span>
           <h2>Thoughtful gifts. Timeless details.</h2>
         </div>
-        <span class="hero-product-count">01 — 04</span>
+       
       </div>
 
-      <div class="hero-product-grid">
+      <div class="hero-product-grid hero-editorial-grid">
 
-        <article class="hero-product-card hero-product-featured">
-          <div class="hero-product-image">
-            <span class="hero-product-label">SAUDI HERITAGE</span>
-            <img src="images/heritage-box.jpg" alt="Saudi heritage framed artwork in presentation box">
-          </div>
-          <div class="hero-product-info">
-            <div>
-              <h3>Saudi Heritage Artwork</h3>
-              <p>Art inspired by the Kingdom</p>
-            </div>
-            <button class="hero-product-view" data-open="9" aria-label="View Saudi Heritage Artwork">↗</button>
-          </div>
-          <button class="hero-add-button" data-add="9">VIEW PRODUCT +</button>
-        </article>
+  <!-- LARGE FEATURED PRODUCT -->
+  <article class="hero-product-card hero-product-featured">
+<div class="hero-product-image" data-open="9" style="cursor:pointer;">      <span class="hero-product-label"> PLAN YOUR YEAR</span>
+      <img src="images/Planner.png"
+           alt="2027 A5 English Planner – Purple">
+    </div>
+   <div class="hero-product-info heritage-product-info">
+    <h3>2027 A5 English Planner with Monthly Tabs – Purple</h3>
 
-        <article class="hero-product-card">
-          <div class="hero-product-image">
-            <span class="hero-product-label">LUXURY DECOR</span>
-            <img src="images/gold-horse.webp" alt="Gold horse decorative sculpture">
-          </div>
-          <div class="hero-product-info">
-            <div>
-              <h3>Golden Horse Sculpture</h3>
-              <p>A statement gift</p>
-            </div>
-            <button class="hero-product-view" data-open="10" aria-label="View Golden Horse Sculpture">↗</button>
-          </div>
-          <button class="hero-add-button" data-add="10">VIEW PRODUCT +</button>
-        </article>
+    <div class="heritage-product-actions">
+        <p class="heritage-price">79 &#x20C1;</p>
 
-        <article class="hero-product-card">
-          <div class="hero-product-image">
-            <span class="hero-product-label">LUXURY COLLECTION</span>
-            <img src="images/luxury-perfume.webp" alt="Luxury perfume bottle">
-          </div>
-          <div class="hero-product-info">
-            <div>
-              <h3>Luxury Perfume</h3>
-              <p>An elegant expression</p>
-            </div>
-            <button class="hero-product-view" data-open="11" aria-label="View Luxury Perfume">↗</button>
-          </div>
-          <button class="hero-add-button" data-add="11">VIEW PRODUCT +</button>
-        </article>
+        <button class="hero-add-button" data-add="9">
+            ADD TO BAG +
+        </button>
+    </div>
+</div>
+  </article>
 
-        <article class="hero-product-card">
-          <div class="hero-product-image">
-            <span class="hero-product-label">ISLAMIC SOUVENIRS</span>
-            <img src="images/islamic-souvenir.webp" alt="Golden Islamic calligraphy souvenir">
-          </div>
-          <div class="hero-product-info">
-            <div>
-              <h3>Islamic Calligraphy Piece</h3>
-              <p>Inspired by Islamic art</p>
-            </div>
-            <button class="hero-product-view" data-open="12" aria-label="View Islamic Calligraphy Piece">↗</button>
-          </div>
-          <button class="hero-add-button" data-add="12">VIEW PRODUCT +</button>
-        </article>
+  <!-- BENEFIT: ENGRAVING -->
+  <div class="hero-benefit-card">
+    <span>FREE</span>
+    <h3>Arabic engraving</h3>
+    <p>On orders from 200 SAR. Ready in two working days.</p>
+  </div>
 
-      </div>
+  <!-- BENEFIT: DELIVERY -->
+  <div class="hero-benefit-card">
+    <span>2h</span>
+    <h3>Riyadh delivery</h3>
+    <p>Within 45 km, order by 5 pm.</p>
+  </div>
 
-      <a href="#shop" class="hero-view-all">
-        DISCOVER ALL PRODUCTS <span>↗</span>
-      </a>
+  <!-- WIDE FEATURED PRODUCT -->
+  <article class="hero-product-card hero-product-wide">
+   <div class="hero-product-image" data-open="10" style="cursor:pointer;">
+  <img src="images/wooden-gift-set.png"
+       alt="Traditional Wooden Gift Set">
+</div>
+    <div class="hero-product-info">
+<h3>Traditional Wooden Gift Set</h3>
+<p>A timeless collection inspired by Saudi craftsmanship</p>
+      <button class="hero-add-button" data-add="10">ADD TO BAG +</button>
+    </div>
+  </article>
+
+</div>
+     
 
     </div>
 
@@ -189,80 +217,7 @@
   </div>
 
 </section>
-
-
-    <!-- STORE BENEFITS -->
-    <section class="trust-strip" aria-label="Store benefits">
-
-      <div>
-        <span class="trust-icon">✳</span>
-        <span data-i18n="benefit1">Free delivery across Saudi Arabia</span>
-      </div>
-
-      <div>
-        <span class="trust-icon">✎</span>
-        <span data-i18n="benefit2">Personalisation & engraving</span>
-      </div>
-
-      <div>
-        <span class="trust-icon">◇</span>
-        <span data-i18n="benefit3">Thoughtful gifts, beautifully chosen</span>
-      </div>
-
-    </section>
-
-    <!-- CATEGORIES -->
-    <section class="section categories-section" id="categories">
-
-      <div class="section-heading">
-
-        <div>
-          <p class="eyebrow" data-i18n="categoryEyebrow">FIND YOUR EVERYDAY</p>
-          <h2 data-i18n="categoryTitle">Shop by category</h2>
-        </div>
-
-        <a class="underlined-link" href="#shop" data-i18n="viewAll">
-          View all products ↗
-        </a>
-
-      </div>
-
-      <div class="category-grid">
-
-        <button class="category-card cat-stationery" data-filter="stationery">
-          <span class="cat-number">01</span>
-          <span>Office & Stationery</span>
-          <b>↗</b>
-        </button>
-
-        <button class="category-card cat-drinkware" data-filter="drinkware">
-          <span class="cat-number">02</span>
-          <span>Drinkware</span>
-          <b>↗</b>
-        </button>
-
-        <button class="category-card cat-tech" data-filter="electronics">
-          <span class="cat-number">03</span>
-          <span>Tech & Desk</span>
-          <b>↗</b>
-        </button>
-
-        <button class="category-card cat-bags" data-filter="bags">
-          <span class="cat-number">04</span>
-          <span>Bags & Travel</span>
-          <b>↗</b>
-        </button>
-
-        <button class="category-card cat-gifts" data-filter="gifts">
-          <span class="cat-number">05</span>
-          <span>Gifts & Giveaways</span>
-          <b>↗</b>
-        </button>
-
-      </div>
-
-    </section>
-
+   
     <!-- PRODUCTS -->
     <section class="section products-section" id="shop">
 

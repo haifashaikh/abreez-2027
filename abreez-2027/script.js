@@ -1,22 +1,197 @@
+
 const products = [
- {id:1,name:"The Daily Planner",ar:"مخطط يومي",category:"stationery",price:89,tag:"2027 edit",image:"https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80",desc:"A considered space for plans, priorities and the little things worth remembering.",arDesc:"مساحة أنيقة لتنظيم الخطط والأولويات والتفاصيل اليومية."},
- {id:2,name:"Signature Notebook",ar:"دفتر سيجنتشر",category:"stationery",price:65,tag:"Bestseller",image:"https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",desc:"A timeless notebook for ideas, notes and new beginnings.",arDesc:"دفتر أنيق للأفكار والملاحظات والبدايات الجديدة."},
- {id:3,name:"Insulated Bottle",ar:"قارورة حرارية",category:"drinkware",price:119,tag:"Everyday essential",image:"https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80",desc:"A practical hydration companion for workdays and weekends.",arDesc:"رفيق عملي للترطيب في أيام العمل وعطلات نهاية الأسبوع."},
- {id:4,name:"Travel Tumbler",ar:"كوب سفر حراري",category:"drinkware",price:99,tag:"On the go",image:"https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80",desc:"Take your favourite drink along, wherever the day leads.",arDesc:"اصطحب مشروبك المفضل معك أينما يأخذك يومك."},
- {id:5,name:"Wireless Desk Charger",ar:"شاحن مكتبي لاسلكي",category:"electronics",price:149,tag:"Smart living",image:"https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=800&q=80",desc:"A clean, convenient addition to a more organised workspace.",arDesc:"إضافة عملية وأنيقة لمساحة عمل أكثر ترتيباً."},
- {id:6,name:"Tech Organiser",ar:"منظم ملحقات تقنية",category:"bags",price:79,tag:"Travel ready",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80",desc:"Keep everyday tech accessories together at home or on the move.",arDesc:"اجمع ملحقاتك التقنية اليومية في مكان واحد، في المنزل أو أثناء التنقل."},
- {id:7,name:"Corporate Gift Set",ar:"مجموعة هدايا للشركات",category:"gifts",price:249,tag:"Gift thoughtfully",image:"https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80",desc:"A polished gift idea for teams, clients and meaningful occasions.",arDesc:"فكرة هدية راقية للفرق والعملاء والمناسبات المميزة."},
- {id:8,name:"Everyday Tote",ar:"حقيبة يومية",category:"bags",price:95,tag:"Easy carry",image:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",desc:"A versatile carry-all for daily essentials.",arDesc:"حقيبة عملية ومتعددة الاستخدامات لاحتياجاتك اليومية."}
+    {
+        id: 1,
+        name: "The Daily Planner",
+        ar: "مخطط يومي",
+        category: "stationery",
+        price: 89,
+        tag: "2027 edit",
+        image: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80",
+        desc: "A considered space for plans, priorities and the little things worth remembering.",
+        arDesc: "مساحة أنيقة لتنظيم الخطط والأولويات والتفاصيل اليومية."
+    },
+    {
+        id: 2,
+        name: "Signature Notebook",
+        ar: "دفتر سيجنتشر",
+        category: "stationery",
+        price: 65,
+        tag: "Bestseller",
+        image: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
+        desc: "A timeless notebook for ideas, notes and new beginnings.",
+        arDesc: "دفتر أنيق للأفكار والملاحظات والبدايات الجديدة."
+    },
+    {
+        id: 3,
+        name: "Eco-Friendly Wheat Straw Cup with Bamboo Lid",
+        ar: "كوب صديق للبيئة من ألياف القمح بغطاء من الخيزران",
+        category: "drinkware",
+        price: 25,
+        tag: "Eco-Friendly",
+        image: "images/wheat-straw-cup.png",
+        desc: "An eco-conscious everyday cup made with wheat straw and finished with a natural bamboo lid.",
+        arDesc: "كوب عملي وصديق للبيئة مصنوع من ألياف القمح ومكتمل بغطاء طبيعي من الخيزران."
+    },
+    {
+        id: 4,
+        name: "Vortex Calix Thermo Mug 400ml",
+        ar: "كوب حراري فورتكس كاليكس 400 مل",
+        category: "drinkware",
+        price: 59,
+        tag: "Everyday Essential",
+        image: "images/vortex-calix-mug.png",
+        desc: "A stylish 400ml thermo mug designed to keep your favourite drink close throughout the day.",
+        arDesc: "كوب حراري أنيق بسعة 400 مل، مثالي للاستمتاع بمشروبك المفضل طوال اليوم."
+    },
+    {
+        id: 5,
+        name: "Wireless Desk Charger",
+        ar: "شاحن مكتبي لاسلكي",
+        category: "electronics",
+        price: 149,
+        tag: "Smart living",
+        image: "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=800&q=80",
+        desc: "A clean, convenient addition to a more organised workspace.",
+        arDesc: "إضافة عملية وأنيقة لمساحة عمل أكثر ترتيباً."
+    },
+  
+    {
+        id: 13,
+        name: "Solid Beechwood Coaster Set (6-Piece) with Holder",
+        ar: "طقم قواعد أكواب من خشب الزان الطبيعي – 6 قطع مع حامل",
+        category: "drinkware",
+        price: 59,
+        tag: "Natural Wood",
+        image: "images/beechwood-coaster-set.png",
+        desc: "A set of six natural beechwood drink coasters with a raised lip, food-safe seal and matching holder.",
+        arDesc: "طقم من ست قواعد أكواب مصنوعة من خشب الزان الطبيعي، بحافة مرتفعة وطبقة حماية آمنة للاستخدام مع الطعام وحامل أنيق."
+    },
+    {
+        id: 14,
+        name: "Smart Flask 500ml – USB-C Rechargeable",
+        ar: "قارورة ذكية 500 مل قابلة للشحن عبر USB-C",
+        category: "drinkware",
+        price: 59,
+        tag: "Smart Technology",
+        image: "images/smart-flask.png",
+        desc: "A smart 500ml flask featuring a USB-C rechargeable, touch-activated LED temperature display.",
+        arDesc: "قارورة ذكية بسعة 500 مل، مزودة بشاشة LED لعرض درجة الحرارة تعمل باللمس وقابلة للشحن عبر USB-C."
+    },
+    {
+  id: 15,
+  name: "CROSS Luxury Executive Gift Set – Black Notebook, Premium Pen & Saudi Heritage Gold Medallion",
+  ar: "طقم كروس التنفيذي الفاخر – دفتر أسود وقلم فاخر وميدالية ذهبية بتراث سعودي",
+  category: "gifts",
+  price: 450,
+  tag: "PREMIUM",
+  image: "images/cross-executive-gift-set.png"
+},
+{
+  id: 16,
+  name: "Saudi Palm Tree & Crossed Swords Ornament – Green & Gold",
+  ar: "مجسم النخلة والسيفين السعودي – أخضر وذهبي",
+  category: "gifts",
+  price: 55,
+  tag: "GIFT",
+  image: "images/saudi-palm-swords-ornament.png"
+},
+{
+  id: 17,
+  name: "Coach New York Women’s EDP Gift Set – 90ml + 7.5ml + Lotion 100ml",
+  ar: "طقم كوتش نيويورك النسائي للعطور – 90 مل + 7.5 مل + لوشن 100 مل",
+  category: "gifts",
+  price: 499,
+  tag: "GIFT",
+  image: "images/coach-womens-gift-set.png"
+},
+{
+  id: 18,
+  name: "LÖWE Diriyah Perfume & Wooden Incense Holder Gift Set",
+  ar: "طقم عطر لوي الدرعية مع حامل بخور خشبي",
+  category: "gifts",
+  price: 599,
+  tag: "PREMIUM",
+  image: "images/lowe-diriyah-gift-set.png"
+},
+{
+  id: 19,
+  name: "CROSS Luxury Saudi Heritage Gift Set – Premium Pen, Wallet & Saudi National Emblem Souvenirs",
+  ar: "طقم كروس التراث السعودي الفاخر – قلم فاخر ومحفظة وتذكارات بشعار المملكة",
+  category: "gifts",
+  price: 690,
+  tag: "GIFT",
+  image: "images/cross-saudi-heritage-gift-set.png"
+},
+{
+  id: 20,
+  name: "CHASE PLUS Retso Men's Genuine Leather RFID Wallet & Lexer Rose Gold Pen Gift Set – Black",
+  ar: "طقم تشيس بلس ريتسو – محفظة رجالية جلد طبيعي بتقنية RFID وقلم ليكسر روز جولد – أسود",
+  category: "gifts",
+  price: 225,
+  tag: "GIFT",
+  image: "images/chase-plus-wallet-pen-set.png"
+},
 
-,
-{id:9,name:"Saudi Heritage Artwork",ar:"لوحة تراث المملكة",category:"gifts",price:249,tag:"Saudi Heritage",image:"images/heritage-box.jpg",desc:"A framed artwork inspired by Saudi heritage, presented in an elegant gift box.",arDesc:"عمل فني مستوحى من التراث السعودي داخل صندوق هدايا أنيق."},
-{id:10,name:"Golden Horse Sculpture",ar:"مجسم الحصان الذهبي",category:"gifts",price:399,tag:"Luxury Decor",image:"images/gold-horse.webp",desc:"A distinctive decorative sculpture with a luxurious gold finish.",arDesc:"مجسم ديكوري مميز بلمسة ذهبية فاخرة."},
-{id:11,name:"Luxury Perfume",ar:"عطر فاخر",category:"gifts",price:299,tag:"Luxury Collection",image:"images/luxury-perfume.webp",desc:"An elegant perfume presentation for a memorable gifting moment.",arDesc:"عطر أنيق لتجربة إهداء مميزة."},
-{id:12,name:"Islamic Calligraphy Piece",ar:"تحفة بالخط الإسلامي",category:"gifts",price:189,tag:"Islamic Souvenirs",image:"images/islamic-souvenir.webp",desc:"A decorative Islamic-inspired piece featuring intricate golden calligraphy.",arDesc:"قطعة ديكورية مستوحاة من الفن الإسلامي بتفاصيل خطية ذهبية."}
-
+{
+  id: 21,
+  name: "RivaCase 7562 Prater 15.6″ Laptop Backpack with Hidden Pockets & USB Port – Grey/Mocha",
+  ar: "حقيبة ظهر ريفاكيس 7562 براتر للابتوب 15.6 بوصة بجيوب مخفية ومنفذ USB – رمادي وموكا",
+  category: "bags",
+  price: 160,
+  tag: "BAG",
+  image: "images/rivacase-laptop-backpack.png"
+},
+{
+  id: 22,
+  name: "Troika Business Tech Pouch 2 – Navy",
+  ar: "حقيبة تروِيكا لتنظيم الإكسسوارات التقنية للأعمال – كحلي",
+  category: "bags",
+  price: 99,
+  tag: "BAG",
+  image: "images/troika-business-tech-pouch.png"
+},
+{
+  id: 23,
+  name: "CERRUTI 1881 Premium Business Briefcase – Black Leather-Look Laptop & Document Bag with Taupe Stripe and Shoulder Strap",
+  ar: "حقيبة سيروتي 1881 التنفيذية الفاخرة – أسود بتصميم جلدي لحمل اللابتوب والمستندات مع حزام كتف",
+  category: "bags",
+  price: 790,
+  tag: "PREMIUM",
+  image: "images/cerruti-business-briefcase.png"
+},
+{
+  id: 24,
+  name: "LOWE Crescent Shoulder Bag – Ivory with Black Trim",
+  ar: "حقيبة لوي كريسنت كتف – عاجي بحواف سوداء",
+  category: "bags",
+  price: 149,
+  tag: "BAG",
+  image: "images/lowe-crescent-shoulder-bag.png"
+},
+{
+  id: 25,
+  name: "CHASE PLUS Pop-Up Credit Card Holder Wallet – Compact Card Organizer with Snap Closure",
+  ar: "محفظة تشيس بلس لحفظ البطاقات بنظام الإخراج السريع وإغلاق كبس",
+  category: "bags",
+  price: 85,
+  tag: "BAG",
+  image: "images/chase-plus-card-holder.png"
+},
+{
+  id: 26,
+  name: "RPET Crossbody Phone Pouch – Navy Blue Eco-Friendly Travel Bag",
+  ar: "حقيبة هاتف جانبية من مواد RPET المعاد تدويرها – أزرق كحلي",
+  category: "bags",
+  price: 15,
+  tag: "ECO",
+  image: "images/rpet-crossbody-phone-pouch.png"
+},
 ];
+
 // Replace any unavailable photography with a reliable editorial product image.
-products[7].image="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80";
+products[7].image = "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80";
+
 
 const translations = {
  en:{
@@ -76,83 +251,6 @@ applyLanguage();
 /* ABREEZ 2027 — Cinematic Hero Animation */
 
 
-/* ABREEZ 2027 — CINEMATIC SCROLL EXPERIENCE */
-
-gsap.registerPlugin(ScrollTrigger);
-
-// Opening animation
-const intro = gsap.timeline({
-  defaults: { ease: "power4.out" }
-});
-
-intro
-  .from(".hero-visual", {
-    clipPath: "inset(0 0 100% 0)",
-    duration: 1.5
-  })
-  .from(".hero-copy .eyebrow", {
-    y: 35,
-    opacity: 0,
-    duration: 0.8
-  }, "-=0.8")
-  .from(".hero h1", {
-    y: 100,
-    opacity: 0,
-    duration: 1.2
-  }, "-=0.55")
-  .from(".hero-description", {
-    y: 30,
-    opacity: 0,
-    duration: 0.8
-  }, "-=0.7")
-  .from(".hero-actions > *", {
-    y: 25,
-    opacity: 0,
-    stagger: 0.18,
-    duration: 0.7
-  }, "-=0.4")
-  .from(".hero-stamp", {
-    scale: 0,
-    rotation: -35,
-    duration: 1
-  }, "-=0.8");
-
-// Pinned cinematic hero scroll
-const heroScroll = gsap.timeline({
-  scrollTrigger: {
-    trigger: ".hero",
-    start: "top top",
-    end: "+=110%",
-    scrub: 1,
-    pin: true,
-    anticipatePin: 1
-  }
-});
-
-heroScroll
-  .to(".hero-image", {
-    scale: 1.35,
-    ease: "none"
-  }, 0)
-  .to(".hero-visual", {
-    scale: 1.06,
-    borderRadius: "0px",
-    ease: "none"
-  }, 0)
-  .to(".hero-copy", {
-    x: -100,
-    opacity: 0,
-    ease: "none"
-  }, 0.15)
-  .to(".hero-stamp", {
-    scale: 1.4,
-    rotation: 25,
-    ease: "none"
-  }, 0.2)
-  .to(".hero::before", {
-    opacity: 0,
-    ease: "none"
-  }, 0);
 
 /* =========================================
    ABREEZ 2027 — CINEMATIC LUXURY EXPERIENCE
@@ -199,6 +297,12 @@ if (window.gsap) {
         rotationY: 12,
         transformPerspective: 1000
       });
+      gsap.set(".hero-benefit-card", {
+  opacity: 0,
+  y: 45,
+  scale: 0.94,
+  filter: "blur(8px)"
+});
 
       // Main entrance film
       const intro = gsap.timeline({
@@ -239,6 +343,14 @@ if (window.gsap) {
           filter: "blur(0px)",
           duration: 0.9
         }, "-=0.75")
+        .to(".hero-countdown", {
+  opacity: 1,
+  y: 0,
+  scale: 1,
+  filter: "blur(0px)",
+  duration: 1,
+  ease: "power3.out"
+}, "-=0.45")
         .to(".hero-2027 .hero-actions", {
           opacity: 1,
           y: 0,
@@ -265,6 +377,15 @@ if (window.gsap) {
           stagger: 0.16,
           ease: "expo.out"
         }, "-=0.65");
+        intro.to(".hero-benefit-card", {
+  opacity: 1,
+  y: 0,
+  scale: 1,
+  filter: "blur(0px)",
+  duration: 1,
+  stagger: 0.2,
+  ease: "power3.out"
+}, "-=0.5");
 
       // Slow cinematic image movement
       gsap.to(".hero-product-card img", {
@@ -275,17 +396,17 @@ if (window.gsap) {
       });
 
       // Layered scroll movement
-      gsap.to(".hero-copy", {
-        y: -100,
-        opacity: 0.25,
-        ease: "none",
-        scrollTrigger: {
-          trigger: hero,
-          start: "top top",
-          end: "bottom top",
-          scrub: 1
-        }
-      });
+     gsap.to(".hero-copy", {
+  x: -100,
+  opacity: 0,
+  ease: "none",
+  scrollTrigger: {
+    trigger: hero,
+    start: "top top",
+    end: "+=160%",
+scrub: 2
+  }
+});
 
       gsap.to(".hero-products-area", {
         y: -45,
@@ -394,4 +515,46 @@ if (window.gsap && window.ScrollTrigger) {
     );
   }
 }
+
+/* =========================================
+   ABREEZ 2027 — LIVE NEW YEAR COUNTDOWN
+   Riyadh Time (UTC+3)
+========================================= */
+
+(() => {
+  const targetDate = new Date("2027-01-01T00:00:00+03:00").getTime();
+
+  const daysEl = document.getElementById("countDays");
+  const hoursEl = document.getElementById("countHours");
+  const minutesEl = document.getElementById("countMinutes");
+  const secondsEl = document.getElementById("countSeconds");
+
+  if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+  function updateCountdown() {
+    const now = Date.now();
+    const distance = Math.max(0, targetDate - now);
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((distance / (1000 * 60)) % 60);
+    const seconds = Math.floor((distance / 1000) % 60);
+
+    daysEl.textContent = String(days).padStart(2, "0");
+    hoursEl.textContent = String(hours).padStart(2, "0");
+    minutesEl.textContent = String(minutes).padStart(2, "0");
+    secondsEl.textContent = String(seconds).padStart(2, "0");
+
+    if (distance === 0) {
+      const label = document.querySelector(".countdown-label");
+      const caption = document.querySelector(".countdown-caption");
+
+      if (label) label.textContent = "HAPPY NEW YEAR 2027";
+      if (caption) caption.textContent = "A new chapter begins. Celebrate with Abreez.";
+    }
+  }
+
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+})();
 

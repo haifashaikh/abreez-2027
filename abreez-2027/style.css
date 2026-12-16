@@ -1341,3 +1341,1673 @@
     object-fit: contain;
     transform: scale(2.9);
 }
+/* NEW YEAR CAMPAIGN — HIDE NAVIGATION */
+.site-header {
+    display: none !important;
+}
+/* HIDE ANNOUNCEMENT BAR */
+.announcement {
+    display: none !important;
+}
+
+/* =========================================
+   ABREEZ 2027 — LUXURY HOURGLASS COUNTDOWN
+========================================= */
+
+.hero-countdown {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 38px;
+  padding: 20px 22px;
+  max-width: 490px;
+  position: relative;
+  border: 1px solid rgba(216, 184, 120, 0.28);
+  background: linear-gradient(
+    120deg,
+    rgba(216, 184, 120, 0.09),
+    rgba(7, 20, 38, 0.3)
+  );
+  backdrop-filter: blur(12px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.16);
+}
+
+.hourglass-wrap {
+  width: 65px;
+  height: 85px;
+  flex-shrink: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.hourglass {
+  width: 42px;
+  height: 68px;
+  position: relative;
+  filter: drop-shadow(0 0 10px rgba(216, 184, 120, 0.3));
+}
+
+.hourglass-glass {
+  position: absolute;
+  inset: 7px 2px;
+  overflow: hidden;
+  clip-path: polygon(0 0, 100% 0, 58% 50%, 100% 100%, 0 100%, 42% 50%);
+  background: linear-gradient(
+    90deg,
+    rgba(243, 223, 174, 0.12),
+    rgba(255, 255, 255, 0.3),
+    rgba(243, 223, 174, 0.08)
+  );
+  border-left: 1px solid rgba(243, 223, 174, 0.8);
+  border-right: 1px solid rgba(243, 223, 174, 0.8);
+}
+
+.hourglass-cap {
+  position: absolute;
+  left: 0;
+  width: 42px;
+  height: 5px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #8f6935, #f3dfae, #a77b3f);
+  box-shadow: 0 0 8px rgba(216, 184, 120, 0.35);
+}
+
+.hourglass-cap.top {
+  top: 3px;
+}
+
+.hourglass-cap.bottom {
+  bottom: 3px;
+}
+
+.sand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #e8c477;
+  box-shadow: 0 0 12px rgba(232, 196, 119, 0.55);
+}
+
+.sand-top {
+  top: 0;
+  width: 27px;
+  height: 22px;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top center;
+  animation: sandTopFlow 5s ease-in-out infinite;
+}
+
+.sand-stream {
+  position: absolute;
+  top: 28%;
+  left: 50%;
+  width: 2px;
+  height: 29px;
+  background: linear-gradient(
+    to bottom,
+    rgba(245, 213, 142, 0.2),
+    #f5d58e,
+    rgba(245, 213, 142, 0.8)
+  );
+  transform: translateX(-50%);
+  transform-origin: top;
+  animation: sandStreamFlow 0.8s ease-in-out infinite;
+}
+
+.sand-stream::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: -1px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #fff0bd;
+  box-shadow: 0 0 7px #e8c477;
+  animation: sandGrain 0.8s linear infinite;
+}
+
+.sand-bottom {
+  bottom: 0;
+  width: 25px;
+  height: 19px;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  transform-origin: bottom center;
+  animation: sandBottomFlow 5s ease-in-out infinite;
+}
+
+.hourglass-glow {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background: rgba(216, 184, 120, 0.12);
+  filter: blur(20px);
+  z-index: -1;
+  animation: hourglassGlow 3s ease-in-out infinite alternate;
+}
+
+
+@keyframes sandTopFlow {
+  0%, 5% {
+    transform: translateX(-50%) scaleY(1);
+  }
+  90%, 100% {
+    transform: translateX(-50%) scaleY(0.12);
+  }
+}
+
+@keyframes sandBottomFlow {
+  0%, 5% {
+    transform: translateX(-50%) scaleY(0.12);
+  }
+  90%, 100% {
+    transform: translateX(-50%) scaleY(1);
+  }
+}
+
+@keyframes sandStreamFlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateX(-50%) scaleY(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: translateX(-50%) scaleY(1);
+  }
+}
+
+@keyframes sandGrain {
+  0% {
+    transform: translateY(-8px);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(9px);
+    opacity: 0;
+  }
+}
+
+
+@keyframes hourglassGlow {
+  from { opacity: 0.4; transform: scale(0.85); }
+  to { opacity: 1; transform: scale(1.15); }
+}
+
+.countdown-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.countdown-label {
+  display: block;
+  color: #d8b878;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  margin-bottom: 12px;
+}
+
+.countdown-units {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.countdown-unit strong {
+  color: #fff4dc;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-unit span {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 7px;
+  letter-spacing: 1.2px;
+}
+
+.countdown-caption {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 9px;
+  margin: 12px 0 0;
+  letter-spacing: 0.3px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .hero-countdown {
+    gap: 12px;
+    padding: 16px 12px;
+    margin-top: 25px;
+  }
+
+  .hourglass-wrap {
+    width: 48px;
+  }
+
+  .countdown-units {
+    gap: 10px;
+  }
+
+  .countdown-unit strong {
+    font-size: 20px;
+  }
+
+  .countdown-unit span {
+    font-size: 6px;
+  }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  .sand-top,
+  .sand-stream,
+  .sand-bottom,
+  .hourglass-glow {
+    animation: none !important;
+  }
+}
+
+/* ABREEZ 2027 — HERO SCROLL HEIGHT FIX */
+
+.hero-2027 {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: clip !important;
+}
+
+.hero-inner {
+    min-height: 0 !important;
+    padding-top: 115px !important;
+    padding-bottom: 55px !important;
+}
+
+@media (max-width: 1000px) {
+    .hero-inner {
+        padding-top: 110px !important;
+        padding-bottom: 55px !important;
+    }
+}
+/* =====================================
+   ABREEZ 2027 — PREMIUM BENEFITS SECTION
+===================================== */
+
+.trust-strip {
+    background: #071426 !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 45px 8% 65px !important;
+    min-height: auto !important;
+}
+
+.trust-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 30px;
+    background: linear-gradient(
+        135deg,
+        #102238,
+        #0b1a2d
+    );
+    border: 1px solid rgba(216, 184, 120, 0.28);
+    border-radius: 4px;
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.trust-card:hover {
+    border-color: #D8B878;
+    transform: translateY(-4px);
+}
+
+.trust-icon {
+    color: #D8B878 !important;
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.trust-kicker {
+    display: block;
+    color: #D8B878;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.trust-card h3 {
+    color: #F6F0E3;
+    font-size: 19px;
+    font-weight: 500;
+    margin: 0 0 9px;
+}
+
+.trust-card p {
+    color: rgba(246, 240, 227, 0.65);
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .trust-strip {
+        grid-template-columns: 1fr;
+        padding: 25px 6% 45px !important;
+    }
+
+    .trust-card {
+        padding: 23px;
+    }
+}
+
+/* =========================================
+   ABREEZ 2027 — EDITORIAL HERO GRID
+========================================= */
+
+.hero-editorial-grid {
+    display: grid !important;
+    grid-template-columns: 1.05fr 1fr 1fr !important;
+    grid-template-rows: minmax(155px, 0.85fr) minmax(190px, 1fr) !important;
+    gap: 14px !important;
+    align-items: stretch;
+}
+
+/* Large featured product */
+.hero-editorial-grid .hero-product-featured {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    min-height: 0;
+}
+
+/* Product image containers */
+.hero-editorial-grid .hero-product-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.hero-editorial-grid .hero-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Small benefit cards */
+.hero-benefit-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    min-width: 0;
+    background: linear-gradient(145deg, #142941, #0c1b2e);
+    border: 1px solid rgba(216, 184, 120, 0.3);
+    border-radius: 4px;
+}
+
+.hero-benefit-card > span {
+    color: #D8B878;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.hero-benefit-card h3 {
+    color: #F6F0E3;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 9px;
+}
+
+.hero-benefit-card p {
+    color: rgba(246, 240, 227, 0.68);
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Wide horizontal product */
+.hero-editorial-grid .hero-product-wide {
+    grid-column: 2 / 4;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 44% 56%;
+    min-width: 0;
+    min-height: 0;
+}
+
+.hero-product-wide .hero-product-image {
+    height: 100%;
+}
+
+.hero-product-wide .hero-product-info {
+    position: relative;
+    inset: auto;
+    align-self: center;
+    padding: 18px;
+    min-width: 0;
+}
+
+.hero-product-wide .hero-product-info h3 {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.hero-product-wide .hero-product-info p {
+    font-size: 11px;
+}
+
+.hero-product-wide .hero-product-info button {
+    margin-top: 12px;
+}
+
+/* Featured product details */
+.hero-product-featured .hero-product-info {
+    padding: 16px;
+}
+
+.hero-product-label {
+    position: absolute;
+    z-index: 3;
+    top: 12px;
+    left: 12px;
+    padding: 7px 10px;
+    background: rgba(7, 20, 38, 0.85);
+    color: #D8B878;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* Tablet and mobile */
+@media (max-width: 1000px) {
+    .hero-editorial-grid {
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: 320px auto auto !important;
+    }
+
+    .hero-editorial-grid .hero-product-featured {
+        grid-column: 1 / 3;
+        grid-row: 1;
+    }
+
+    .hero-editorial-grid .hero-product-wide {
+        grid-column: 1 / 3;
+        grid-row: 3;
+        min-height: 190px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-editorial-grid {
+        grid-template-columns: 1fr 1fr !important;
+        grid-template-rows: 300px auto auto 190px !important;
+    }
+
+    .hero-editorial-grid .hero-product-featured {
+        grid-column: 1 / 3;
+        grid-row: 1;
+    }
+
+    .hero-editorial-grid .hero-benefit-card {
+        padding: 14px;
+    }
+
+    .hero-benefit-card h3 {
+        font-size: 13px;
+    }
+
+    .hero-benefit-card p {
+        font-size: 10px;
+    }
+
+    .hero-editorial-grid .hero-product-wide {
+        grid-column: 1 / 3;
+        grid-row: 4;
+        grid-template-columns: 42% 58%;
+    }
+}
+
+/* ABREEZ 2027 — HERO GALLERY SIZE CORRECTION */
+
+.hero-editorial-grid {
+    height: 520px !important;
+    min-height: 520px !important;
+    grid-template-rows: 1fr 1fr !important;
+    align-self: center;
+}
+
+.hero-editorial-grid .hero-product-featured {
+    height: 100%;
+    min-height: 0;
+}
+
+.hero-editorial-grid .hero-benefit-card {
+    height: 100%;
+    min-height: 0;
+}
+
+.hero-editorial-grid .hero-product-wide {
+    height: 100%;
+    min-height: 0;
+}
+
+.hero-editorial-grid .hero-product-image img {
+    object-fit: cover;
+}
+
+.hero-product-wide .hero-product-info {
+    background: #102238;
+}
+
+@media (max-width: 1000px) {
+    .hero-editorial-grid {
+        height: auto !important;
+        min-height: 0 !important;
+        grid-template-rows: 320px 150px 190px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-editorial-grid {
+        grid-template-rows: 300px 145px 145px 190px !important;
+    }
+}
+
+/* =========================================
+   ABREEZ 2027 — PREMIUM HOVER INTERACTIONS
+========================================= */
+
+/* Product cards */
+.hero-editorial-grid .hero-product-card {
+    transition:
+        transform 0.45s cubic-bezier(.2,.8,.2,1),
+        border-color 0.45s ease,
+        box-shadow 0.45s ease;
+    will-change: transform;
+}
+
+.hero-editorial-grid .hero-product-card:hover {
+    transform: translateY(-8px);
+    border-color: #D8B878;
+    box-shadow:
+        0 18px 40px rgba(0,0,0,0.3),
+        0 0 22px rgba(216,184,120,0.12);
+}
+
+.hero-editorial-grid .hero-product-image img {
+    transition: transform 0.8s cubic-bezier(.2,.8,.2,1);
+}
+
+.hero-editorial-grid .hero-product-card:hover
+.hero-product-image img {
+    transform: scale(1.07);
+}
+
+/* Benefit cards */
+.hero-editorial-grid .hero-benefit-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(216,184,120,0.25);
+    transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        background 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.hero-editorial-grid .hero-benefit-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        120deg,
+        transparent 20%,
+        rgba(216,184,120,0.10) 50%,
+        transparent 80%
+    );
+    transform: translateX(-120%);
+    transition: transform 0.8s ease;
+    pointer-events: none;
+}
+
+.hero-editorial-grid .hero-benefit-card:hover {
+    transform: translateY(-6px);
+    border-color: #D8B878;
+    background: linear-gradient(145deg, #1a3049, #102238);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.hero-editorial-grid .hero-benefit-card:hover::before {
+    transform: translateX(120%);
+}
+
+/* Benefit text */
+.hero-benefit-card h3 {
+    transition: color 0.35s ease;
+}
+
+.hero-benefit-card:hover h3 {
+    color: #D8B878;
+}
+
+.hero-benefit-card > span {
+    transition: letter-spacing 0.35s ease;
+}
+
+.hero-benefit-card:hover > span {
+    letter-spacing: 3px;
+}
+
+/* Accessible motion preference */
+@media (prefers-reduced-motion: reduce) {
+    .hero-editorial-grid *,
+    .hero-editorial-grid *::before {
+        transition: none !important;
+    }
+}
+
+/* =========================================
+   ABREEZ 2027 — BOLD BENEFIT PANELS
+========================================= */
+
+.hero-editorial-grid .hero-benefit-card {
+    background:
+        linear-gradient(145deg, #1b3049 0%, #102238 65%, #0b1a2d 100%);
+    border: 1px solid rgba(216, 184, 120, 0.55);
+    padding: 28px;
+    justify-content: center;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.05),
+        0 12px 30px rgba(0,0,0,0.18);
+}
+
+/* Strong benefit heading */
+.hero-benefit-card h3 {
+    font-family: inherit;
+    color: #F6F0E3;
+    font-size: clamp(19px, 1.5vw, 25px);
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 10px 0 12px;
+    letter-spacing: -0.4px;
+}
+
+/* Gold offer label */
+.hero-benefit-card > span {
+    color: #D8B878;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+/* Supporting information */
+.hero-benefit-card p {
+    color: rgba(246, 240, 227, 0.82);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.75;
+    max-width: 280px;
+}
+
+/* Gold decorative accent */
+.hero-benefit-card::after {
+    content: "";
+    position: absolute;
+    left: 28px;
+    bottom: 18px;
+    width: 38px;
+    height: 2px;
+    background: #D8B878;
+    opacity: 0.8;
+    transition: width 0.4s ease;
+}
+
+.hero-benefit-card:hover::after {
+    width: 75px;
+}
+
+/* Keep the hover premium */
+.hero-editorial-grid .hero-benefit-card:hover {
+    background: linear-gradient(145deg, #243c57, #142941);
+    border-color: #E7CC91;
+    box-shadow:
+        0 18px 40px rgba(0,0,0,0.3),
+        0 0 25px rgba(216,184,120,0.13);
+}
+/* HERITAGE PLANNER — PRODUCT NAME & PRICE */
+
+.heritage-product-info {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 22px 18px !important;
+}
+
+.heritage-product-info h3 {
+    color: #F6F0E3;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    max-width: 280px;
+    margin-bottom: 10px;
+}
+
+.heritage-product-info .heritage-price {
+    color: #D8B878;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    direction: rtl;
+}
+
+@media (max-width: 600px) {
+    .heritage-product-info h3 {
+        font-size: 14px;
+    }
+
+    .heritage-product-info .heritage-price {
+        font-size: 19px;
+    }
+}
+/* Planner card layout correction */
+.hero-editorial-grid .heritage-product-info {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+    gap: 14px;
+    padding: 20px 18px !important;
+}
+
+.heritage-product-info h3 {
+    width: 100%;
+    max-width: none !important;
+    font-size: 17px;
+    line-height: 1.45;
+    margin: 0;
+}
+
+.heritage-product-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+}
+
+.heritage-product-actions .heritage-price {
+    flex-shrink: 0;
+    font-size: 22px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.heritage-product-actions .hero-add-button {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 8px;
+    white-space: nowrap;
+    font-size: 10px;
+}
+
+@media (max-width: 600px) {
+    .heritage-product-info h3 {
+        font-size: 15px;
+    }
+}
+.heritage-product-actions .hero-add-button {
+    flex: 0 0 150px !important;
+    width: 150px !important;
+    max-width: 150px !important;
+    padding: 13px 8px !important;
+}
+/* Show the complete planner infographic */
+.hero-editorial-grid .hero-product-featured .hero-product-image {
+    background: #ffffff !important;
+    overflow: hidden;
+}
+
+.hero-editorial-grid .hero-product-featured .hero-product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    display: block;
+}
+.hero-benefit-card,
+.hero-benefit-card * {
+    cursor: default !important;
+    user-select: none;
+    -webkit-user-select: none;
+}
+/* Wooden gift set — show full image */
+.hero-editorial-grid .hero-product-wide .hero-product-image {
+    background: #ffffff !important;
+    overflow: hidden;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+}
+.hero-product-wide .hero-add-button {
+    min-width: 145px !important;
+    width: 145px !important;
+    padding: 13px 12px !important;
+    white-space: nowrap !important;
+    font-size: 10px !important;
+    flex-shrink: 0;
+}
+/* Wooden Gift Set — balanced horizontal card */
+.hero-editorial-grid .hero-product-wide {
+    display: grid !important;
+    grid-template-columns: 42% 58% !important;
+    grid-template-rows: 190px !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    overflow: hidden;
+    align-items: stretch;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-image {
+    width: 100%;
+    height: 190px !important;
+    min-height: 190px !important;
+    overflow: hidden;
+    background: #fff;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover !important;
+    object-position: center;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-info {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 22px !important;
+    height: 100%;
+    min-width: 0;
+}
+
+.hero-product-wide .hero-product-info h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.hero-product-wide .hero-add-button {
+    width: 155px !important;
+    min-width: 155px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0;
+}
+/* ===================================
+   ABREEZ 2027 — HERO CARD REFINEMENT
+=================================== */
+
+/* Wooden gift card */
+.hero-editorial-grid .hero-product-wide {
+    display: grid !important;
+    grid-template-columns: 38% 62% !important;
+    grid-template-rows: 190px !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    overflow: hidden;
+    border: 1px solid rgba(216,184,120,0.4);
+    border-radius: 3px;
+    background: #102238;
+}
+
+/* Image */
+.hero-editorial-grid .hero-product-wide .hero-product-image {
+    height: 190px !important;
+    min-height: 190px !important;
+    overflow: hidden;
+    background: #fff;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center;
+}
+
+/* Remove image overlay */
+.hero-editorial-grid .hero-product-wide .hero-product-image::after {
+    display: none !important;
+}
+
+/* Product information */
+.hero-editorial-grid .hero-product-wide .hero-product-info {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 24px 26px !important;
+    min-width: 0;
+    height: 100%;
+    background: #102238;
+}
+
+.hero-product-wide .hero-product-info h3 {
+    color: #F6F0E3;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.hero-product-wide .hero-product-info p {
+    color: rgba(246,240,227,0.68);
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Add to bag button */
+.hero-product-wide .hero-add-button {
+    width: 150px !important;
+    min-width: 150px !important;
+    padding: 13px 12px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0;
+    font-size: 10px;
+}
+
+/* Refined card edges */
+.hero-editorial-grid .hero-product-card,
+.hero-editorial-grid .hero-benefit-card {
+    border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .hero-editorial-grid .hero-product-wide {
+        grid-template-columns: 40% 60% !important;
+        grid-template-rows: 160px !important;
+        height: 160px !important;
+        min-height: 160px !important;
+    }
+
+    .hero-editorial-grid .hero-product-wide .hero-product-image {
+        height: 160px !important;
+        min-height: 160px !important;
+    }
+
+    .hero-editorial-grid .hero-product-wide .hero-product-info {
+        padding: 12px !important;
+        gap: 9px;
+    }
+
+    .hero-product-wide .hero-product-info h3 {
+        font-size: 14px;
+    }
+
+    .hero-product-wide .hero-product-info p {
+        font-size: 10px;
+    }
+
+    .hero-product-wide .hero-add-button {
+        width: 135px !important;
+        min-width: 135px !important;
+        font-size: 9px !important;
+    }
+}
+/* Wooden Gift Set — match planner card height */
+.hero-editorial-grid .hero-product-wide {
+    grid-template-rows: 250px !important;
+    height: 250px !important;
+    min-height: 250px !important;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-image {
+    height: 250px !important;
+    min-height: 250px !important;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-info {
+    height: 250px !important;
+    justify-content: center !important;
+}
+/* Wooden gift set — better image visibility */
+.hero-editorial-grid .hero-product-wide .hero-product-image {
+    background: #ffffff !important;
+    padding: 10px !important;
+    box-sizing: border-box;
+}
+
+.hero-editorial-grid .hero-product-wide .hero-product-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+}
+
+/* PLANNER — PRODUCT POPUP IMAGE FIX */
+#productModal .modal-layout > img {
+    display: block !important;
+    width: 100% !important;
+    height: 360px !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    background: #ffffff !important;
+    padding: 12px;
+    box-sizing: border-box;
+    border-radius: 3px;
+}
+/* REMOVE TEXT LABELS FROM HERO PRODUCT IMAGES */
+.hero-editorial-grid .hero-product-label {
+    display: none !important;
+}
+/* REDUCE PLANNER IMAGE SIZE */
+.hero-editorial-grid .hero-product-featured .hero-product-image img {
+    width: 86% !important;
+    height: 86% !important;
+    object-fit: contain !important;
+    margin: auto;
+    display: block;
+}
+/* REMOVE TEXT CURSOR FROM HERO PRODUCT TITLES */
+.hero-editorial-grid .hero-product-info h3 {
+    caret-color: transparent !important;
+    cursor: default !important;
+    user-select: none;
+}
+/* REMOVE TEXT CURSOR FROM BOTH HERO PRODUCT TITLES */
+.hero-editorial-grid .hero-product-info h3 {
+    caret-color: transparent !important;
+    cursor: default !important;
+    user-select: none;
+}
+/* WOODEN GIFT — REMOVE TEXT INSERTION CURSOR */
+.hero-product-wide .hero-product-info,
+.hero-product-wide .hero-product-info h3,
+.hero-product-wide .hero-product-info p {
+    cursor: default !important;
+    caret-color: transparent !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+}
+/* =========================================
+   GLOBAL TEXT — REMOVE TEXT CARET
+========================================= */
+
+html,
+body,
+body *:not(input):not(textarea):not(select):not([contenteditable="true"]) {
+    caret-color: transparent !important;
+}
+
+/* Prevent text editing throughout the website */
+body *:not(input):not(textarea):not(select):not([contenteditable="true"]) {
+    -webkit-user-select: none !important;
+    user-select: none !important;
+}
+
+/* =========================================
+   ABREEZ 2027 — FULL WEBSITE MIDNIGHT BLUE
+========================================= */
+
+:root {
+    --navy: #071426;
+    --navy-light: #102238;
+    --gold: #D8B878;
+    --cream: #F6F0E3;
+}
+
+/* Main page background */
+html,
+body {
+    background: var(--navy) !important;
+    color: var(--cream);
+}
+
+/* Main content sections */
+.section,
+.products-section,
+.service-grid {
+    background: var(--navy) !important;
+    color: var(--cream);
+}
+
+/* Section headings and descriptions */
+.section h2,
+.faq-section h2,
+.section-heading h2 {
+    color: var(--cream);
+}
+
+.section-subtitle,
+.product-category,
+.product-name,
+.product-bottom,
+.service-grid h3,
+.service-grid p {
+    color: rgba(246, 240, 227, 0.8);
+}
+
+/* Category cards */
+.category-card {
+    background: linear-gradient(
+        145deg,
+        #183653,
+        #102238
+    ) !important;
+    color: var(--cream) !important;
+    border: 1px solid rgba(216, 184, 120, 0.3);
+}
+
+.category-card:hover {
+    border-color: var(--gold);
+}
+
+/* Product cards */
+.product-image {
+    background: #102238 !important;
+    border: 1px solid rgba(216, 184, 120, 0.18);
+}
+
+.product-tag,
+.quick-add {
+    background: #183653;
+    color: var(--cream);
+}
+
+.product-name {
+    color: var(--cream);
+}
+
+.details-link {
+    color: var(--gold);
+}
+
+/* Personalisation section */
+.personalisation {
+    background: linear-gradient(
+        135deg,
+        #102238,
+        #0b1c32
+    ) !important;
+    border: 1px solid rgba(216, 184, 120, 0.25);
+}
+
+.personal-copy h2,
+.personal-copy p:not(.eyebrow) {
+    color: var(--cream);
+}
+
+/* Corporate gifting section */
+.corporate-section {
+    background: linear-gradient(
+        135deg,
+        #102238,
+        #0b1c32
+    ) !important;
+    border: 1px solid rgba(216, 184, 120, 0.25);
+}
+
+.corporate-copy h2,
+.corporate-copy p:not(.eyebrow),
+.corporate-side,
+.corporate-side p {
+    color: var(--cream);
+}
+
+.corporate-side {
+    border-color: rgba(216, 184, 120, 0.35);
+}
+
+/* Services */
+.service-grid article {
+    border-color: rgba(216, 184, 120, 0.3);
+}
+
+.service-icon {
+    color: var(--gold);
+}
+
+/* FAQ */
+.faq-section {
+    background: #102238 !important;
+    color: var(--cream);
+}
+
+.faq-list details {
+    border-color: rgba(216, 184, 120, 0.25);
+}
+
+.faq-list summary {
+    color: var(--cream);
+}
+
+.faq-list p {
+    color: rgba(246, 240, 227, 0.7);
+}
+
+/* Footer */
+.footer {
+    background: #050F1D !important;
+    color: var(--cream);
+    border-top: 1px solid rgba(216, 184, 120, 0.25);
+}
+
+/* Cart and product popup */
+.cart-drawer,
+.product-modal {
+    background: #102238 !important;
+    color: var(--cream);
+}
+
+.drawer-head h2,
+.modal-layout h2,
+.cart-item h4 {
+    color: var(--cream);
+}
+
+.cart-item p,
+.modal-layout p,
+.drawer-bottom p {
+    color: rgba(246, 240, 227, 0.7);
+}
+
+.drawer-head,
+.cart-item,
+.drawer-bottom {
+    border-color: rgba(216, 184, 120, 0.25);
+}
+
+/* Search and filters */
+.search-box {
+    border-color: rgba(216, 184, 120, 0.4);
+}
+
+.search-box input,
+.product-tools select {
+    color: var(--cream);
+}
+
+.filter-chip {
+    color: var(--cream);
+    border-color: rgba(216, 184, 120, 0.35);
+}
+
+.filter-chip.active,
+.filter-chip:hover {
+    background: var(--gold);
+    color: var(--navy);
+    border-color: var(--gold);
+}
+/* =====================================
+   ABREEZ 2027 — FULL WEBSITE CALENDAR THEME
+   STEP 1: GLOBAL BACKGROUND
+===================================== */
+
+body {
+    background: #071426 !important;
+    color: #F6F0E3;
+}
+
+/* Calendar grid across the entire website */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.16;
+
+    background-image:
+        linear-gradient(rgba(216,184,120,0.22) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(216,184,120,0.22) 1px, transparent 1px);
+
+    background-size: 100px 100px;
+}
+
+/* Large translucent 2027 background detail */
+body::after {
+    content: "2027";
+    position: fixed;
+    right: -35px;
+    bottom: -100px;
+    z-index: 0;
+    pointer-events: none;
+
+    font-family: Georgia, serif;
+    font-size: clamp(180px, 32vw, 460px);
+    font-weight: bold;
+    line-height: 1;
+    color: rgba(216,184,120,0.035);
+}
+
+/* Keep website content above the background */
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Let the calendar background show through the main sections */
+.section,
+.products-section,
+.personalisation,
+.corporate-section,
+.faq-section,
+.footer {
+    background: transparent !important;
+}
+
+/* =================================================
+   ABREEZ 2027 — EDITORIAL LUXURY COLLECTION
+   Premium calendar campaign / 20-product catalogue
+================================================= */
+
+/* Main collection */
+.products-section {
+    position: relative;
+    padding: 100px 7% 120px !important;
+    background: transparent !important;
+}
+
+/* Editorial heading */
+.products-section .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 35px;
+    margin-bottom: 42px;
+}
+
+.products-section .eyebrow {
+    color: #D8B878 !important;
+    font-size: 10px;
+    letter-spacing: .25em;
+    margin-bottom: 18px;
+}
+
+.products-section h2 {
+    color: #F6F0E3 !important;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 64px) !important;
+    font-weight: 400 !important;
+    line-height: 1.05;
+    letter-spacing: -.045em;
+}
+
+.products-section .section-subtitle {
+    color: rgba(246,240,227,.65) !important;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 440px;
+}
+
+/* Search and sort */
+.products-section .product-tools {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.products-section .search-box {
+    border-bottom: 1px solid rgba(216,184,120,.55);
+    padding: 10px 0;
+}
+
+.products-section .search-box span,
+.products-section .search-box input {
+    color: #F6F0E3 !important;
+}
+
+.products-section .search-box input::placeholder {
+    color: rgba(246,240,227,.48);
+}
+
+.products-section .product-tools select {
+    color: #F6F0E3 !important;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(216,184,120,.55);
+    padding: 10px 4px;
+}
+
+/* Elegant filter navigation */
+.products-section .filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 32px 0 38px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(216,184,120,.2);
+}
+
+.products-section .filter-chip {
+    border: 1px solid rgba(216,184,120,.35);
+    border-radius: 2px;
+    background: transparent;
+    color: #F6F0E3;
+    padding: 10px 17px;
+    font-size: 10px;
+    letter-spacing: .04em;
+    transition: all .25s ease;
+}
+
+.products-section .filter-chip.active,
+.products-section .filter-chip:hover {
+    background: #D8B878;
+    border-color: #D8B878;
+    color: #071426;
+}
+
+/* Four-column catalogue */
+.products-section .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 48px;
+}
+
+/* Clean editorial cards */
+.products-section .product-card {
+    min-width: 0;
+    padding: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    transition: transform .3s ease;
+}
+
+.products-section .product-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Ivory product photography */
+.products-section .product-image {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #F3EEE4;
+    border: none;
+}
+
+.products-section .product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 18px;
+    box-sizing: border-box;
+    mix-blend-mode: normal !important;
+    filter: none !important;
+    transition: transform .5s ease;
+}
+
+.products-section .product-card:hover .product-image img {
+    transform: scale(1.045);
+}
+
+/* Small refined product labels */
+.products-section .product-tag {
+    top: 13px;
+    left: 13px;
+    background: #102238;
+    color: #F6F0E3;
+    padding: 8px 10px;
+    font-size: 8px;
+    letter-spacing: .1em;
+}
+
+/* Product details */
+.products-section .product-info {
+    padding: 17px 1px 0;
+}
+
+.products-section .product-category {
+    color: #D8B878;
+    font-size: 9px;
+    letter-spacing: .16em;
+}
+
+.products-section .product-name {
+    color: #F6F0E3;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 9px 0 13px;
+    min-height: 50px;
+}
+
+.products-section .product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(216,184,120,.25);
+    color: #D8B878;
+}
+
+.products-section .product-price {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.products-section .details-link {
+    color: #F6F0E3;
+    font-size: 10px;
+    text-underline-offset: 4px;
+}
+
+/* Add to bag */
+.products-section .quick-add {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    background: #D8B878;
+    color: #071426;
+    border: none;
+    padding: 13px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: .25s ease;
+}
+
+.products-section .product-card:hover .quick-add {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Campaign disclaimer */
+.products-section .demo-note {
+    color: rgba(246,240,227,.5);
+    margin-top: 50px;
+    font-size: 10px;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .products-section .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 38px 18px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .products-section {
+        padding: 65px 5% 80px !important;
+    }
+
+    .products-section .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .products-section .product-tools {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .products-section .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 13px;
+    }
+
+    .products-section .product-image img {
+        padding: 10px;
+    }
+
+    .products-section .product-name {
+        font-size: 16px;
+        min-height: 46px;
+    }
+
+    .products-section .quick-add {
+        opacity: 1;
+        transform: none;
+        padding: 11px 5px;
+        font-size: 8px;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}

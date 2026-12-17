@@ -1,27 +1,6 @@
 
 const products = [
-    {
-        id: 1,
-        name: "The Daily Planner",
-        ar: "مخطط يومي",
-        category: "stationery",
-        price: 89,
-        tag: "2027 edit",
-        image: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80",
-        desc: "A considered space for plans, priorities and the little things worth remembering.",
-        arDesc: "مساحة أنيقة لتنظيم الخطط والأولويات والتفاصيل اليومية."
-    },
-    {
-        id: 2,
-        name: "Signature Notebook",
-        ar: "دفتر سيجنتشر",
-        category: "stationery",
-        price: 65,
-        tag: "Bestseller",
-        image: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80",
-        desc: "A timeless notebook for ideas, notes and new beginnings.",
-        arDesc: "دفتر أنيق للأفكار والملاحظات والبدايات الجديدة."
-    },
+    
     {
         id: 3,
         name: "Eco-Friendly Wheat Straw Cup with Bamboo Lid",
@@ -44,18 +23,7 @@ const products = [
         desc: "A stylish 400ml thermo mug designed to keep your favourite drink close throughout the day.",
         arDesc: "كوب حراري أنيق بسعة 400 مل، مثالي للاستمتاع بمشروبك المفضل طوال اليوم."
     },
-    {
-        id: 5,
-        name: "Wireless Desk Charger",
-        ar: "شاحن مكتبي لاسلكي",
-        category: "electronics",
-        price: 149,
-        tag: "Smart living",
-        image: "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=800&q=80",
-        desc: "A clean, convenient addition to a more organised workspace.",
-        arDesc: "إضافة عملية وأنيقة لمساحة عمل أكثر ترتيباً."
-    },
-  
+    
     {
         id: 13,
         name: "Solid Beechwood Coaster Set (6-Piece) with Holder",
@@ -85,7 +53,9 @@ const products = [
   category: "gifts",
   price: 450,
   tag: "PREMIUM",
-  image: "images/cross-executive-gift-set.png"
+  image: "images/cross-executive-gift-set.png",
+  desc: "A sophisticated executive gift set featuring a premium black notebook, an elegant CROSS pen and a Saudi heritage gold medallion. A thoughtful choice for corporate gifting and distinguished occasions.",
+arDesc: "طقم هدايا تنفيذي فاخر يضم دفتر ملاحظات أسود أنيق، وقلم كروس راقٍ، وميدالية ذهبية بطابع التراث السعودي. خيار مميز للهدايا المؤسسية والمناسبات الخاصة.",
 },
 {
   id: 16,
@@ -94,7 +64,9 @@ const products = [
   category: "gifts",
   price: 55,
   tag: "GIFT",
-  image: "images/saudi-palm-swords-ornament.png"
+  image: "images/saudi-palm-swords-ornament.png",
+  desc: "A decorative Saudi heritage ornament featuring the iconic palm tree and crossed swords in elegant green and gold finishes. A distinctive keepsake celebrating Saudi identity.",
+arDesc: "قطعة ديكور مستوحاة من التراث السعودي، تجمع بين النخلة والسيفين المتقاطعين باللونين الأخضر والذهبي. تذكار مميز يحتفي بالهوية السعودية.",
 },
 {
   id: 17,
@@ -103,7 +75,9 @@ const products = [
   category: "gifts",
   price: 499,
   tag: "GIFT",
-  image: "images/coach-womens-gift-set.png"
+  image: "images/coach-womens-gift-set.png",
+  desc: "A beautifully presented Coach New York fragrance gift set featuring a 90ml Eau de Parfum, a 7.5ml travel-size fragrance and a 100ml body lotion. An elegant gift for fragrance lovers.",
+arDesc: "طقم عطور أنيق من كوتش نيويورك يضم عطر أو دو بارفيوم بحجم 90 مل، وعطر بحجم 7.5 مل، ولوشن للجسم بحجم 100 مل. هدية راقية لمحبي العطور.",
 },
 {
   id: 18,
@@ -112,7 +86,9 @@ const products = [
   category: "gifts",
   price: 599,
   tag: "PREMIUM",
-  image: "images/lowe-diriyah-gift-set.png"
+  image: "images/lowe-diriyah-gift-set.png",
+  desc: "An elegant gifting set inspired by Diriyah, combining a distinctive perfume presentation with a wooden incense holder. A refined blend of fragrance, hospitality and Saudi-inspired design.",
+arDesc: "طقم هدايا أنيق مستوحى من الدرعية، يجمع بين عطر مميز وحامل بخور خشبي. تجربة تجمع بين عبق العطور وكرم الضيافة والتصميم المستلهم من التراث السعودي.",
 },
 {
   id: 19,
@@ -121,7 +97,9 @@ const products = [
   category: "gifts",
   price: 690,
   tag: "GIFT",
-  image: "images/cross-saudi-heritage-gift-set.png"
+  image: "images/cross-saudi-heritage-gift-set.png",
+  desc: "A premium Saudi heritage gift set featuring an elegant CROSS pen, a wallet and carefully selected national-inspired souvenirs, presented in a luxurious green gift box.",
+arDesc: "طقم هدايا فاخر بطابع سعودي يضم قلم كروس أنيق، ومحفظة، ومجموعة من التذكارات المستوحاة من الهوية الوطنية، داخل صندوق هدايا أخضر فاخر.",
 },
 {
   id: 20,
@@ -130,7 +108,9 @@ const products = [
   category: "gifts",
   price: 225,
   tag: "GIFT",
-  image: "images/chase-plus-wallet-pen-set.png"
+  image: "images/chase-plus-wallet-pen-set.png",
+  desc: "A refined men's gift set featuring a genuine leather RFID wallet and a stylish Lexor rose gold pen. A practical and elegant combination for everyday use and professional gifting.",
+arDesc: "طقم هدايا رجالي أنيق يضم محفظة من الجلد الطبيعي مزودة بحماية RFID، وقلم ليكسور بتفاصيل ذهبية وردية. يجمع بين العملية والأناقة للاستخدام اليومي والهدايا المهنية.",
 },
 
 {
@@ -140,7 +120,10 @@ const products = [
   category: "bags",
   price: 160,
   tag: "BAG",
-  image: "images/rivacase-laptop-backpack.png"
+  image: "images/rivacase-laptop-backpack.png",
+  desc: "A modern laptop backpack designed for work, commuting and travel. Features a dedicated 15.6-inch laptop compartment, hidden storage pockets and a convenient USB port.",
+arDesc: "حقيبة ظهر عصرية للعمل والتنقل والسفر، تتميز بحجرة مخصصة للابتوب حتى 15.6 بوصة، وجيوب مخفية للتخزين، ومنفذ USB عملي.",
+  
 },
 {
   id: 22,
@@ -149,7 +132,9 @@ const products = [
   category: "bags",
   price: 99,
   tag: "BAG",
-  image: "images/troika-business-tech-pouch.png"
+  image: "images/troika-business-tech-pouch.png",
+  desc: "A practical navy-blue tech pouch designed to organize everyday digital accessories, including charging cables, adapters, small gadgets and travel essentials.",
+arDesc: "حقيبة تنظيم تقنية باللون الكحلي، مصممة لحفظ وترتيب الإكسسوارات الإلكترونية مثل كابلات الشحن والمحولات والأجهزة الصغيرة ومستلزمات السفر.",
 },
 {
   id: 23,
@@ -158,7 +143,9 @@ const products = [
   category: "bags",
   price: 790,
   tag: "PREMIUM",
-  image: "images/cerruti-business-briefcase.png"
+  image: "images/cerruti-business-briefcase.png",
+  desc: "An elegant executive business bag featuring a refined black leather-look finish, signature taupe stripe and shoulder strap. Perfect for carrying laptops, documents and professional essentials.",
+arDesc: "حقيبة أعمال تنفيذية أنيقة بتصميم أسود فاخر يشبه الجلد، مع شريط بلون تاوب مميز وحزام كتف عملي. مثالية لحمل اللابتوب والمستندات ومستلزمات العمل.",
 },
 {
   id: 24,
@@ -167,7 +154,9 @@ const products = [
   category: "bags",
   price: 149,
   tag: "BAG",
-  image: "images/lowe-crescent-shoulder-bag.png"
+  image: "images/lowe-crescent-shoulder-bag.png",
+  desc: "A stylish crescent-shaped shoulder bag in ivory with contrasting black trim. Its elegant minimalist design makes it a versatile accessory for everyday outings.",
+arDesc: "حقيبة كتف أنيقة بتصميم كريسنت عصري، باللون العاجي مع حواف سوداء. تتميز بتصميم بسيط وراقٍ يناسب الاستخدام اليومي.",
 },
 {
   id: 25,
@@ -176,7 +165,9 @@ const products = [
   category: "bags",
   price: 85,
   tag: "BAG",
-  image: "images/chase-plus-card-holder.png"
+  image: "images/chase-plus-card-holder.png",
+  desc: "A compact credit card holder featuring a convenient pop-up design for quick card access and a secure snap closure. A practical solution for keeping essential cards organized.",
+arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إخراج سريعة للوصول إلى البطاقات بسهولة، مع إغلاق كبس آمن لتنظيم بطاقاتك الأساسية.",
 },
 {
   id: 26,
@@ -185,8 +176,178 @@ const products = [
   category: "bags",
   price: 15,
   tag: "ECO",
-  image: "images/rpet-crossbody-phone-pouch.png"
+  image: "images/rpet-crossbody-phone-pouch.png",
+  desc: "A lightweight navy-blue crossbody phone pouch made from recycled RPET material. Designed for convenient hands-free carrying of your phone and small personal essentials.",
+arDesc: "حقيبة هاتف جانبية خفيفة باللون الكحلي، مصنوعة من مادة RPET المعاد تدويرها. توفر طريقة عملية لحمل الهاتف والأغراض الشخصية الصغيرة.",
 },
+
+{
+    id: 27,
+    name: "Hardcover Weekly Planner Notebook – Forest Green",
+    ar: "دفتر مخطط أسبوعي بغلاف صلب – أخضر غامق",
+    category: "stationery",
+    price: 45,
+    tag: "NEW YEAR EDIT",
+    image: "images/weekly-planner-forest-green.png",
+    desc: "A stylish hardcover weekly planner designed to organise your schedule, priorities and everyday goals.",
+    arDesc: "مخطط أسبوعي أنيق بغلاف صلب لتنظيم جدولك وأولوياتك وأهدافك اليومية."
+},
+{
+    id: 28,
+    name: "Plain Black Notebook with Side Flap Closure",
+    ar: "دفتر أسود أنيق بإغلاق جانبي",
+    category: "stationery",
+    price: 90,
+    tag: "EXECUTIVE",
+    image: "images/black-notebook-flap.png",
+    desc: "A sophisticated black notebook featuring a practical side flap closure, perfect for professional notes and ideas.",
+    arDesc: "دفتر أسود بتصميم أنيق وإغلاق جانبي عملي، مثالي لتدوين الملاحظات والأفكار المهنية."
+},
+{
+    id: 29,
+    name: "Blue Patterned Notebook with Magnetic Button",
+    ar: "دفتر أزرق مزخرف بإغلاق مغناطيسي",
+    category: "stationery",
+    price: 69,
+    tag: "BESTSELLER",
+    image: "images/blue-magnetic-notebook.png",
+    desc: "A beautifully patterned notebook finished with a magnetic button closure for everyday writing.",
+    arDesc: "دفتر بتصميم أزرق مزخرف ولمسة أنيقة مع إغلاق مغناطيسي، مناسب للاستخدام اليومي."
+},
+{
+    id: 30,
+    name: "Saudi Heritage Executive Notebook – Tan Brown",
+    ar: "دفتر تنفيذي بطابع التراث السعودي – بني",
+    category: "stationery",
+    price: 75,
+    tag: "SAUDI HERITAGE",
+    image: "images/saudi-heritage-notebook.png",
+    desc: "An executive notebook inspired by Saudi heritage, combining a timeless brown finish with practical everyday use.",
+    arDesc: "دفتر تنفيذي مستوحى من التراث السعودي، يجمع بين اللون البني الكلاسيكي والتصميم العملي."
+},
+{
+    id: 31,
+    name: "Portable Handheld Mist Fan – Foldable Mini Fan",
+    ar: "مروحة رذاذ محمولة قابلة للطي",
+    category: "electronics",
+    price: 25,
+    tag: "TRAVEL ESSENTIAL",
+    image: "images/portable-mist-fan.png",
+    desc: "A compact handheld cooling fan with water spray, ideal for travel, outdoor activities and everyday comfort.",
+    arDesc: "مروحة تبريد صغيرة محمولة مزودة برذاذ الماء، مثالية للسفر والأنشطة الخارجية والاستخدام اليومي."
+},
+{
+    id: 32,
+    name: "CHASE PLUS Regal Premium Ballpoint Pen",
+    ar: "قلم تشيس بلس ريجال فاخر",
+    category: "stationery",
+    price: 80,
+    tag: "PREMIUM",
+    image: "images/chase-regal-pen.png",
+    desc: "A premium twist-action ballpoint pen featuring elegant chrome trim, smooth blue ink and a presentation gift box.",
+    arDesc: "قلم فاخر بآلية فتح باللف، مزين بتفاصيل كروم أنيقة وحبر أزرق سلس، مع علبة هدايا راقية."
+},
+{
+    id: 33,
+    name: "Saudi Heritage Sand Art Frame – Palm Trees & Camel",
+    ar: "إطار فني بالرمل مستوحى من التراث السعودي – نخيل وجمل",
+    category: "gifts",
+    price: 149,
+    tag: "SAUDI HERITAGE",
+    image: "images/saudi-heritage-sand-art.png",
+    desc: "A decorative sand art frame featuring traditional Saudi-inspired palm trees and camel imagery, ideal for home and office spaces.",
+    arDesc: "إطار فني بالرمل بتصميم مستوحى من التراث السعودي، يجمع بين النخيل والجمل، لإضافة لمسة مميزة للمنزل أو المكتب."
+},
+{
+    id: 34,
+    name: "Classic Brown Desk Organizer with Gold Finish",
+    ar: "منظم مكتب كلاسيكي بني بلمسات ذهبية",
+    category: "stationery",
+    price: 450,
+    tag: "LUXURY DESK",
+    image: "images/brown-gold-desk-organizer.png",
+    desc: "A luxurious Saudi heritage-inspired desk organizer with a classic brown finish and elegant gold detailing.",
+    arDesc: "منظم مكتب فاخر مستوحى من التراث السعودي، بتصميم بني كلاسيكي وتفاصيل ذهبية أنيقة."
+},
+{
+    id: 35,
+    name: "12-Piece PU Leather Desk Organizer Set – Beige",
+    ar: "طقم منظم مكتب من الجلد الصناعي PU – 12 قطعة – بيج",
+    category: "stationery",
+    price: 799,
+    tag: "EXECUTIVE COLLECTION",
+    image: "images/beige-desk-organizer-set.png",
+    desc: "A complete 12-piece beige PU leather desk organizer collection designed to create an elegant and organised workspace.",
+    arDesc: "مجموعة متكاملة لتنظيم المكتب تتكون من 12 قطعة من جلد PU الصناعي باللون البيج، لتوفير مساحة عمل أنيقة ومرتبة."
+},
+
+{
+    id: 36,
+    name: "RIVACASE VA2101 Power Bank 10000mAh – 22.5W QC/PD",
+    ar: "باور بانك ريفاكيز VA2101 بسعة 10000 مللي أمبير – شحن سريع 22.5 واط",
+    category: "electronics",
+    price: 99,
+    tag: "FAST CHARGING",
+    image: "images/rivacase-power-bank.png",
+    desc: "A powerful 10000mAh portable power bank featuring QC and PD 22.5W fast charging in a sleek black finish.",
+    arDesc: "باور بانك محمول بسعة 10000 مللي أمبير، يدعم الشحن السريع QC وPD بقوة 22.5 واط، بتصميم أسود أنيق."
+},
+{
+    id: 37,
+    name: "Wheat Straw Bamboo Magnetic Power Bank 10000mAh",
+    ar: "باور بانك مغناطيسي من ألياف القمح والخيزران بسعة 10000 مللي أمبير",
+    category: "electronics",
+    price: 149,
+    tag: "ECO TECHNOLOGY",
+    image: "images/bamboo-magnetic-power-bank.png",
+    desc: "A stylish magnetic 10000mAh power bank combining convenient portable charging with natural bamboo and wheat straw-inspired materials.",
+    arDesc: "باور بانك مغناطيسي أنيق بسعة 10000 مللي أمبير، يجمع بين سهولة الشحن المحمول والتصميم المستوحى من الخيزران وألياف القمح."
+},
+{
+    id: 38,
+    name: "STEIGENS Bamboo Pen Holder with 15W Wireless Charger",
+    ar: "حامل أقلام من الخيزران من شتايغنز مع شاحن لاسلكي بقوة 15 واط",
+    category: "electronics",
+    price: 149,
+    tag: "DESK ESSENTIAL",
+    image: "images/steigens-bamboo-charger.png",
+    desc: "A multifunctional bamboo desk accessory combining a practical pen holder with a convenient 15W wireless charging pad.",
+    arDesc: "إكسسوار مكتبي متعدد الاستخدامات من الخيزران، يجمع بين حامل أقلام عملي وشاحن لاسلكي بقوة 15 واط."
+},
+{
+    id: 39,
+    name: "RECAR MO2800 Portable Bluetooth 5.1 Speaker – Blue",
+    ar: "سماعة ريكار MO2800 محمولة بتقنية بلوتوث 5.1 – أزرق",
+    category: "electronics",
+    price: 60,
+    tag: "PORTABLE AUDIO",
+    image: "images/recar-bluetooth-speaker.png",
+    desc: "A compact portable Bluetooth 5.1 speaker with 3W audio output, designed for convenient everyday listening.",
+    arDesc: "سماعة بلوتوث محمولة ومدمجة بتقنية 5.1 وقدرة صوتية 3 واط، مصممة للاستماع اليومي بسهولة."
+},
+{
+    id: 40,
+    name: "Wearable Bladeless Neck Fan – USB-C Rechargeable",
+    ar: "مروحة رقبة قابلة للارتداء بدون شفرات – قابلة للشحن عبر USB-C",
+    category: "electronics",
+    price: 55,
+    tag: "TRAVEL TECH",
+    image: "images/wearable-neck-fan.png",
+    desc: "A lightweight hands-free bladeless neck fan featuring three speeds, up to eight hours of battery life and quiet operation.",
+    arDesc: "مروحة رقبة خفيفة بدون شفرات، تعمل دون استخدام اليدين، بثلاث سرعات وبطارية تصل إلى 8 ساعات وتشغيل هادئ."
+},
+{
+    id: 41,
+    name: "Bamboo Cup Warmer with USB & Type-C Cable",
+    ar: "مدفأة أكواب من الخيزران مع كابل USB وType-C",
+    category: "electronics",
+    price: 59,
+    tag: "DESK COMFORT",
+    image: "images/bamboo-cup-warmer.png",
+    desc: "A practical bamboo-style cup warmer designed to bring extra comfort to your everyday desk setup, with USB and Type-C connectivity.",
+    arDesc: "مدفأة أكواب بتصميم مستوحى من الخيزران، تضيف مزيداً من الراحة إلى مساحة عملك اليومية، مع توصيل USB وType-C."
+},
+
 ];
 
 // Replace any unavailable photography with a reliable editorial product image.
@@ -215,17 +376,112 @@ function renderProducts(){
  $("#productGrid").innerHTML=list.length?list.map(p=>`<article class="product-card"><div class="product-image" data-open="${p.id}"><img src="${p.image}" alt="${lang==="ar"?p.ar:p.name}" loading="lazy"><span class="product-tag">${p.tag}</span><button class="quick-add" data-add="${p.id}">${t("add")} +</button></div><div class="product-info"><span class="product-category">${t("categoryLabels")[p.category]}</span><h3 class="product-name">${lang==="ar"?p.ar:p.name}</h3><div class="product-bottom"><span class="product-price">${money(p.price)}</span><button class="details-link" data-open="${p.id}">${t("details")}</button></div></div></article>`).join(""):`<div class="empty-state">${t("noResults")}</div>`;
 }
 function setFilter(f){activeFilter=f;$$(".filter-chip").forEach(b=>b.classList.toggle("active",b.dataset.filter===f));renderProducts();$("#shop").scrollIntoView({behavior:"smooth",block:"start"})}
-function addToCart(id){const item=cart.find(x=>x.id===id);item?item.qty++:cart.push({id,qty:1});updateCart();showToast(t("added"))}
-function updateCart(){
- $("#cartCount").textContent=cart.reduce((s,x)=>s+x.qty,0);
- const items=cart.map(x=>({...products.find(p=>p.id===x.id),qty:x.qty}));
- $("#cartItems").innerHTML=items.length?items.map(p=>`<div class="cart-item"><img src="${p.image}" alt=""><div><h4>${lang==="ar"?p.ar:p.name}</h4><p>${money(p.price)}</p><div class="qty-controls"><button data-qty="${p.id}" data-change="-1">−</button><span>${p.qty}</span><button data-qty="${p.id}" data-change="1">+</button></div></div><strong>${money(p.price*p.qty)}</strong></div>`).join(""):`<div class="empty-state">${t("empty")}</div>`;
- $("#subtotal").textContent=money(items.reduce((s,p)=>s+p.price*p.qty,0));
+
+function addToCart(id) {
+    const item = cart.find(x => x.id === id);
+
+    if (item) {
+        item.qty++;
+    } else {
+        cart.push({ id, qty: 1 });
+    }
+
+    updateCart();
+
+    const product = products.find(p => p.id === id);
+
+    if (product) {
+        showToast(product);
+    }
 }
-function openCart(){$("#overlay").classList.add("show");$("#cartDrawer").classList.add("open")}
-function closePanels(){$("#overlay").classList.remove("show");$("#cartDrawer").classList.remove("open");$("#productModal").classList.remove("open")}
-function openProduct(id){const p=products.find(x=>x.id===id);$("#modalContent").innerHTML=`<div class="modal-layout"><img src="${p.image}" alt=""><div><span class="product-category">${t("categoryLabels")[p.category]}</span><h2>${lang==="ar"?p.ar:p.name}</h2><strong>${money(p.price)}</strong><p>${lang==="ar"?p.arDesc:p.desc}</p><button class="button button-dark" data-add="${p.id}">${t("add")} +</button><p class="demo-note">${t("demoNote")}</p></div></div>`;$("#overlay").classList.add("show");$("#productModal").classList.add("open")}
-function showToast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove("show"),1800)}
+
+function updateCart() {
+    $("#cartCount").textContent = cart.reduce((s, x) => s + x.qty, 0);
+    const heroCartCount = $("#heroCartCount");
+
+if (heroCartCount) {
+    heroCartCount.textContent = cart.reduce((s, x) => s + x.qty, 0);
+}
+
+    const items = cart.map(x => ({
+        ...products.find(p => p.id === x.id),
+        qty: x.qty
+    }));
+
+    $("#cartItems").innerHTML = items.length
+        ? items.map(p => `
+            <div class="cart-item">
+                <img src="${p.image}" alt="">
+                <div>
+                    <h4>${lang === "ar" ? p.ar : p.name}</h4>
+                    <p>${money(p.price)}</p>
+                    <div class="qty-controls">
+                        <button data-qty="${p.id}" data-change="-1">−</button>
+                        <span>${p.qty}</span>
+                        <button data-qty="${p.id}" data-change="1">+</button>
+                    </div>
+                </div>
+                <strong>${money(p.price * p.qty)}</strong>
+            </div>
+        `).join("")
+        : `<div class="empty-state">${t("empty")}</div>`;
+
+    $("#subtotal").textContent = money(
+        items.reduce((s, p) => s + p.price * p.qty, 0)
+    );
+}
+
+function openCart() {
+    $("#overlay").classList.add("show");
+    $("#cartDrawer").classList.add("open");
+}
+
+function closePanels() {
+    $("#overlay").classList.remove("show");
+    $("#cartDrawer").classList.remove("open");
+    $("#productModal").classList.remove("open");
+}
+
+function openProduct(id) {
+    const p = products.find(x => x.id === id);
+
+    $("#modalContent").innerHTML = `
+        <div class="modal-layout">
+            <img src="${p.image}" alt="">
+            <div>
+                <span class="product-category">${t("categoryLabels")[p.category]}</span>
+                <h2>${lang === "ar" ? p.ar : p.name}</h2>
+                <strong>${money(p.price)}</strong>
+                <p>${(lang==="ar"?p.arDesc:p.desc)||""}</p>
+                <button class="button button-dark" data-add="${p.id}">
+                    ${t("add")}
+                </button>
+            </div>
+        </div>
+    `;
+
+    $("#overlay").classList.add("show");
+    $("#productModal").classList.add("open");
+}
+
+function showToast(product) {
+    const toast = $("#toast");
+
+    if (!toast) return;
+
+    $("#toastImage").src = product.image;
+    $("#toastImage").alt = lang === "ar" ? product.ar : product.name;
+    $("#toastName").textContent = lang === "ar" ? product.ar : product.name;
+    $("#toastPrice").textContent = money(product.price);
+
+    toast.classList.add("show");
+
+    clearTimeout(window.toastTimer);
+
+    window.toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+    }, 2000);
+}
 function applyLanguage(){
  document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.body.classList.toggle("rtl",lang==="ar");
  $$("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.innerHTML=translations[lang][key]});
@@ -240,7 +496,25 @@ document.addEventListener("click",e=>{
  const qty=e.target.closest("[data-qty]");if(qty){const id=Number(qty.dataset.qty),item=cart.find(x=>x.id===id);item.qty+=Number(qty.dataset.change);if(item.qty<=0)cart=cart.filter(x=>x.id!==id);updateCart()}
 });
 $("#languageToggle").addEventListener("click",()=>{lang=lang==="en"?"ar":"en";applyLanguage()});
-$("#cartButton").addEventListener("click",openCart);$("#closeCart").addEventListener("click",closePanels);$("#overlay").addEventListener("click",closePanels);$("#closeModal").addEventListener("click",closePanels);
+
+const heroLanguageToggle = $("#heroLanguageToggle");
+
+if (heroLanguageToggle) {
+    heroLanguageToggle.addEventListener("click", () => {
+        lang = lang === "en" ? "ar" : "en";
+        applyLanguage();
+    });
+}
+
+$("#cartButton").addEventListener("click",openCart);
+$("#cartButton").addEventListener("click",openCart);
+
+// HERO VIEW CART BUTTON
+$("#heroCartButton")?.addEventListener("click", () => {
+    updateCart();
+    openCart();
+});
+$("#closeCart").addEventListener("click",closePanels);$("#overlay").addEventListener("click",closePanels);$("#closeModal").addEventListener("click",closePanels);
 $("#productSearch").addEventListener("input",renderProducts);$("#sortSelect").addEventListener("change",renderProducts);
 $("#searchToggle").addEventListener("click",()=>{$("#searchBox").scrollIntoView({behavior:"smooth",block:"center"});$("#productSearch").focus()});
 $("#mobileMenu").addEventListener("click",()=>$("#mainNav").classList.toggle("open"));
@@ -557,4 +831,54 @@ if (window.gsap && window.ScrollTrigger) {
   updateCountdown();
   setInterval(updateCountdown, 1000);
 })();
+// REMOVE THE PLUS SIGN FROM ALL ADD TO BAG BUTTONS
 
+function cleanAddToBagButtons() {
+    document.querySelectorAll("button").forEach(button => {
+        const text = button.textContent.trim();
+
+        if (/^ADD TO BAG\s*\+$/i.test(text)) {
+            button.textContent = text.replace(/\s*\+$/, "");
+        }
+    });
+}
+
+// Run once when the page loads
+cleanAddToBagButtons();
+
+// Also clean buttons whenever products are rendered
+const addToBagObserver = new MutationObserver(() => {
+    cleanAddToBagButtons();
+});
+
+addToBagObserver.observe(document.body, {
+    childList: true,
+    subtree: true,
+    characterData: true
+});
+// ABREEZ NOTIFICATION ACTIONS
+
+$("#toastClose")?.addEventListener("click", () => {
+    $("#toast").classList.remove("show");
+});
+
+$("#toastContinue")?.addEventListener("click", () => {
+    $("#toast").classList.remove("show");
+});
+
+$("#toastViewBag")?.addEventListener("click", () => {
+    $("#toast").classList.remove("show");
+    openCart();
+});
+// OPEN CART BUTTONS
+
+$("#cartButton")?.addEventListener("click", () => {
+    updateCart();
+    openCart();
+});
+
+$("#toastViewBag")?.addEventListener("click", () => {
+    $("#toast").classList.remove("show");
+    updateCart();
+    openCart();
+});

@@ -1,7 +1,32 @@
 
 const products = [
     
-   {
+  
+{
+    id: 1,
+    name: "2027 Foldable Desk Calendar Organizer with Pen & Checklist Pads",
+    ar: "منظم مكتب قابل للطي لعام 2027 مع قلم وأوراق قوائم المهام",
+    category: "stationery",
+    price: 99,
+    tag: "NEW YEAR EDIT",
+    image: "images/2027-foldable-desk-calendar-organizer.png",
+    url: "https://abreezstore.com/en/2027-foldable-desk-calendar-organizer-with-pen/p1987264613",
+    desc: "A stylish foldable desk calendar organizer for 2027, featuring a pen holder, checklist pads and colourful sticky notes to keep your daily plans organised.",
+    arDesc: "منظم مكتب أنيق قابل للطي لعام 2027، يضم حاملاً للقلم وأوراقاً لقوائم المهام وملاحظات لاصقة ملونة لتنظيم أعمالك اليومية."
+},
+ {
+    id: 2,
+    name: "CROSS A5 Hardcover Notebook – 212 Lined Pages, Tan Brown Textured Cover, Elastic Closure & Gift Box",
+    ar: "دفتر كروس فاخر بغلاف بني مزخرف مقاس A5 – 212 صفحة مسطرة مع إغلاق مطاطي وعلبة هدايا",
+    category: "stationery",
+    price: 0,
+    tag: "EXECUTIVE",
+    image: "images/cross-a5-hardcover-notebook.png",
+    url: "https://abreezstore.com/en/cross-a5-hardcover-lined-notebook-tan-brown-212-pages/p559457645",
+    desc: "A premium CROSS A5 hardcover notebook featuring 212 lined pages, a textured tan brown cover, elastic closure and an elegant gift box.",
+   arDesc: "دفتر كروس فاخر بمقاس A5، يضم 212 صفحة مسطرة وغلافاً بنياً بملمس أنيق، مع شريط إغلاق مطاطي وعلبة هدايا فاخرة."
+},
+  {
     id: 3,
     name: "2-in-1 Eco Wireless Charger & LCD Writing Tablet – 15W Qi Fast Charging Stand with 6\" Digital Memo Board, Bamboo & Wheat Straw",
     ar: "شاحن لاسلكي صديق للبيئة وجهاز كتابة رقمي LCD 2 في 1 – قاعدة شحن سريع Qi بقوة 15 واط مع لوحة ملاحظات رقمية 6 بوصات بتصميم الخيزران وألياف القمح",
@@ -10,8 +35,9 @@ const products = [
     tag: "ECO SMART TECH",
     image: "images/eco-wireless-charger-lcd-tablet.png",
     desc: "A multifunctional 2-in-1 desk accessory combining a 15W Qi wireless charging stand with a 6-inch LCD writing tablet, featuring bamboo and wheat straw materials.",
-    arDesc: "إكسسوار مكتبي متعدد الاستخدامات يجمع بين قاعدة شحن لاسلكي Qi بقوة 15 واط ولوحة كتابة رقمية LCD مقاس 6 بوصات، بتصميم يجمع بين الخيزران وألياف القمح."
-},
+    arDesc: "إكسسوار مكتبي متعدد الاستخدامات يجمع بين قاعدة شحن لاسلكي Qi بقوة 15 واط ولوحة كتابة رقمية LCD مقاس 6 بوصات، بتصميم يجمع بين الخيزران وألياف القمح.",
+    url: "https://abreezstore.com/en/15w-wireless-charger-lcd-writing-tablet-bamboo/p392147094"
+  },
     {
     id: 4,
     name: "Executive Ring-Binder Organizer with Wireless Charging & USB Flash Drive – Charcoal",
@@ -21,8 +47,10 @@ const products = [
     tag: "EXECUTIVE",
     image: "images/executive-organizer.png",
     desc: "A premium charcoal executive ring-binder organizer featuring wireless charging and an integrated USB flash drive.",
-    arDesc: "منظم تنفيذي فاخر باللون الفحمي، يتميز بحافظة حلقية وشحن لاسلكي وذاكرة USB مدمجة."
-},
+    arDesc: "منظم تنفيذي فاخر باللون الفحمي، يتميز بحافظة حلقية وشحن لاسلكي وذاكرة USB مدمجة.",
+    url: "https://abreezstore.com/en/wireless-charging-organizer-usb-drive-charcoal/p1248120185"
+
+  },
     
     {
     id: 5,
@@ -33,8 +61,9 @@ const products = [
     tag: "SAUDI HERITAGE",
     image: "images/wooden-gift-set.png",
     desc: "An elegant wooden gift box inspired by Saudi heritage, featuring a coordinated selection of matching accessories.",
-    arDesc: "صندوق هدايا خشبي أنيق مستوحى من التراث السعودي، يضم مجموعة من الإكسسوارات المتناسقة."
-},
+    arDesc: "صندوق هدايا خشبي أنيق مستوحى من التراث السعودي، يضم مجموعة من الإكسسوارات المتناسقة.",
+    url: "https://abreezstore.com/en/saudi-heritage-wooden-gift-box-set/p651270339"  
+  },
     {
         id: 14,
         name: "Cross Aventura Blue Ballpoint Pen – Sapphire Blue Lacquer Barrel with Polished Chrome Cap, Medium Tip, Lifetime Warranty",
@@ -44,8 +73,9 @@ const products = [
     tag: "PREMIUM PEN",
     image: "images/cross-aventura-blue-pen.png",
     desc: "A refined Cross Aventura ballpoint pen featuring a sapphire blue lacquer barrel, polished chrome cap and medium tip, backed by a lifetime warranty.",
-    arDesc: "قلم كروس أفينتورا أنيق يتميز بجسم مطلي باللون الأزرق الياقوتي وغطاء من الكروم المصقول وسن متوسط، مع ضمان مدى الحياة."
-},
+    arDesc: "قلم كروس أفينتورا أنيق يتميز بجسم مطلي باللون الأزرق الياقوتي وغطاء من الكروم المصقول وسن متوسط، مع ضمان مدى الحياة.",
+    url: "https://abreezstore.com/en/cross-aventura-blue-ballpoint-pen-sapphire-blue-lacquer-barrel-with-polished-chrome-cap-medium-tip-lifetime-warranty-premium-two-tone-executive-gift/p1262464574"
+  },
     {
   id: 15,
   name: "CROSS Luxury Executive Gift Set – Black Notebook, Premium Pen & Saudi Heritage Gold Medallion",
@@ -56,6 +86,7 @@ const products = [
   image: "images/cross-executive-gift-set.png",
   desc: "A sophisticated executive gift set featuring a premium black notebook, an elegant CROSS pen and a Saudi heritage gold medallion. A thoughtful choice for corporate gifting and distinguished occasions.",
 arDesc: "طقم هدايا تنفيذي فاخر يضم دفتر ملاحظات أسود أنيق، وقلم كروس راقٍ، وميدالية ذهبية بطابع التراث السعودي. خيار مميز للهدايا المؤسسية والمناسبات الخاصة.",
+url:"https://abreezstore.com/en/cross-luxury-executive-gift-set-saudi-heritage/p1018816726"
 },
 {
   id: 16,
@@ -67,6 +98,7 @@ arDesc: "طقم هدايا تنفيذي فاخر يضم دفتر ملاحظات 
   image: "images/saudi-palm-swords-ornament.png",
   desc: "A decorative Saudi heritage ornament featuring the iconic palm tree and crossed swords in elegant green and gold finishes. A distinctive keepsake celebrating Saudi identity.",
 arDesc: "قطعة ديكور مستوحاة من التراث السعودي، تجمع بين النخلة والسيفين المتقاطعين باللونين الأخضر والذهبي. تذكار مميز يحتفي بالهوية السعودية.",
+url: "https://abreezstore.com/en/saudi-palm-tree-crossed-swords-ornament-green-gold/p1923415492"
 },
 {
     id: 17,
@@ -77,8 +109,9 @@ arDesc: "قطعة ديكور مستوحاة من التراث السعودي، �
     tag: "SAUDI HERITAGE",
     image: "images/saudi-heritage-portfolio.png",
     desc: "An elegant A4 document portfolio inspired by Saudi heritage, designed to keep important documents organised in style.",
-    arDesc: "حافظة مستندات أنيقة بمقاس A4 مستوحاة من التراث السعودي، مصممة لتنظيم المستندات المهمة بأسلوب راقٍ."
-},
+    arDesc: "حافظة مستندات أنيقة بمقاس A4 مستوحاة من التراث السعودي، مصممة لتنظيم المستندات المهمة بأسلوب راقٍ.",
+  url: "https://abreezstore.com/en/saudi-heritage-document-portfolio-brown/p675014229"
+  },
 {
   id: 24,
   name: "LOWE Crescent Shoulder Bag – Ivory with Black Trim",
@@ -89,6 +122,7 @@ arDesc: "قطعة ديكور مستوحاة من التراث السعودي، �
   image: "images/lowe-crescent-shoulder-bag.png",
   desc: "A stylish crescent-shaped shoulder bag in ivory with contrasting black trim. Its elegant minimalist design makes it a versatile accessory for everyday outings.",
 arDesc: "حقيبة كتف أنيقة بتصميم كريسنت عصري، باللون العاجي مع حواف سوداء. تتميز بتصميم بسيط وراقٍ يناسب الاستخدام اليومي.",
+url: "https://abreezstore.com/en/lowe-crescent-shoulder-bag-ivory-with-black-trim/p1809181073"
 },
 {
   id: 25,
@@ -100,6 +134,7 @@ arDesc: "حقيبة كتف أنيقة بتصميم كريسنت عصري، با�
   image: "images/chase-plus-card-holder.png",
   desc: "A compact credit card holder featuring a convenient pop-up design for quick card access and a secure snap closure. A practical solution for keeping essential cards organized.",
 arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إخراج سريعة للوصول إلى البطاقات بسهولة، مع إغلاق كبس آمن لتنظيم بطاقاتك الأساسية.",
+url: "https://abreezstore.com/en/chase-plus-pop-up-card-holder-wallet/p1445958877"
 },
 {
     id: 26,
@@ -110,8 +145,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "LUXURY GIFT",
     image: "images/luxury-bakhoor-burner-gift-set.png",
     desc: "A luxurious bakhoor burner gift set presented in an elegant black and gold box inspired by the traditional Saudi bisht.",
-    arDesc: "طقم مبخرة فاخر مقدم في صندوق أنيق باللونين الأسود والذهبي، مستوحى من تصميم البشت السعودي التقليدي."
-},
+    arDesc: "طقم مبخرة فاخر مقدم في صندوق أنيق باللونين الأسود والذهبي، مستوحى من تصميم البشت السعودي التقليدي.",
+  url: "https://abreezstore.com/en/luxury-bisht-bakhoor-burner-black-gold-gift-set/p657253352"
+  },
 
 {
     id: 27,
@@ -122,8 +158,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "NEW YEAR EDIT",
     image: "images/weekly-planner-forest-green.png",
     desc: "A stylish hardcover weekly planner designed to organise your schedule, priorities and everyday goals.",
-    arDesc: "مخطط أسبوعي أنيق بغلاف صلب لتنظيم جدولك وأولوياتك وأهدافك اليومية."
-},
+    arDesc: "مخطط أسبوعي أنيق بغلاف صلب لتنظيم جدولك وأولوياتك وأهدافك اليومية.",
+  url: "https://abreezstore.com/en/forest-green-hardcover-weekly-planner-notebook/p317323401"
+  },
 {
     id: 28,
     name: "Bisht Design Hand Pouch – Saudi Heritage-Inspired Organizer Bag",
@@ -133,8 +170,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "SAUDI HERITAGE",
     image: "images/bisht-design-hand-pouch.png",
     desc: "An elegant hand pouch inspired by the traditional Saudi bisht, designed to keep personal essentials organised with a distinctive heritage-inspired look.",
-    arDesc: "حقيبة يد أنيقة مستوحاة من البشت السعودي التقليدي، مصممة لتنظيم الأغراض الشخصية بلمسة تراثية مميزة."
-},
+    arDesc: "حقيبة يد أنيقة مستوحاة من البشت السعودي التقليدي، مصممة لتنظيم الأغراض الشخصية بلمسة تراثية مميزة.",
+  url: "https://abreezstore.com/en/bisht-design-hand-pouch-saudi-heritage-organizer-bag/p1123761489"
+  },
 {
     id: 29,
     name: "Blue Patterned Notebook with Magnetic Button",
@@ -144,8 +182,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "BESTSELLER",
     image: "images/blue-magnetic-notebook.png",
     desc: "A beautifully patterned notebook finished with a magnetic button closure for everyday writing.",
-    arDesc: "دفتر بتصميم أزرق مزخرف ولمسة أنيقة مع إغلاق مغناطيسي، مناسب للاستخدام اليومي."
-},
+    arDesc: "دفتر بتصميم أزرق مزخرف ولمسة أنيقة مع إغلاق مغناطيسي، مناسب للاستخدام اليومي.",
+url: "https://abreezstore.com/en/blue-patterned-notebook-magnetic-button/p948792207"  
+  },
 {
     id: 30,
     name: "Saudi Heritage Executive Notebook – Tan Brown",
@@ -155,8 +194,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "SAUDI HERITAGE",
     image: "images/saudi-heritage-notebook.png",
     desc: "An executive notebook inspired by Saudi heritage, combining a timeless brown finish with practical everyday use.",
-    arDesc: "دفتر تنفيذي مستوحى من التراث السعودي، يجمع بين اللون البني الكلاسيكي والتصميم العملي."
-},
+    arDesc: "دفتر تنفيذي مستوحى من التراث السعودي، يجمع بين اللون البني الكلاسيكي والتصميم العملي.",
+  url: "https://abreezstore.com/en/saudi-heritage-executive-notebook-tan-brown/p600223795"
+  },
 {
     id: 31,
     name: "Bisht Travel Bag – Saudi Heritage-Inspired Black Duffel with Gold Embroidery",
@@ -166,8 +206,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "SAUDI HERITAGE",
     image: "images/bisht-travel-bag.png",
     desc: "A premium black duffel travel bag inspired by the traditional Saudi bisht, featuring elegant gold embroidery and a distinctive heritage design.",
-    arDesc: "حقيبة سفر دفل فاخرة باللون الأسود، مستوحاة من البشت السعودي التقليدي، مع تطريز ذهبي أنيق وتصميم تراثي مميز."
-},
+    arDesc: "حقيبة سفر دفل فاخرة باللون الأسود، مستوحاة من البشت السعودي التقليدي، مع تطريز ذهبي أنيق وتصميم تراثي مميز.",
+  url: "https://abreezstore.com/en/bisht-travel-bag-saudi-heritage-duffel-bag/p1297739227"
+  },
 {
     id: 32,
     name: "CHASE PLUS Regal Premium Ballpoint Pen",
@@ -177,8 +218,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "PREMIUM",
     image: "images/chase-regal-pen.png",
     desc: "A premium twist-action ballpoint pen featuring elegant chrome trim, smooth blue ink and a presentation gift box.",
-    arDesc: "قلم فاخر بآلية فتح باللف، مزين بتفاصيل كروم أنيقة وحبر أزرق سلس، مع علبة هدايا راقية."
-},
+    arDesc: "قلم فاخر بآلية فتح باللف، مزين بتفاصيل كروم أنيقة وحبر أزرق سلس، مع علبة هدايا راقية.",
+  url: "https://abreezstore.com/en/chase-plus-regal-premium-ballpoint-pen-3-colors/p530131024"
+  },
 {
     id: 33,
     name: "Saudi Heritage Sand Art Frame – Palm Trees & Camel",
@@ -188,8 +230,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "SAUDI HERITAGE",
     image: "images/saudi-heritage-sand-art.png",
     desc: "A decorative sand art frame featuring traditional Saudi-inspired palm trees and camel imagery, ideal for home and office spaces.",
-    arDesc: "إطار فني بالرمل بتصميم مستوحى من التراث السعودي، يجمع بين النخيل والجمل، لإضافة لمسة مميزة للمنزل أو المكتب."
-},
+    arDesc: "إطار فني بالرمل بتصميم مستوحى من التراث السعودي، يجمع بين النخيل والجمل، لإضافة لمسة مميزة للمنزل أو المكتب.",
+  url: "https://abreezstore.com/en/saudi-heritage-sand-art-frame/p277206719"
+  },
 {
     id: 34,
     name: "Dusty Blue Linen Pouch with Gold Sadu Embroidery & Tassel – 35 × 28 cm Heritage Zippered Pouch for Quran, Documents & Gifts",
@@ -199,8 +242,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "SAUDI HERITAGE",
     image: "images/dusty-blue-linen-sadu-pouch.png",
     desc: "A heritage-inspired dusty blue linen pouch featuring elegant gold Sadu embroidery, a decorative tassel and a secure zipper. Measuring 35 × 28 cm, ideal for Quran, documents and gifts.",
-    arDesc: "حقيبة كتان أنيقة باللون الأزرق المغبر، مزينة بتطريز السدو الذهبي وشرّابة زخرفية وسحاب للإغلاق. بمقاس 35 × 28 سم، مناسبة لحفظ المصحف والمستندات والهدايا."
-},
+    arDesc: "حقيبة كتان أنيقة باللون الأزرق المغبر، مزينة بتطريز السدو الذهبي وشرّابة زخرفية وسحاب للإغلاق. بمقاس 35 × 28 سم، مناسبة لحفظ المصحف والمستندات والهدايا.",
+  url: "https://abreezstore.com/en/black-linen-sadu-pouch-gold-embroidery-35x28cm/p2041313547"
+  },
 {
     id: 35,
     name: "12-Piece PU Leather Desk Organizer Set – Beige",
@@ -210,8 +254,9 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "EXECUTIVE COLLECTION",
     image: "images/beige-desk-organizer-set.png",
     desc: "A complete 12-piece beige PU leather desk organizer collection designed to create an elegant and organised workspace.",
-    arDesc: "مجموعة متكاملة لتنظيم المكتب تتكون من 12 قطعة من جلد PU الصناعي باللون البيج، لتوفير مساحة عمل أنيقة ومرتبة."
-},
+    arDesc: "مجموعة متكاملة لتنظيم المكتب تتكون من 12 قطعة من جلد PU الصناعي باللون البيج، لتوفير مساحة عمل أنيقة ومرتبة.",
+  url: "https://abreezstore.com/en/12-piece-pu-desk-set-desk-organizer-sets-beige/p1547083343"
+  },
 
 {
     id: 38,
@@ -222,19 +267,21 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "DESK ESSENTIAL",
     image: "images/steigens-bamboo-charger.png",
     desc: "A multifunctional bamboo desk accessory combining a practical pen holder with a convenient 15W wireless charging pad.",
-    arDesc: "إكسسوار مكتبي متعدد الاستخدامات من الخيزران، يجمع بين حامل أقلام عملي وشاحن لاسلكي بقوة 15 واط."
-},
+    arDesc: "إكسسوار مكتبي متعدد الاستخدامات من الخيزران، يجمع بين حامل أقلام عملي وشاحن لاسلكي بقوة 15 واط.",
+  url: "https://abreezstore.com/en/steigens-bamboo-15w-charger-pen-holder/p1083937777"
+  },
 {
     id: 39,
-    name: "CROSS FURTH A5 Planner Cover – Premium Black Leather-Look Organizer with Card Slots & Document Pockets",
+    name: "http://127.0.0.1:5500/abreez-2027/index.htmlth Card Slots & Document Pockets",
     ar: "غلاف مخطط CROSS FURTH مقاس A5 – منظم فاخر بمظهر الجلد الأسود مع فتحات للبطاقات وجيوب للمستندات",
     category: "stationery",
-    price: 0,
+    price: 119,
     tag: "EXECUTIVE COLLECTION",
     image: "images/cross-furth-a5-planner.png",
     desc: "A premium black leather-look A5 planner cover featuring practical card slots and document pockets, ideal for professional organisation.",
-    arDesc: "غلاف مخطط فاخر بمقاس A5 ومظهر جلدي أسود، يتميز بفتحات عملية للبطاقات وجيوب للمستندات، مثالي للتنظيم المهني."
-},
+    arDesc: "غلاف مخطط فاخر بمقاس A5 ومظهر جلدي أسود، يتميز بفتحات عملية للبطاقات وجيوب للمستندات، مثالي للتنظيم المهني.",
+  url: "https://abreezstore.com/en/cross-furth-a5-planner-cover-black/p675942126"
+  },
 {
     id: 40,
     name: "Smart Time Wireless Charger: 15W Fast Charging Station with Digital LED Clock",
@@ -244,15 +291,12 @@ arDesc: "محفظة بطاقات مدمجة بتصميم عملي وآلية إ�
     tag: "SMART TECH",
     image: "images/smart-time-wireless-charger.png",
     desc: "A smart 15W wireless charging station featuring an integrated digital LED clock, combining convenient charging with a modern desk accessory.",
-    arDesc: "محطة شحن لاسلكي ذكية بقدرة 15 واط، مزودة بساعة رقمية LED مدمجة، تجمع بين سهولة الشحن والتصميم العصري للمكتب."
-},
+    arDesc: "محطة شحن لاسلكي ذكية بقدرة 15 واط، مزودة بساعة رقمية LED مدمجة، تجمع بين سهولة الشحن والتصميم العصري للمكتب.",
+  url: "https://abreezstore.com/en/smart-time-wireless-charger-15w-digital-led-clock/p780404882"
+  },
 
 ];
-
 // Replace any unavailable photography with a reliable editorial product image.
-
-
-
 const translations = {
  en:{
  announcement:"A fresh start, thoughtfully organised. Discover the 2027 edit.",navShop:"Shop",navCategories:"Categories",navCorporate:"Corporate Gifts",navAbout:"Our Story",
@@ -321,28 +365,22 @@ function renderProducts() {
                 <div class="product-image">
                     <div class="product-spotlight"></div>
 
-                    <img
-                        src="${p.image}"
-                        alt="${lang === "ar" ? p.ar : p.name}"
-                        loading="lazy"
-                    >
+                    <a href="${p.url || '#'}"
+   ${p.url ? 'target="_blank" rel="noopener noreferrer"' : ''}
+   ${p.url ? '' : 'onclick="return false;"'}
+   style="display:block; cursor:${p.url ? 'pointer' : 'default'};">
+
+    <img
+        src="${p.image}"
+        alt="${lang === "ar" ? p.ar : p.name}"
+        loading="lazy"
+    >
+
+</a>
 
                     <span class="product-tag">
                         ${translateProductTag(p.tag)}
                     </span>
-
-                    ${p.url ? `
-                        <a
-                            class="product-shop-link"
-                            href="${p.url}"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="${lang === "ar" ? "تسوق المنتج" : "Shop on Abreez"}"
-                        >
-                            <span>${lang === "ar" ? "تسوق عبر أبريز" : "Shop on Abreez"}</span>
-                            <span class="shop-arrow">↗</span>
-                        </a>
-                    ` : ""}
                 </div>
 
                 <div class="product-info">
@@ -382,47 +420,58 @@ function renderProducts() {
         ? (lang === "ar" ? "عرض منتجات أقل ↑" : "Show Less ↑")
         : (lang === "ar" ? "عرض جميع المنتجات ↓" : "Show All Products ↓");
 
-   
-showAllButton.onclick = () => {
+    let productAnimFrame = 0;
+
+    function scheduleProductCardAnimations() {
+        cancelAnimationFrame(productAnimFrame);
+        productAnimFrame = requestAnimationFrame(() => {
+            productAnimFrame = requestAnimationFrame(() => {
+                if (typeof setupProductCardAnimations === "function") {
+                    try {
+                        setupProductCardAnimations();
+                    } catch (err) {
+                        console.warn("Product animation refresh skipped:", err);
+                    }
+                }
+            });
+        });
+    }
+
+    showAllButton.onclick = () => {
     showAllProducts = !showAllProducts;
-let productAnimFrame = 0;
 
-function scheduleProductCardAnimations() {
-  cancelAnimationFrame(productAnimFrame);
-  productAnimFrame = requestAnimationFrame(() => {
-    productAnimFrame = requestAnimationFrame(() => {
-      if (typeof setupProductCardAnimations === "function") {
-        try {
-          setupProductCardAnimations();
-        } catch (err) {
-          console.warn("Product animation refresh skipped:", err);
-        }
-      }
-    });
-  });
-}
     renderProducts();
+    scheduleProductCardAnimations();
 
-    requestAnimationFrame(() => {
+    // When Show Less is clicked, return to the category filters
+    if (!showAllProducts) {
         requestAnimationFrame(() => {
-            setupProductCardAnimations();
+            requestAnimationFrame(() => {
+                const filterRow = document.querySelector("#filterRow");
+                const header = document.querySelector(".site-header");
 
-            if (!showAllProducts) {
-                document.querySelector(".products-section").scrollIntoView({
-                    behavior: "smooth",
-                    block: "start"
-                });
-            }
+                if (filterRow) {
+                    const headerHeight = header
+                        ? header.offsetHeight
+                        : 0;
+
+                    const targetPosition =
+                        filterRow.getBoundingClientRect().top +
+                        window.scrollY -
+                        headerHeight -
+                        20;
+
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: "smooth"
+                    });
+                }
+            });
         });
-    });
+    }
 };
-requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-            setupProductCardAnimations();
-        });
-    });
+    scheduleProductCardAnimations();
 }
-
 function setFilter(f) {
     activeFilter = f;
     showAllProducts = false;
@@ -795,11 +844,6 @@ setText(
 // Render updated products and cart
 renderProducts();
 updateCart();
-
-if (window.ScrollTrigger && typeof setupHeroCopyScroll === "function") {
-    setupHeroCopyScroll();
-    ScrollTrigger.refresh();
-}
 }
 document.addEventListener("click",e=>{
  const filter=e.target.closest("[data-filter]");if(filter){setFilter(filter.dataset.filter);return}
@@ -818,8 +862,6 @@ if (heroLanguageToggle) {
     });
 }
 
-$("#cartButton").addEventListener("click",openCart);
-$("#cartButton").addEventListener("click",openCart);
 
 // HERO VIEW CART BUTTON
 $("#heroCartButton")?.addEventListener("click", () => {
@@ -834,1164 +876,291 @@ $("#mainNav").addEventListener("click",e=>{if(e.target.closest("a"))$("#mainNav"
 applyLanguage();
 
 
-/* ABREEZ 2027 — Cinematic Hero Animation */
 
 
+/* =====================================================================
+   ABREEZ 2027 — CLEAN MOTION SYSTEM
+   One system, one owner per element. No competing tweens, no body-wide
+   observers. Respects prefers-reduced-motion.
+===================================================================== */
+(() => {
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const touch = window.matchMedia("(hover: none), (pointer: coarse)").matches;
+  const hasGsap = !!(window.gsap && window.ScrollTrigger);
+  if (hasGsap) gsap.registerPlugin(ScrollTrigger);
 
-/* =========================================
-   ABREEZ 2027 — CINEMATIC LUXURY EXPERIENCE
-========================================= */
+  const $q = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const refresh = () => hasGsap && ScrollTrigger.refresh();
 
-if (window.gsap) {
-  gsap.registerPlugin(ScrollTrigger);
+  /* ---------- 1. Hero entrance (plays once) ---------- */
+  const hero = $q(".hero-2027");
+  if (hero && hasGsap && !reduce) {
+    hero.classList.add("is-intro");
+    const tl = gsap.timeline({
+      defaults: { ease: "power3.out" },
+      onComplete: () => hero.classList.remove("is-intro")
+    });
+    tl.from(".hero-brand", { opacity: 0, y: -14, duration: 0.8, clearProps: "opacity,transform" })
+      .from(".hero-copy > *", { opacity: 0, y: 28, duration: 1, stagger: 0.12 }, "-=0.5")
+      .from(".calendar-cell", { opacity: 0, scale: 0.94, duration: 0.9, stagger: 0.05 }, "-=1.2")
+      .from(".hero-products-heading", { opacity: 0, y: 20, duration: 0.8 }, "-=0.6")
+      .from(".hero-editorial-grid > *", { opacity: 0, y: 36, duration: 0.9, stagger: 0.12, clearProps: "opacity,transform" }, "-=0.5");
 
-  const hero = document.querySelector(".hero-2027");
-
-  if (hero) {
-    const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
-
-    if (!prefersReducedMotion) {
-
-      // Initial cinematic states
-      gsap.set(".hero-2027 .calendar-cell", {
-        opacity: 0,
-        scale: 1.35,
-        rotationX: 12
+    // Subtle calendar depth on scroll
+    const cal = $q(".calendar-background", hero);
+    if (cal) {
+      gsap.to(cal, {
+        yPercent: -6, ease: "none",
+        scrollTrigger: { trigger: hero, start: "top top", end: "bottom top", scrub: 1 }
       });
-
-      gsap.set(".hero-2027 .hero-shade", {
-        opacity: 0
-      });
-
-      gsap.set(".hero-2027 .hero-copy > *", {
-        opacity: 0,
-        y: 65,
-        filter: "blur(12px)"
-      });
-
-      gsap.set(".hero-products-heading", {
-        opacity: 0,
-        y: 40
-      });
-
-      gsap.set(".hero-product-card", {
-        opacity: 0,
-        y: 100,
-        scale: 0.82,
-        rotationY: 12,
-        transformPerspective: 1000
-      });
-      gsap.set(".hero-benefit-card", {
-  opacity: 0,
-  y: 45,
-  scale: 0.94,
-  filter: "blur(8px)"
-});
-
-      // Main entrance film
-      const intro = gsap.timeline({
-        defaults: { ease: "power4.out" }
-      });
-
-      intro
-        .to(".hero-2027 .calendar-cell", {
-          opacity: 1,
-          scale: 1,
-          rotationX: 0,
-          duration: 1.5,
-          stagger: {
-            each: 0.07,
-            from: "random"
-          }
-        })
-        .to(".hero-2027 .hero-shade", {
-          opacity: 1,
-          duration: 1.4
-        }, "-=1.1")
-        .to(".hero-2027 .eyebrow", {
-          opacity: 1,
-          y: 0,
-          filter: "blur(0px)",
-          duration: 0.9
-        }, "-=0.7")
-        .to(".hero-2027 h1", {
-          opacity: 1,
-          y: 0,
-          filter: "blur(0px)",
-          duration: 1.35,
-          ease: "expo.out"
-        }, "-=0.35")
-        .to(".hero-2027 .hero-description", {
-          opacity: 1,
-          y: 0,
-          filter: "blur(0px)",
-          duration: 0.9
-        }, "-=0.75")
-        .to(".hero-countdown", {
-  opacity: 1,
-  y: 0,
-  scale: 1,
-  filter: "blur(0px)",
-  duration: 1,
-  ease: "power3.out"
-}, "-=0.45")
-        .to(".hero-2027 .hero-actions", {
-          opacity: 1,
-          y: 0,
-          filter: "blur(0px)",
-          duration: 0.8
-        }, "-=0.55")
-        .to(".hero-2027 .hero-note", {
-          opacity: 1,
-          y: 0,
-          filter: "blur(0px)",
-          duration: 0.7
-        }, "-=0.5")
-        .to(".hero-products-heading", {
-          opacity: 1,
-          y: 0,
-          duration: 0.9
-        }, "-=1.1")
-        .to(".hero-product-card", {
-          opacity: 1,
-          y: 0,
-          scale: 1,
-          rotationY: 0,
-          duration: 1.15,
-          stagger: 0.16,
-          ease: "expo.out"
-        }, "-=0.65");
-        intro.to(".hero-benefit-card", {
-  opacity: 1,
-  y: 0,
-  scale: 1,
-  filter: "blur(0px)",
-  duration: 1,
-  stagger: 0.2,
-  ease: "power3.out"
-}, "-=0.5");
-
-      // Slow cinematic image movement
-      gsap.to(".hero-product-card img", {
-        scale: 1.12,
-        duration: 8,
-        ease: "none",
-        stagger: 0.3
-      });
-
- let heroCopyScrollTween = null;
-
-function setupHeroCopyScroll() {
-    if (!window.gsap || !window.ScrollTrigger) return;
-
-    const heroEl = document.querySelector(".hero-2027");
-    const copyEl = document.querySelector(".hero-2027 .hero-copy");
-    if (!heroEl || !copyEl) return;
-
-    if (heroCopyScrollTween) {
-        heroCopyScrollTween.scrollTrigger?.kill();
-        heroCopyScrollTween.kill();
-        heroCopyScrollTween = null;
     }
 
-    const isArabic = lang === "ar" || document.documentElement.dir === "rtl";
-    const targetX = isArabic ? 300 : -300;
-
-    gsap.set(copyEl, { x: 0, opacity: 1 });
-
-    heroCopyScrollTween = gsap.to(copyEl, {
-        x: targetX,
-        opacity: 0,
-        ease: "none",
-        immediateRender: false,
-        scrollTrigger: {
-            trigger: heroEl,
-            start: "top top",
-            end: "+=160%",
-            scrub: 2,
-            invalidateOnRefresh: true
+    // Hero text drifts to the edge slowly while scrolling (RTL aware)
+    const copy = $q(".hero-copy", hero);
+    if (copy) {
+      const distance = () => {
+        const rtl = document.documentElement.dir === "rtl" ||
+                    document.documentElement.lang === "ar" ||
+                    document.body.classList.contains("rtl");
+        const r = copy.getBoundingClientRect();
+        const cur = gsap.getProperty(copy, "x");
+        if (rtl) {
+          const natural = r.right - cur;
+          return document.documentElement.clientWidth - natural + copy.offsetWidth * 0.5;
         }
-    });
-}
-setupHeroCopyScroll();
-      gsap.to(".hero-products-area", {
-        y: -45,
-        ease: "none",
+        const natural = r.left - cur;
+        return -(natural + copy.offsetWidth * 0.5);
+      };
+
+      const drift = gsap.timeline({
+        defaults: { ease: "none" },
         scrollTrigger: {
           trigger: hero,
           start: "top top",
-          end: "bottom top",
-          scrub: 1.3
+          end: "+=160%",
+          scrub: 1.6,
+          invalidateOnRefresh: true
         }
       });
+      drift
+        .to(copy, { x: distance, ease: "power1.inOut", duration: 1 }, 0)
+        .to(copy, { opacity: 0, duration: 0.35 }, 0.65);
+    }
+  }
 
-      gsap.to(".hero-2027 .calendar-background", {
-        scale: 1.15,
-        ease: "none",
-        scrollTrigger: {
-          trigger: hero,
-          start: "top top",
-          end: "bottom top",
-          scrub: 1.5
-        }
+  /* ---------- 2. Section reveals (single owner each) ---------- */
+  if (hasGsap && !reduce) {
+    const reveal = (selector, y = 30, stagger = 0.09) => {
+      const els = $$(selector);
+      if (!els.length) return;
+      gsap.set(els, { opacity: 0, y });
+      ScrollTrigger.batch(els, {
+        start: "top 88%",
+        once: true,
+        onEnter: (batch) =>
+          gsap.to(batch, { opacity: 1, y: 0, duration: 0.85, stagger, ease: "power3.out", overwrite: true, clearProps: "opacity,transform" })
+      });
+    };
+    reveal(".filter-row", 24, 0.08);
+    reveal(".personal-copy > *:not(.dispatch-editorial), .dispatch-editorial", 28, 0.1);
+    reveal(".dispatch-route", 26, 0.14);
+    reveal(".bulk-orders-content > *, .bulk-orders-visual", 32, 0.1);
+    reveal(".footer-top > *, .footer-bottom", 22, 0.08);
+
+    const pImg = $q(".personal-image");
+    if (pImg) {
+      gsap.fromTo(pImg, { backgroundPositionY: "35%" }, {
+        backgroundPositionY: "65%", ease: "none",
+        scrollTrigger: { trigger: ".personalisation", start: "top bottom", end: "bottom top", scrub: 1 }
       });
     }
-  }
-}
-
-/* =========================================
-   ABREEZ 2027 — SCROLL STORY: SECTION 01
-========================================= */
-
-if (window.gsap && window.ScrollTrigger) {
-  gsap.registerPlugin(ScrollTrigger);
-
-  const reduceMotion = window.matchMedia(
-    "(prefers-reduced-motion: reduce)"
-  ).matches;
-
-  if (!reduceMotion) {
-
-    // Store benefits — elegant staggered entrance
-    gsap.fromTo(
-      ".trust-strip > div",
-      {
-        y: 35,
-        opacity: 0,
-        filter: "blur(8px)"
-      },
-      {
-        y: 0,
-        opacity: 1,
-        filter: "blur(0px)",
-        duration: 0.9,
-        stagger: 0.18,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: ".trust-strip",
-          start: "top 85%",
-          once: true
-        }
-      }
-    );
-
-    // Category heading — cinematic reveal
-    gsap.fromTo(
-      ".categories-section .section-heading",
-      {
-        y: 55,
-        opacity: 0,
-        clipPath: "inset(0 0 35% 0)"
-      },
-      {
-        y: 0,
-        opacity: 1,
-        clipPath: "inset(0 0 0% 0)",
-        duration: 1.1,
-        ease: "power4.out",
-        scrollTrigger: {
-          trigger: ".categories-section",
-          start: "top 78%",
-          once: true
-        }
-      }
-    );
-
-    // Category cards — premium staggered entrance
-    gsap.fromTo(
-      ".categories-section .category-card",
-      {
-        y: 85,
-        opacity: 0,
-        scale: 0.92
-      },
-      {
-        y: 0,
-        opacity: 1,
-        scale: 1,
-        duration: 1,
-        stagger: 0.16,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: ".category-grid",
-          start: "top 82%",
-          once: true
-        }
-      }
-    );
-  }
-}
-
-/* =========================================
-   ABREEZ 2027 — LIVE NEW YEAR COUNTDOWN
-   Riyadh Time (UTC+3)
-========================================= */
-
-(() => {
-  const targetDate = new Date("2027-01-01T00:00:00+03:00").getTime();
-
-  const daysEl = document.getElementById("countDays");
-  const hoursEl = document.getElementById("countHours");
-  const minutesEl = document.getElementById("countMinutes");
-  const secondsEl = document.getElementById("countSeconds");
-
-  if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
-
-  function updateCountdown() {
-    const now = Date.now();
-    const distance = Math.max(0, targetDate - now);
-
-    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
-    const minutes = Math.floor((distance / (1000 * 60)) % 60);
-    const seconds = Math.floor((distance / 1000) % 60);
-
-    daysEl.textContent = String(days).padStart(2, "0");
-    hoursEl.textContent = String(hours).padStart(2, "0");
-    minutesEl.textContent = String(minutes).padStart(2, "0");
-    secondsEl.textContent = String(seconds).padStart(2, "0");
-
-    if (distance === 0) {
-      const label = document.querySelector(".countdown-label");
-      const caption = document.querySelector(".countdown-caption");
-
-      if (label) label.textContent = "HAPPY NEW YEAR 2027";
-      if (caption) caption.textContent = "A new chapter begins. Celebrate with Abreez.";
-    }
-  }
-
-  updateCountdown();
-  setInterval(updateCountdown, 1000);
-})();
-// REMOVE THE PLUS SIGN FROM ALL ADD TO BAG BUTTONS
-
-function cleanAddToBagButtons() {
-    document.querySelectorAll("button").forEach(button => {
-        const text = button.textContent.trim();
-
-        if (/^ADD TO BAG\s*\+$/i.test(text)) {
-            button.textContent = text.replace(/\s*\+$/, "");
-        }
-    });
-}
-
-// Run once when the page loads
-cleanAddToBagButtons();
-
-// Also clean buttons whenever products are rendered
-const addToBagObserver = new MutationObserver(() => {
-    cleanAddToBagButtons();
-});
-
-addToBagObserver.observe(document.body, {
-    childList: true,
-    subtree: true,
-    characterData: true
-});
-// ABREEZ NOTIFICATION ACTIONS
-
-$("#toastClose")?.addEventListener("click", () => {
-    $("#toast").classList.remove("show");
-});
-
-$("#toastContinue")?.addEventListener("click", () => {
-    $("#toast").classList.remove("show");
-});
-
-$("#toastViewBag")?.addEventListener("click", () => {
-    $("#toast").classList.remove("show");
-    openCart();
-});
-// OPEN CART BUTTONS
-
-$("#cartButton")?.addEventListener("click", () => {
-    updateCart();
-    openCart();
-});
-
-$("#toastViewBag")?.addEventListener("click", () => {
-    $("#toast").classList.remove("show");
-    updateCart();
-    openCart();
-});
-
-/* =========================================
-   ABREEZ 2027 — REMOVE ALL CART & ADD TO BAG UI
-========================================= */
-
-function removeCartInterface() {
-
-    // Remove Add to Bag buttons
-    document.querySelectorAll(
-        ".quick-add, .hero-add-button, [data-add]"
-    ).forEach(button => button.remove());
-
-    // Remove View Cart buttons
-    document.querySelectorAll(
-        ".hero-cart-button, #heroCartButton, #cartButton"
-    ).forEach(button => button.remove());
-
-    // Remove cart count indicators
-    document.querySelectorAll(
-        "#cartCount, #heroCartCount"
-    ).forEach(element => element.remove());
-
-    // Remove cart drawer and overlay
-    document.querySelectorAll(
-        "#cartDrawer, #overlay"
-    ).forEach(element => element.remove());
-
-    // Remove cart-related toast actions
-    document.querySelectorAll(
-        "#toastViewBag"
-    ).forEach(button => button.remove());
-}
-
-// Run after page loads
-removeCartInterface();
-
-// Keep removed elements hidden if dynamically rendered
-const cartCleanupObserver = new MutationObserver(() => {
-    removeCartInterface();
-});
-
-cartCleanupObserver.observe(document.body, {
-    childList: true,
-    subtree: true
-});
-/* EXPLORE COLLECTION — SCROLL TO PRODUCTS */
-
-document.querySelector(".hero-shop-button")?.addEventListener("click", function(e) {
-    e.preventDefault();
-
-    document.querySelector("#shop")?.scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-    });
-});
-/* =========================================
-   STANDALONE FIX: HERO COPY SCROLL DIRECTION
-   English -> left (-300px), Arabic -> right (+300px)
-========================================= */
-(() => {
-  if (!window.gsap || !window.ScrollTrigger) return;
-
-  gsap.registerPlugin(ScrollTrigger);
-
-  const heroEl = document.querySelector(".hero-2027");
-  const copyEl = document.querySelector(".hero-2027 .hero-copy");
-  if (!heroEl || !copyEl) return;
-
-  // Kill any existing ScrollTriggers attached to .hero-copy (e.g., from earlier code)
-  ScrollTrigger.getAll().forEach((st) => {
-    if (st.trigger === copyEl || (st.vars && st.vars.id === "heroCopyDirFix")) {
-      st.kill();
-    }
-  });
-
-  const isArabic = () =>
-    document.documentElement.dir === "rtl" ||
-    document.documentElement.lang === "ar" ||
-    document.body.classList.contains("rtl");
-
-  const setX = gsap.quickSetter(copyEl, "x", "px");
-  const setOpacity = gsap.quickSetter(copyEl, "opacity");
-
-  const dirTrigger = ScrollTrigger.create({
-    id: "heroCopyDirFix",
-    trigger: heroEl,
-    start: "top top",
-    end: "+=160%",
-    scrub: 2,
-    invalidateOnRefresh: true,
-    onUpdate: (self) => {
-      const p = self.progress; // 0 -> 1 as you scroll
-      const dir = isArabic() ? 1 : -1;
-      setX(dir * 300 * p);
-      setOpacity(1 - p);
-    }
-  });
-
-  // Re-sync direction whenever the language toggle is clicked
-  const syncOnToggle = () => {
-    requestAnimationFrame(() => {
-      dirTrigger.refresh();
-      const p = dirTrigger.progress;
-      const dir = isArabic() ? 1 : -1;
-      setX(dir * 300 * p);
-      setOpacity(1 - p);
-    });
-  };
-
-  document.getElementById("languageToggle")?.addEventListener("click", syncOnToggle);
-  document.getElementById("heroLanguageToggle")?.addEventListener("click", syncOnToggle);
-})();
-(() => {
-  const heroEl = document.querySelector(".hero-2027");
-  const copyEl = document.querySelector(".hero-2027 .hero-copy");
-  if (!heroEl || !copyEl) return;
-
-  if (window.gsap) {
-    gsap.killTweensOf(copyEl);
-    if (window.ScrollTrigger) {
-      ScrollTrigger.getAll().forEach((st) => {
-        if (st.vars && st.vars.animation && st.vars.animation.targets?.().includes(copyEl)) {
-          st.kill();
-        }
+    const bulkNum = $q(".bulk-orders-number");
+    if (bulkNum) {
+      gsap.fromTo(bulkNum, { yPercent: 8, scale: 0.94 }, {
+        yPercent: -8, scale: 1.04, ease: "none",
+        scrollTrigger: { trigger: ".bulk-orders-section", start: "top bottom", end: "bottom top", scrub: 1 }
       });
     }
   }
 
-  let targetX = 0;
-  let targetOpacity = 1;
-  let currentX = 0;
-  let currentOpacity = 1;
-  let rafId = null;
+  /* ---------- 3. Product cards (called from renderProducts) ---------- */
+  window.setupProductCardAnimations = function () {
+    const cards = $$(".products-section .product-card");
+    if (!cards.length) return;
+    if (!hasGsap || reduce) { cards.forEach(c => (c.style.opacity = 1)); return; }
 
-  const computeTargets = () => {
-    const rect = heroEl.getBoundingClientRect();
-    const scrollable = Math.max(1, heroEl.offsetHeight * 1.6);
-    const p = Math.min(1, Math.max(0, -rect.top / scrollable));
-    const isArabic =
-      document.documentElement.dir === "rtl" ||
-      document.documentElement.lang === "ar" ||
-      document.body.classList.contains("rtl");
-
-    const dir = isArabic ? 1 : -1;
-    targetX = dir * 300 * p;
-    targetOpacity = 1 - p;
-  };
-
-  const tick = () => {
-    const ease = 0.14; // lower = silkier, higher = snappier
-    currentX += (targetX - currentX) * ease;
-    currentOpacity += (targetOpacity - currentOpacity) * ease;
-
-    if (Math.abs(targetX - currentX) < 0.05) currentX = targetX;
-    if (Math.abs(targetOpacity - currentOpacity) < 0.002) currentOpacity = targetOpacity;
-
-    copyEl.style.transform = `translate3d(${currentX.toFixed(2)}px, 0, 0)`;
-    copyEl.style.opacity = currentOpacity.toFixed(3);
-
-    if (currentX !== targetX || currentOpacity !== targetOpacity) {
-      rafId = requestAnimationFrame(tick);
-    } else {
-      rafId = null;
-    }
-  };
-
-  const schedule = () => {
-    computeTargets();
-    if (!rafId) rafId = requestAnimationFrame(tick);
-  };
-
-  window.addEventListener("scroll", schedule, { passive: true });
-  window.addEventListener("resize", schedule, { passive: true });
-  document.getElementById("languageToggle")?.addEventListener("click", () => setTimeout(schedule, 0));
-  document.getElementById("heroLanguageToggle")?.addEventListener("click", () => setTimeout(schedule, 0));
-
-  computeTargets();
-  currentX = targetX;
-  currentOpacity = targetOpacity;
-  copyEl.style.transform = `translate3d(${currentX}px, 0, 0)`;
-  copyEl.style.opacity = String(currentOpacity);
-})();
-
-/* ==========================================
-   ABREEZ 2027 — PRODUCT INTERACTIONS
-========================================== */
-
-/* ==========================================
-   ABREEZ 2027 — PREMIUM PRODUCT INTERACTIONS
-========================================== */
-function setupProductCardAnimations() {
-    if (!window.gsap || !window.ScrollTrigger) return;
-
-    const grid = document.querySelector(".products-section .product-grid");
-    const cards = [...document.querySelectorAll(".products-section .product-card")];
-    if (!grid || !cards.length) return;
-
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduceMotion) {
-        gsap.set(cards, { clearProps: "opacity,transform,visibility" });
-        return;
-    }
-
-    // Kill previous product row/card triggers
-    ScrollTrigger.getAll().forEach(trigger => {
-        const id = trigger.vars && trigger.vars.id;
-        if (
-            typeof id === "string" &&
-            (id.startsWith("product-row-") || id.startsWith("product-card-"))
-        ) {
-            trigger.kill();
-        }
+    ScrollTrigger.getAll().forEach(t => {
+      if (typeof t.vars.id === "string" && t.vars.id.startsWith("pc-")) t.kill();
     });
+    gsap.killTweensOf(cards);
 
-    // Group cards into visual rows (works for 4-col, 3-col, 2-col, and RTL)
     const rows = [];
-    const rowTolerance = 12;
-
     cards.forEach(card => {
-        gsap.set(card, { clearProps: "opacity,transform,visibility" });
-        const top = card.offsetTop;
-        let row = rows.find(r => Math.abs(r.top - top) <= rowTolerance);
-        if (!row) {
-            row = { top, cards: [] };
-            rows.push(row);
-        }
-        row.cards.push(card);
+      const top = card.offsetTop;
+      let row = rows.find(r => Math.abs(r.top - top) <= 12);
+      if (!row) rows.push((row = { top, cards: [] }));
+      row.cards.push(card);
     });
 
-    const viewportHeight = window.innerHeight || document.documentElement.clientHeight;
-
-    rows.forEach((row, rowIndex) => {
-        const rect = row.cards[0].getBoundingClientRect();
-        const alreadyVisible = rect.top < viewportHeight * 0.92;
-
-        gsap.set(row.cards, { opacity: 0, y: 42 });
-
-        if (alreadyVisible) {
-            // Immediate row-by-row stagger for rows already in view (e.g. right after "Show All")
-            gsap.to(row.cards, {
-                opacity: 1,
-                y: 0,
-                duration: 0.7,
-                stagger: 0.08,
-                delay: Math.min(rowIndex * 0.08, 0.35),
-                ease: "power3.out",
-                clearProps: "transform,opacity"
-            });
-        } else {
-            gsap.to(row.cards, {
-                opacity: 1,
-                y: 0,
-                duration: 0.75,
-                stagger: 0.08,
-                ease: "power3.out",
-                clearProps: "transform,opacity",
-                scrollTrigger: {
-                    id: `product-row-${rowIndex}`,
-                    trigger: row.cards[0],
-                    start: "top 88%",
-                    once: true
-                }
-            });
-        }
+    rows.forEach((row, i) => {
+      gsap.set(row.cards, { opacity: 0, y: 40 });
+      const to = {
+        opacity: 1, y: 0, duration: 0.7, stagger: 0.07, ease: "power3.out", clearProps: "opacity,transform"
+      };
+      const inView = row.cards[0].getBoundingClientRect().top < innerHeight * 0.92;
+      if (inView) gsap.to(row.cards, { ...to, delay: Math.min(i * 0.08, 0.3) });
+      else gsap.to(row.cards, { ...to, scrollTrigger: { id: "pc-" + i, trigger: row.cards[0], start: "top 90%", once: true } });
     });
-
     ScrollTrigger.refresh();
-}
-/* =========================================
-   ABREEZ 2027 — SITEWIDE MOTION & INTERACTION POLISH
-========================================= */
-(() => {
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const isTouch = window.matchMedia("(hover: none), (pointer: coarse)").matches;
-
-  // 1. Scroll progress hairline (gold accent under viewport top)
-  let progressBar = document.getElementById("abreezScrollProgress");
-  if (!progressBar) {
-    progressBar = document.createElement("div");
-    progressBar.id = "abreezScrollProgress";
-    progressBar.setAttribute("aria-hidden", "true");
-    document.body.prepend(progressBar);
-  }
-
-  let rafProgress = null;
-  const updateProgress = () => {
-    rafProgress = null;
-    const doc = document.documentElement;
-    const max = Math.max(1, doc.scrollHeight - window.innerHeight);
-    const ratio = Math.min(1, Math.max(0, window.scrollY / max));
-    progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
-  };
-  const onScrollProgress = () => {
-    if (!rafProgress) rafProgress = requestAnimationFrame(updateProgress);
-  };
-  window.addEventListener("scroll", onScrollProgress, { passive: true });
-  window.addEventListener("resize", onScrollProgress, { passive: true });
-  updateProgress();
-
-  // 2. Subtle magnetic pull on primary CTAs & Shop pills (desktop mouse only)
-  if (!prefersReduced && !isTouch) {
-    const magneticSelector = ".hero-shop-button, .bulk-order-button, .product-shop-link, .show-all-products";
-    document.addEventListener("mousemove", (e) => {
-      const el = e.target.closest(magneticSelector);
-      if (!el) return;
-      const rect = el.getBoundingClientRect();
-      const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.18;
-      const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.18;
-      el.style.setProperty("--mag-x", `${dx.toFixed(1)}px`);
-      el.style.setProperty("--mag-y", `${dy.toFixed(1)}px`);
-    });
-
-    document.addEventListener("mouseleave", (e) => {
-      const el = e.target.closest?.(magneticSelector);
-      if (el) {
-        el.style.setProperty("--mag-x", "0px");
-        el.style.setProperty("--mag-y", "0px");
-      }
-    }, true);
-  }
-
-  // 3. GSAP section choreography (Personalisation, Dispatch, Bulk Orders, Footer)
-  if (!window.gsap || !window.ScrollTrigger || prefersReduced) return;
-  gsap.registerPlugin(ScrollTrigger);
-
-  ScrollTrigger.getAll().forEach((st) => {
-    if (typeof st.vars?.id === "string" && st.vars.id.startsWith("abreez-polish-")) {
-      st.kill();
-    }
-  });
-
-  const revealSection = (id, triggerSelector, targetsSelector, yOffset = 36, stagger = 0.1) => {
-    const trigger = document.querySelector(triggerSelector);
-    const targets = document.querySelectorAll(targetsSelector);
-    if (!trigger || !targets.length) return;
-
-    gsap.fromTo(
-      targets,
-      { opacity: 0, y: yOffset },
-      {
-        opacity: 1,
-        y: 0,
-        duration: 0.8,
-        stagger,
-        ease: "power3.out",
-        clearProps: "transform,opacity",
-        scrollTrigger: {
-          id,
-          trigger,
-          start: "top 84%",
-          once: true
-        }
-      }
-    );
   };
 
-  revealSection(
-    "abreez-polish-personal",
-    ".personalisation",
-    ".personal-copy > *, .dispatch-route",
-    32,
-    0.09
-  );
-
-  revealSection(
-    "abreez-polish-bulk",
-    ".bulk-orders-section",
-    ".bulk-orders-content > *, .bulk-orders-visual",
-    36,
-    0.1
-  );
-
-  revealSection(
-    "abreez-polish-footer",
-    ".footer",
-    ".footer-top > *, .footer-bottom",
-    24,
-    0.08
-  );
-
-  // 4. Gentle parallax on the personalisation editorial photo
-  const personalImg = document.querySelector(".personal-image");
-  if (personalImg) {
-    gsap.fromTo(
-      personalImg,
-      { backgroundPosition: "50% 35%" },
-      {
-        backgroundPosition: "50% 65%",
-        ease: "none",
-        scrollTrigger: {
-          id: "abreez-polish-personal-parallax",
-          trigger: ".personalisation",
-          start: "top bottom",
-          end: "bottom top",
-          scrub: 1.2
-        }
-      }
-    );
-  }
-})();
-/* =========================================
-   ABREEZ 2027 — EXTRA LUXURY MOTION PACK
-========================================= */
-(() => {
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const isTouch = window.matchMedia("(hover: none), (pointer: coarse)").matches;
-  if (prefersReduced) return;
-
-  // 1. Activate cursor-following gold sheen on product images (--mouse-x / --mouse-y)
-  if (!isTouch) {
-    document.addEventListener("mousemove", (e) => {
-      const card = e.target.closest(".products-section .product-image");
-      if (!card) return;
-      const rect = card.getBoundingClientRect();
-      const x = ((e.clientX - rect.left) / rect.width) * 100;
-      const y = ((e.clientY - rect.top) / rect.height) * 100;
-      card.style.setProperty("--mouse-x", `${x.toFixed(1)}%`);
-      card.style.setProperty("--mouse-y", `${y.toFixed(1)}%`);
-    });
-  }
-
-  // 2. Subtle mouse-tilt depth on Hero editorial cards (desktop only)
-  if (!isTouch) {
-    document.querySelectorAll(".hero-editorial-grid .hero-product-card, .hero-editorial-grid .hero-benefit-card").forEach((card) => {
-      card.addEventListener("mousemove", (e) => {
-        const rect = card.getBoundingClientRect();
-        const px = (e.clientX - rect.left) / rect.width - 0.5;
-        const py = (e.clientY - rect.top) / rect.height - 0.5;
-        card.style.transform = `perspective(900px) rotateY(${(px * 6).toFixed(2)}deg) rotateX(${(-py * 6).toFixed(2)}deg) translateY(-6px)`;
+  /* ---------- 4. Card tilt (rAF + CSS vars, no inline transform fights) ---------- */
+  if (!touch && !reduce) {
+    $$(".hero-editorial-grid .hero-product-card, .hero-editorial-grid .hero-benefit-card").forEach(card => {
+      let raf = 0;
+      card.addEventListener("mousemove", e => {
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(() => {
+          const r = card.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width - 0.5;
+          const py = (e.clientY - r.top) / r.height - 0.5;
+          card.style.setProperty("--rx", (-py * 5).toFixed(2) + "deg");
+          card.style.setProperty("--ry", (px * 5).toFixed(2) + "deg");
+        });
       });
       card.addEventListener("mouseleave", () => {
-        card.style.transform = "";
+        cancelAnimationFrame(raf);
+        card.style.setProperty("--rx", "0deg");
+        card.style.setProperty("--ry", "0deg");
       });
     });
+
+    // Magnetic gold buttons
+    $$(".hero-shop-button, .bulk-order-button, .footer-cta").forEach(btn => {
+      btn.addEventListener("mousemove", e => {
+        const r = btn.getBoundingClientRect();
+        btn.style.setProperty("--mx", ((e.clientX - r.left - r.width / 2) * 0.18).toFixed(1) + "px");
+        btn.style.setProperty("--my", ((e.clientY - r.top - r.height / 2) * 0.25).toFixed(1) + "px");
+      });
+      btn.addEventListener("mouseleave", () => {
+        btn.style.setProperty("--mx", "0px");
+        btn.style.setProperty("--my", "0px");
+      });
+    });
+
+    // Cursor sheen on product images
+    document.addEventListener("mousemove", e => {
+      const img = e.target.closest && e.target.closest(".product-image");
+      if (!img) return;
+      const r = img.getBoundingClientRect();
+      img.style.setProperty("--mouse-x", ((e.clientX - r.left) / r.width * 100).toFixed(1) + "%");
+      img.style.setProperty("--mouse-y", ((e.clientY - r.top) / r.height * 100).toFixed(1) + "%");
+    }, { passive: true });
   }
 
-  // 3. Countdown digit pulse when value changes
-  ["countDays", "countHours", "countMinutes", "countSeconds"].forEach((id) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    let last = el.textContent;
-    const obs = new MutationObserver(() => {
-      if (el.textContent !== last) {
-        last = el.textContent;
-        el.classList.remove("digit-tick");
-        void el.offsetWidth; // trigger reflow
-        el.classList.add("digit-tick");
-      }
-    });
-    obs.observe(el, { childList: true, characterData: true, subtree: true });
-  });
-
-  // 4. Ambient floating gold dust particles in Hero
-  const hero = document.querySelector(".hero-2027");
-  if (hero && !document.querySelector(".abreez-particles")) {
+  /* ---------- 5. Gold dust (lightweight, CSS-driven) ---------- */
+  if (hero && !reduce && !$q(".abreez-particles")) {
     const layer = document.createElement("div");
     layer.className = "abreez-particles";
     layer.setAttribute("aria-hidden", "true");
-    for (let i = 0; i < 18; i++) {
-      const dot = document.createElement("span");
-      dot.style.left = `${(Math.random() * 100).toFixed(1)}%`;
-      dot.style.top = `${(Math.random() * 100).toFixed(1)}%`;
-      dot.style.animationDuration = `${(6 + Math.random() * 8).toFixed(1)}s`;
-      dot.style.animationDelay = `${(-Math.random() * 10).toFixed(1)}s`;
-      const size = (2 + Math.random() * 3).toFixed(1);
-      dot.style.width = `${size}px`;
-      dot.style.height = `${size}px`;
-      layer.appendChild(dot);
+    for (let i = 0; i < 14; i++) {
+      const d = document.createElement("span");
+      const s = (2 + Math.random() * 3).toFixed(1);
+      d.style.cssText = `left:${(Math.random() * 100).toFixed(1)}%;top:${(Math.random() * 100).toFixed(1)}%;width:${s}px;height:${s}px;animation-duration:${(7 + Math.random() * 8).toFixed(1)}s;animation-delay:${(-Math.random() * 10).toFixed(1)}s`;
+      layer.appendChild(d);
     }
     hero.appendChild(layer);
   }
 
-  // 5. Scroll-scrubbed drift on the big "2027" visual in Bulk Orders
-  if (window.gsap && window.ScrollTrigger) {
-    gsap.registerPlugin(ScrollTrigger);
-    const bulkNum = document.querySelector(".bulk-orders-number");
-    if (bulkNum) {
-      gsap.fromTo(
-        bulkNum,
-        { y: 45, opacity: 0.08, scale: 0.92 },
-        {
-          y: -45,
-          opacity: 0.24,
-          scale: 1.06,
-          ease: "none",
-          scrollTrigger: {
-            id: "abreez-extra-bulk-num",
-            trigger: ".bulk-orders-section",
-            start: "top bottom",
-            end: "bottom top",
-            scrub: 1.2
-          }
-        }
-      );
-    }
+  /* ---------- 6. Scroll progress hairline ---------- */
+  let bar = document.getElementById("abreezScrollProgress");
+  if (!bar) {
+    bar = document.createElement("div");
+    bar.id = "abreezScrollProgress";
+    bar.setAttribute("aria-hidden", "true");
+    document.body.prepend(bar);
   }
-})();
-/* =========================================
-   ABREEZ 2027 — POP IN/OUT + INFINITE MARQUEE
-========================================= */
-(() => {
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const isArabic = () =>
-    document.documentElement.dir === "rtl" ||
-    document.documentElement.lang === "ar" ||
-    document.body.classList.contains("rtl");
+  let pr = 0;
+  const upd = () => {
+    pr = 0;
+    const max = Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    bar.style.transform = `scaleX(${Math.min(1, scrollY / max).toFixed(4)})`;
+  };
+  addEventListener("scroll", () => { if (!pr) pr = requestAnimationFrame(upd); }, { passive: true });
+  upd();
 
-  // 1. Create the luxury gold marquee right after the Hero section
-  const hero = document.querySelector(".hero-2027");
+  /* ---------- 7. Live countdown (Riyadh, UTC+3) ---------- */
+  const ids = ["countDays", "countHours", "countMinutes", "countSeconds"].map(id => document.getElementById(id));
+  if (ids.every(Boolean)) {
+    const target = new Date("2027-01-01T00:00:00+03:00").getTime();
+    const prev = ["", "", "", ""];
+    const tick = () => {
+      const d = Math.max(0, target - Date.now());
+      const v = [
+        Math.floor(d / 864e5),
+        Math.floor(d / 36e5) % 24,
+        Math.floor(d / 6e4) % 60,
+        Math.floor(d / 1e3) % 60
+      ].map(n => String(n).padStart(2, "0"));
+      v.forEach((val, i) => {
+        if (val === prev[i]) return;
+        prev[i] = val;
+        ids[i].textContent = val;
+        if (!reduce) {
+          ids[i].classList.remove("digit-tick");
+          void ids[i].offsetWidth;
+          ids[i].classList.add("digit-tick");
+        }
+      });
+      if (d === 0) {
+        const l = $q(".countdown-label"), c = $q(".countdown-caption");
+        if (l) l.textContent = "HAPPY NEW YEAR 2027";
+        if (c) c.textContent = "A new chapter begins. Celebrate with Abreez.";
+      }
+    };
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  /* ---------- 8. Toast + hero button ---------- */
+  const toast = document.getElementById("toast");
+  const hide = () => toast && toast.classList.remove("show");
+  ["toastClose", "toastContinue"].forEach(id => document.getElementById(id)?.addEventListener("click", hide));
+
+  $q(".hero-shop-button")?.addEventListener("click", e => {
+    e.preventDefault();
+    $q("#shop")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  });
+
+  /* ---------- 9. Marquee under hero ---------- */
+  const isAr = () => document.documentElement.dir === "rtl" || document.documentElement.lang === "ar";
   if (hero && !document.getElementById("abreezMarquee")) {
-    const marquee = document.createElement("div");
-    marquee.id = "abreezMarquee";
-    marquee.className = "abreez-marquee";
-    marquee.setAttribute("aria-hidden", "true");
-    marquee.innerHTML = `<div class="abreez-marquee-track" id="abreezMarqueeTrack"></div>`;
-    hero.insertAdjacentElement("afterend", marquee);
+    const m = document.createElement("div");
+    m.id = "abreezMarquee";
+    m.className = "abreez-marquee";
+    m.setAttribute("aria-hidden", "true");
+    m.innerHTML = '<div class="abreez-marquee-track" id="abreezMarqueeTrack"></div>';
+    hero.insertAdjacentElement("afterend", m);
   }
-
-  const updateMarqueeText = () => {
-    const track = document.getElementById("abreezMarqueeTrack");
-    if (!track) return;
-
-    const items = isArabic()
-      ? [
-          "مجموعة أبريز 2027",
-          "حفر عربي مجاني للطلبات من 200 ريال",
-          "توصيل داخل الرياض خلال ساعتين",
-          "هدايا الشركات والطلبات بالجملة",
-          "بداية جديدة بتفاصيل تدوم"
-        ]
-      : [
-          "ABREEZ 2027 EDIT",
-          "FREE ARABIC ENGRAVING FROM 200 SAR",
-          "2-HOUR RIYADH DELIVERY",
-          "CORPORATE & BULK GIFTING",
-          "START THE YEAR WITH A GIFT"
-        ];
-
-    const chunk = items
-      .map((text) => `<span class="abreez-marquee-item">${text}</span><span class="abreez-marquee-dot">◆</span>`)
-      .join("");
-
-    // Duplicate twice for a seamless infinite loop
-    track.innerHTML = `<div class="abreez-marquee-group">${chunk}</div><div class="abreez-marquee-group">${chunk}</div>`;
+  const fillMarquee = () => {
+    const t = document.getElementById("abreezMarqueeTrack");
+    if (!t) return;
+    const items = isAr()
+      ? ["مجموعة أبريز 2027", "حفر عربي مجاني للطلبات من 200 ريال", "توصيل داخل الرياض خلال ساعتين", "هدايا الشركات والطلبات بالجملة", "بداية جديدة بتفاصيل تدوم"]
+      : ["ABREEZ 2027 EDIT", "FREE ARABIC ENGRAVING FROM 200 SAR", "2-HOUR RIYADH DELIVERY", "CORPORATE & BULK GIFTING", "START THE YEAR WITH A GIFT"];
+    const g = items.map(x => `<span class="abreez-marquee-item">${x}</span><span class="abreez-marquee-dot">◆</span>`).join("");
+    t.innerHTML = `<div class="abreez-marquee-group">${g}</div><div class="abreez-marquee-group">${g}</div>`;
   };
+  fillMarquee();
 
-  updateMarqueeText();
-  document.getElementById("languageToggle")?.addEventListener("click", () => setTimeout(updateMarqueeText, 0));
-  document.getElementById("heroLanguageToggle")?.addEventListener("click", () => setTimeout(updateMarqueeText, 0));
+  /* ---------- 10. Language switch: soft fade on content only ---------- */
+  document.addEventListener("click", e => {
+    if (!e.target.closest("#heroLanguageToggle, #languageToggle")) return;
+    setTimeout(() => { fillMarquee(); refresh(); }, 120);
+    setTimeout(refresh, 600);
+  }, true);
 
-  // 2. Pop-In & Pop-Back Scroll Animation for sections, headings & cards
-  if (!window.gsap || !window.ScrollTrigger || prefersReduced) return;
-  gsap.registerPlugin(ScrollTrigger);
-
-  // Kill previous pop triggers if re-run
-  ScrollTrigger.getAll().forEach((st) => {
-    if (typeof st.vars?.id === "string" && st.vars.id.startsWith("abreez-pop-")) {
-      st.kill();
-    }
-  });
-
-  const popSelectors = [
-    ".products-section .section-heading",
-    ".products-section .product-card",
-    ".personal-copy > *",
-    ".dispatch-route",
-    ".bulk-orders-content > *",
-    ".bulk-orders-visual",
-    ".footer-top > *"
-  ];
-
-  const targets = document.querySelectorAll(popSelectors.join(", "));
-  targets.forEach((el, i) => {
-    gsap.fromTo(
-      el,
-      { opacity: 0, y: 36, scale: 0.92 },
-      {
-        opacity: 1,
-        y: 0,
-        scale: 1,
-        duration: 0.55,
-        ease: "back.out(1.4)",
-        scrollTrigger: {
-          id: `abreez-pop-${i}`,
-          trigger: el,
-          start: "top 92%",
-          end: "bottom 8%",
-          toggleActions: "play reverse play reverse"
-        }
-      }
-    );
-  });
-
-  ScrollTrigger.refresh();
-})();
-/* =========================================
-   ABREEZ 2027 — RESTORE ALL POP ANIMATIONS
-========================================= */
-(() => {
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  // Clear leftover inline visibility locks from earlier debugging
-  document
-    .querySelectorAll(
-      ".products-section .section-heading, .products-section .section-heading *, .products-section .product-tools, .products-section .product-tools *, .personalisation, .personalisation *, .bulk-orders-section, .bulk-orders-section *, .footer, .footer *, .product-card"
-    )
-    .forEach((el) => {
-      el.style.removeProperty("opacity");
-      el.style.removeProperty("visibility");
-      el.style.removeProperty("transform");
-      el.style.removeProperty("animation");
-      el.style.removeProperty("transition");
-    });
-
-  if (!window.gsap || !window.ScrollTrigger || prefersReduced) return;
-  gsap.registerPlugin(ScrollTrigger);
-
-  // Kill prior pop triggers before rebuilding
-  ScrollTrigger.getAll().forEach((st) => {
-    const id = st?.vars?.id || "";
-    if (
-      typeof id === "string" &&
-      (id.startsWith("abreez-pop-") ||
-        id.startsWith("abreez-last-pop-") ||
-        id.startsWith("abreez-unlock-"))
-    ) {
-      st.kill();
-    }
-  });
-
-  const selectors = [
-    ".products-section .section-heading",
-    ".products-section .product-tools",
-    ".products-section .product-card",
-    ".personal-copy > *",
-    ".dispatch-route",
-    ".bulk-orders-content > *",
-    ".bulk-orders-visual",
-    ".footer-top > *"
-  ];
-
-  const targets = document.querySelectorAll(selectors.join(", "));
-  targets.forEach((el, i) => {
-    gsap.fromTo(
-      el,
-      { opacity: 0, y: 32, scale: 0.94 },
-      {
-        opacity: 1,
-        y: 0,
-        scale: 1,
-        duration: 0.55,
-        ease: "back.out(1.35)",
-        clearProps: "transform",
-        scrollTrigger: {
-          id: `abreez-pop-${i}`,
-          trigger: el,
-          start: "top 92%",
-          end: "bottom 6%",
-          toggleActions: "play reverse play reverse"
-        }
-      }
-    );
-  });
-
-  // Refresh row animations if your existing helper is present
-  if (typeof window.setupProductCardAnimations === "function") {
-    try {
-      window.setupProductCardAnimations();
-    } catch (_) {}
-  }
-
-  ScrollTrigger.refresh();
-})();
-(() => {
-  const roots = Array.from(
-    document.querySelectorAll(".products-section .section-heading, .products-section .product-tools")
-  );
-  if (!roots.length) return;
-
-  const isInsideRoot = (el) =>
-    Boolean(el && el.nodeType === 1 && roots.some((root) => root === el || root.contains(el)));
-
-  const targets = roots.flatMap((root) => [root, ...root.querySelectorAll("*")]);
-
-  const lockRootsOnly = () => {
-    if (window.gsap) {
-      try {
-        gsap.killTweensOf(targets);
-      } catch (_) {}
-    }
-
-    if (window.ScrollTrigger && typeof window.ScrollTrigger.getAll === "function") {
-      window.ScrollTrigger.getAll().forEach((st) => {
-        // Only kill triggers whose trigger element is inside the header/tools roots
-        if (isInsideRoot(st?.trigger)) {
-          st.kill();
-        }
-      });
-    }
-
-    targets.forEach((el) => {
-      el.style.setProperty("opacity", "1", "important");
-      el.style.setProperty("visibility", "visible", "important");
-      el.style.setProperty("transform", "none", "important");
-      el.style.setProperty("animation", "none", "important");
-      el.style.setProperty("transition", "none", "important");
-    });
-  };
-
-  lockRootsOnly();
-
-  // Observe ONLY the header/tools roots themselves (never #productGrid or cards)
-  if (window.MutationObserver) {
-    const observer = new MutationObserver(() => lockRootsOnly());
-    roots.forEach((root) => {
-      observer.observe(root, { childList: true, subtree: true });
-    });
-  }
-})();
-(() => {
-  const bulkSelector = ".bulk-orders-section, .bulk-orders-card, .bulk-orders-content, .bulk-orders-content *";
-
-  if (window.ScrollTrigger && typeof window.ScrollTrigger.getAll === "function") {
-    ScrollTrigger.getAll().forEach((st) => {
-      const trigger = st?.trigger;
-      if (trigger && trigger.matches?.(".bulk-orders-section, .bulk-orders-card, .bulk-orders-content")) {
-        st.kill();
-      }
-    });
-  }
-
-  if (window.gsap) {
-    try {
-      gsap.killTweensOf(document.querySelectorAll(bulkSelector));
-    } catch (_) {}
-  }
-
-  document.querySelectorAll(bulkSelector).forEach((el) => {
-    el.style.opacity = "1";
-    el.style.visibility = "visible";
-    el.style.transform = "none";
-  });
-})();
-(() => {
-  const fixBulkCard = () => {
-    const targets = document.querySelectorAll(
-      ".bulk-orders-section .bulk-orders-card, .bulk-orders-section .bulk-orders-content, .bulk-orders-section .bulk-orders-content *"
-    );
-    if (!targets.length) return;
-
-    if (window.ScrollTrigger && typeof window.ScrollTrigger.getAll === "function") {
-      ScrollTrigger.getAll().forEach((st) => {
-        const trigger = st?.trigger;
-        if (
-          trigger &&
-          (trigger.matches?.(".bulk-orders-section, .bulk-orders-card, .bulk-orders-content") ||
-            trigger.closest?.(".bulk-orders-content"))
-        ) {
-          st.kill();
-        }
-      });
-    }
-
-    if (window.gsap) {
-      try {
-        gsap.killTweensOf(targets);
-      } catch (_) {}
-    }
-
-    targets.forEach((el) => {
-      el.style.opacity = "1";
-      el.style.visibility = "visible";
-      el.style.transform = "none";
-    });
-  };
-
-  fixBulkCard();
-  window.addEventListener("load", () => setTimeout(fixBulkCard, 80));
+  addEventListener("load", () => setTimeout(refresh, 200));
+  addEventListener("pageshow", () => requestAnimationFrame(refresh));
 })();

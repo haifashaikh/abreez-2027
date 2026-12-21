@@ -2,18 +2,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071a32">
-  <meta name="description" content="Abreez Store 2027 — Start the Year with a Gift.">
-  <title>ABREEZ — Start the Year with a Gift | 2027</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abreez 2027</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
@@ -60,8 +52,16 @@
   <a href="#hero2027" class="hero-brand">
     <img src="images/abreez-logo.png" alt="Abreez Gift">
 </a>
+ <!-- LANGUAGE TOGGLE -->
+  <button
+    type="button"
+    id="heroLanguageToggle"
+    class="hero-language-toggle"
+  >
+    العربية
+  </button>
 
-  <div class="calendar-background" aria-hidden="true">
+ <div class="calendar-background" aria-hidden="true">
     <div class="calendar-grid">
       <div class="calendar-cell"><span>2026</span><strong>28</strong><small>MONDAY</small></div>
       <div class="calendar-cell"><span>2026</span><strong>29</strong><small>TUESDAY</small></div>
@@ -75,13 +75,7 @@
     </div>
   </div>
 
-  <div class="hero-shade" aria-hidden="true"></div>
-
- <div class="hero-inner"> 
-
-<div class="hero-top-actions">
-</div>
-
+  <div class="hero-inner">
     <div class="hero-copy">
       <p class="eyebrow">ABREEZ PRESENTS · 2027</p>
 
@@ -166,12 +160,17 @@
 
  <!-- LARGE FEATURED PRODUCT -->
 <article class="hero-product-card hero-product-featured">
-    <div class="hero-product-image" data-open="9" style="cursor:pointer;">
+    <a class="hero-product-image"
+       href="https://abreezstore.com/en/saudi-heritage-hourglass-najd-skyline-sand-timer/p974485524"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="display:block; cursor:pointer;">
+
         <span class="hero-product-label">SAUDI HERITAGE</span>
 
         <img src="images/saudi-heritage-hourglass.jpeg"
              alt="Saudi Heritage Hourglass – Old Najd to Modern Skyline Sand Timer">
-    </div>
+    </a>
 
     <div class="hero-product-info heritage-product-info">
         <h3>Saudi Heritage Hourglass – Old Najd to Modern Skyline Sand Timer</h3>
@@ -202,11 +201,18 @@
 
  
   <!-- WIDE FEATURED PRODUCT -->
+
+<!-- WIDE FEATURED PRODUCT -->
 <article class="hero-product-card hero-product-wide">
-    <div class="hero-product-image" data-open="10" style="cursor:pointer;">
+    <a class="hero-product-image"
+       href="https://abreezstore.com/en/2027-a5-english-planner-purple/p655645624"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="display:block; cursor:pointer;">
+
         <img src="images/Planner.png"
              alt="2027 A5 English Planner with Monthly Tabs – Purple">
-    </div>
+    </a>
 
     <div class="hero-product-info">
         <h3>2027 A5 English Planner with Monthly Tabs – Purple</h3>
@@ -218,6 +224,7 @@
         </div>
     </div>
 </article>
+
 
 </div>
      
@@ -265,7 +272,6 @@
 
         <button class="filter-chip active" data-filter="all">All products</button>
         <button class="filter-chip" data-filter="stationery">Office & Stationery</button>
-        <button class="filter-chip" data-filter="drinkware">Drinkware</button>
         <button class="filter-chip" data-filter="electronics">Tech & Desk</button>
         <button class="filter-chip" data-filter="bags">Bags & Travel</button>
         <button class="filter-chip" data-filter="gifts">Gifts & Giveaways</button>
@@ -431,11 +437,6 @@
 
       <span>© 2027 ABREEZ GIFT STORE</span>
       <span>MADE FOR GIFTING IN SAUDI ARABIA</span>
-
-      <div>
-        <a href="https://abreezstore.com/en/pages/contact-us">Contact</a>
-      </div>
-
     </div>
 
   </footer>
@@ -465,8 +466,8 @@
         on the official Abreez store.
       </p>
 
-      <a class="button button-dark full-button"
-         href="https://abreezstore.com/en/cart" class="...">
+    <a class="button button-dark full-button"
+   href="https://abreezstore.com/en/cart">
     CHECKOUT
       </a>
 

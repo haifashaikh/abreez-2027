@@ -1855,3 +1855,58 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 @media (max-width:600px){.hero-2027 .hero-editorial-grid>.hero-benefit-card{padding-bottom:24px !important}}
 .footer { padding-bottom: 90px !important; }
+
+/* ===== PERSONALISATION (without dispatch card) ===== */
+.personalisation { width: min(1180px, 86%); margin: 40px auto !important; min-height: 440px; border-radius: 24px; overflow: hidden; background: linear-gradient(135deg, #102238, #0b1c32) !important; }
+.personal-image { min-height: 440px; height: 100%; background-color: #13294a; }
+.personal-copy { padding: 56px 12% !important; align-self: center; }
+.personalisation .personal-copy .eyebrow { color: #d8b878 !important; margin-bottom: 16px; }
+.personalisation .personal-copy p:not(.eyebrow) { font-size: 14px; }
+.personalisation .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border-radius: 40px; background: #d8b878; color: #071426; font-weight: 700; }
+@media (max-width: 640px) {
+  .personalisation { width: 90%; margin: 24px auto !important; min-height: 0; grid-template-columns: 1fr; }
+  .personal-image { min-height: 240px; height: 240px; }
+  .personal-copy { padding: 32px 24px !important; }
+}
+
+/* compact card; the background photo keeps its scroll movement */
+.personalisation { grid-template-columns: 440px minmax(0, 1fr); height: 520px; min-height: 0; margin-bottom: 0 !important; }
+.personalisation .personal-image { height: 520px; min-height: 0; background-size: cover; background-repeat: no-repeat; }
+.personalisation + .bulk-orders-section { padding-top: 48px !important; }
+@media (max-width: 900px) { .personalisation { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .personalisation .personal-copy { padding: 40px 28px !important; } }
+@media (max-width: 640px) {
+  .personalisation { grid-template-columns: 1fr; height: auto; }
+  .personalisation .personal-image { height: auto; aspect-ratio: 4 / 5; }
+}
+
+/* golden hover on the personalisation card */
+.personalisation { transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+@media (hover: hover) {
+  .personalisation:hover { transform: translateY(-6px); border-color: #d8b878; box-shadow: 0 0 0 1px #d8b878, 0 18px 45px rgba(216,184,120,.28); }
+}
+.personalisation:focus-within { border-color: #d8b878; box-shadow: 0 0 0 1px #d8b878, 0 18px 45px rgba(216,184,120,.28); }
+@media (prefers-reduced-motion: reduce) { .personalisation { transition: none; } .personalisation:hover { transform: none; } }
+
+/* same golden hover on the corporate gifting card */
+.bulk-orders-inner { transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }
+@media (hover: hover) {
+  .bulk-orders-inner:hover { transform: translateY(-6px) !important; border-color: #d8b878 !important; box-shadow: 0 0 0 1px #d8b878, 0 18px 45px rgba(216,184,120,.28) !important; }
+}
+.bulk-orders-inner:focus-within { border-color: #d8b878 !important; box-shadow: 0 0 0 1px #d8b878, 0 18px 45px rgba(216,184,120,.28) !important; }
+@media (prefers-reduced-motion: reduce) { .bulk-orders-inner { transition: none; } .bulk-orders-inner:hover { transform: none !important; } }
+
+/* golden hover on the personalisation button */
+.personalisation .button { transition: transform .25s ease, box-shadow .25s ease, background-color .25s ease; }
+.personalisation .button:hover, .personalisation .button:focus-visible { background: #f0d79c !important; color: #071426 !important; transform: translateY(-3px); box-shadow: 0 0 0 3px rgba(216,184,120,.35), 0 10px 26px rgba(216,184,120,.45); }
+@media (prefers-reduced-motion: reduce) { .personalisation .button { transition: none; } .personalisation .button:hover { transform: none; } }
+
+/* small phones: keep the hero inside the screen */
+@media (max-width: 600px) {
+  .hero-2027 .hero-inner { grid-template-columns: minmax(0, 1fr) !important; }
+  .hero-2027 .hero-copy, .hero-2027 .hero-products-area, .hero-2027 .hero-countdown { max-width: 100% !important; min-width: 0 !important; }
+}
+@media (max-width: 360px) {
+  .hero-2027 .hero-countdown { padding: 14px 8px !important; gap: 8px !important; }
+  .hero-2027 .countdown-units { gap: 6px !important; }
+  .hero-2027 .countdown-units span { letter-spacing: 0 !important; }
+}

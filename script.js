@@ -272,7 +272,7 @@ url: "https://abreezstore.com/en/blue-patterned-notebook-magnetic-button/p948792
   },
 {
     id: 39,
-    name: "http://127.0.0.1:5500/abreez-2027/index.htmlth Card Slots & Document Pockets",
+    name: "CROSS FURTH A5 Planner Cover – Premium Black Leather-Look Organizer with Card Slots & Document Pockets",
     ar: "غلاف مخطط CROSS FURTH مقاس A5 – منظم فاخر بمظهر الجلد الأسود مع فتحات للبطاقات وجيوب للمستندات",
     category: "stationery",
     price: 119,

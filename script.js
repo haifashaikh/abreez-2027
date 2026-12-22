@@ -272,7 +272,7 @@ url: "https://abreezstore.com/en/blue-patterned-notebook-magnetic-button/p948792
   },
 {
     id: 39,
-    name: "CROSS FURTH A5 Planner Cover – Premium Black Leather-Look Organizer with Card Slots & Document Pockets",
+    name: "Caross Furth A5 Planner Cover – Premium Black Leather-Look with Card Slots & Document Pockets",
     ar: "غلاف مخطط CROSS FURTH مقاس A5 – منظم فاخر بمظهر الجلد الأسود مع فتحات للبطاقات وجيوب للمستندات",
     category: "stationery",
     price: 119,
@@ -944,8 +944,8 @@ applyLanguage();
         }
       });
       drift
-        .to(copy, { x: distance, ease: "power1.inOut", duration: 1 }, 0)
-        .to(copy, { opacity: 0, duration: 0.35 }, 0.65);
+        .fromTo(copy, { x: 0 }, { x: distance, ease: "power1.inOut", duration: 1 }, 0)
+        .fromTo(copy, { opacity: 1 }, { opacity: 0, duration: 0.35, immediateRender: false }, 0.65);
     }
   }
 
@@ -1163,3 +1163,12 @@ applyLanguage();
   addEventListener("load", () => setTimeout(refresh, 200));
   addEventListener("pageshow", () => requestAnimationFrame(refresh));
 })();
+
+// Smooth scrolling for in-page links only
+document.addEventListener("click", e => {
+  const link = e.target.closest('a[href^="#"]');
+  const target = link && link.hash.length > 1 && document.getElementById(link.hash.slice(1));
+  if (!target) return;
+  e.preventDefault();
+  target.scrollIntoView({ behavior: "smooth" });
+});

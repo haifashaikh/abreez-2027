@@ -1910,3 +1910,6 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   .hero-2027 .countdown-units { gap: 6px !important; }
   .hero-2027 .countdown-units span { letter-spacing: 0 !important; }
 }
+
+/* CSS smooth scrolling breaks ScrollTrigger's position measurements */
+html { scroll-behavior: auto !important; }

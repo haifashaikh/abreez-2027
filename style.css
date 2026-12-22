@@ -1811,3 +1811,47 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 /* While the GSAP intro plays, CSS transitions must not fight it */
 .hero-2027.is-intro .hero-brand,
 .hero-2027.is-intro .hero-editorial-grid > * { transition: none !important; }
+
+/* ===== MOBILE FIXES ===== */
+
+@media (max-width: 1000px) {
+  .hero-inner > * { grid-column: 1 / -1 !important; grid-row: auto !important; min-width: 0; }
+}
+
+@media (max-width: 600px) {
+  html, body { overflow-x: hidden; }
+  .hero-language-toggle { min-height: 40px; }
+
+  /* one product per row in the hero, two benefit cards side by side */
+  .hero-editorial-grid { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; grid-template-rows: none !important; height: auto !important; gap: 12px !important; }
+  .hero-editorial-grid > * { grid-row: auto !important; grid-column: auto !important; height: auto !important; min-height: 0 !important; }
+  .hero-editorial-grid > .hero-product-card { grid-column: 1 / -1 !important; display: flex !important; flex-direction: column; }
+  .hero-product-card .hero-product-image { position: relative !important; inset: auto !important; height: 260px !important; flex: none; }
+  .hero-product-card .hero-product-image img { width: 100%; height: 100%; object-fit: cover; }
+  .hero-product-card .hero-product-info { position: static !important; }
+
+  /* readable text, comfortable taps */
+  .countdown-units span, .countdown-label { font-size: 9px !important; }
+  .countdown-caption { font-size: 12px !important; }
+  .filter-chip, .hero-add-button, .quick-add { min-height: 44px; }
+  input[type="search"], #productSearch { font-size: 16px !important; }
+
+  /* WhatsApp becomes an icon so it covers less */
+  .whatsapp-float { right: 12px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); width: 48px; height: 48px; padding: 0; justify-content: center; z-index: 60; }
+  .whatsapp-float span { display: none; }
+  .whatsapp-float svg { width: 24px; height: 24px; }
+  .footer { padding-bottom: 80px !important; }
+  .cart-drawer { width: 100% !important; max-width: 100% !important; }
+}
+
+/* stack the hero picks in one column on phones */
+@media (max-width: 600px) {
+  .hero-2027 .hero-products-area .hero-editorial-grid { display: flex !important; flex-direction: column !important; }
+  .hero-2027 .hero-editorial-grid > article.hero-product-card,
+  .hero-2027 .hero-editorial-grid > .hero-benefit-card { width: 100% !important; max-width: none !important; flex: none !important; height: auto !important; margin: 0 !important; transform: none !important; }
+  .hero-2027 .hero-editorial-grid > article.hero-product-card { display: flex !important; flex-direction: column !important; overflow: hidden; }
+  .hero-2027 article.hero-product-card > a.hero-product-image { width: 100% !important; height: 260px !important; position: relative !important; }
+  .hero-2027 article.hero-product-card > .hero-product-info { position: static !important; width: 100% !important; opacity: 1 !important; visibility: visible !important; transform: none !important; padding: 14px !important; }
+}
+@media (max-width:600px){.hero-2027 .hero-editorial-grid>.hero-benefit-card{padding-bottom:24px !important}}
+.footer { padding-bottom: 90px !important; }

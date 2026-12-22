@@ -19,7 +19,7 @@ const products = [
     name: "CROSS A5 Hardcover Notebook – 212 Lined Pages, Tan Brown Textured Cover, Elastic Closure & Gift Box",
     ar: "دفتر كروس فاخر بغلاف بني مزخرف مقاس A5 – 212 صفحة مسطرة مع إغلاق مطاطي وعلبة هدايا",
     category: "stationery",
-    price: 0,
+    price: 75,
     tag: "EXECUTIVE",
     image: "images/cross-a5-hardcover-notebook.png",
     url: "https://abreezstore.com/en/cross-a5-hardcover-lined-notebook-tan-brown-212-pages/p559457645",
@@ -745,15 +745,15 @@ woodenDesc: "مخطط أنيق لتنظيم عامك وترتيب مواعيدك
     });
 
     setText(".dispatch-heading span:first-child", h.dispatch);
-    setText(".dispatch-route:nth-of-type(1) .dispatch-location", h.outside);
-    setText(".dispatch-route:nth-of-type(2) .dispatch-location", h.inside);
+    setText(".dispatch-route:nth-of-type(2) .dispatch-location", h.outside);
+    setText(".dispatch-route:nth-of-type(3) .dispatch-location", h.inside);
 
     $$(".dispatch-info > p").forEach(p => {
         p.textContent = h.lastOrder;
     });
 
-    setText(".dispatch-route:nth-of-type(1) .dispatch-detail", h.engravingTime);
-    setText(".dispatch-route:nth-of-type(2) .dispatch-detail", h.lastDay);
+    setText(".dispatch-route:nth-of-type(2) .dispatch-detail", h.engravingTime);
+    setText(".dispatch-route:nth-of-type(3) .dispatch-detail", h.lastDay);
     setText(".dispatch-footer", h.plan);
 
     setText(".bulk-orders-eyebrow", h.bulk);
@@ -966,7 +966,6 @@ applyLanguage();
     reveal(".personal-copy > *:not(.dispatch-editorial), .dispatch-editorial", 28, 0.1);
     reveal(".dispatch-route", 26, 0.14);
     reveal(".bulk-orders-content > *, .bulk-orders-visual", 32, 0.1);
-    reveal(".footer-top > *, .footer-bottom", 22, 0.08);
 
     const pImg = $q(".personal-image");
     if (pImg) {

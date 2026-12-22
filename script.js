@@ -64,6 +64,19 @@ const products = [
     arDesc: "صندوق هدايا خشبي أنيق مستوحى من التراث السعودي، يضم مجموعة من الإكسسوارات المتناسقة.",
     url: "https://abreezstore.com/en/saudi-heritage-wooden-gift-box-set/p651270339"  
   },
+  {
+    id: 6,
+    name: "SAINFORD 15W Bamboo Charger with Calendar & Notepad",
+    ar: "شاحن أينفورد الخشبي 15 واط مع تقويم ومفكرة",
+    category: "electronics",
+    price: 129,
+    tag: "SMART DESK ACCESSORY",
+    image: "images/sainford-bamboo-charger.png",
+    desc: "A multifunctional bamboo desk accessory featuring 15W wireless charging, a built-in calendar and notepad, combining everyday convenience with a natural, elegant design.",
+    arDesc: "إكسسوار مكتبي متعدد الاستخدامات مصنوع من الخيزران، يجمع بين الشحن اللاسلكي بقوة 15 واط وتقويم ومفكرة مدمجين، بتصميم طبيعي وأنيق.",
+    url: "https://abreezstore.com/en/sainford-15w-charger-calendar-notepad/p1712759176"
+},
+
     {
         id: 14,
         name: "Cross Aventura Blue Ballpoint Pen – Sapphire Blue Lacquer Barrel with Polished Chrome Cap, Medium Tip, Lifetime Warranty",
